@@ -360,7 +360,7 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
           <h3>Overlapping windows add time on the full mix</h3>
           <p>Cutting songs into 30&nbsp;s windows with 6&nbsp;s overlap gave no clear gain over Whisper's own long-form mode on the mix and took 39 to 56&nbsp;% longer there (41 to 65&nbsp;% averaged over the three inputs). On all songs the share of words in long runs of wrong words on the mix was lower with windows for tiny, small and medium but not for base or large-v2 (not tested for significance), and windows helped the separated vocals of small and the mix-back audio of base, both surviving correction.</p>
         </div>
-        <div class="figure-row">
+        <!-- <div class="figure-row">
           <div class="finding">
             <h3>Medium with mix-back approaches large-v2 on the full mix</h3>
             <p>On the held-out songs in long-form mode, medium with separation and mix-back reached 22.61% WER. Large-v2 on the full mix reached 22.12%. The 95% interval for the 0.49-point gap ran from −1.12 to +2.36. It spans zero and allows for medium to be up to 2.4 points worse.</p>
@@ -372,17 +372,17 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
             <img src="figures/cost.svg" alt="WER against total minutes for the three inputs in long-form mode. At each size the separated-plus-post point is lower than the mix point but further right, because separation adds 7.4 minutes, so at equal time the mix line is the lower one. Separated vocals alone lie above and to the right of the post line. Medium with post lands next to large-v2 on the mix." width="700" height="500">
             <figcaption>WER on all 79 songs against total time in long-form mode, separation included. On all songs medium with mix-back is just below large-v2 on the mix (22.01 against 22.63&nbsp;%); on the held-out songs quoted above it is just above. Each line runs from tiny (top) to large-v2 (bottom).</figcaption>
           </figure>
-        </div>
-        <div class="finding">
+        </div> -->
+        <!-- <div class="finding">
           <h3>With batched clips, mix-back had more repetition loops</h3>
           <p>With large-v2's batched decoder the share of words in long runs of wrong words was 1.37&nbsp;% with mix-back against 0.31&nbsp;% for the mix on all songs (1.21 against 0.43&nbsp;% on the held-out songs, where the interval includes zero). More than half of those words on all songs come from two reggae songs, one of them a tuning song, where Whisper repeats a phrase over and over. The last song in the demo is the other. With large-v3 the loops did not reappear: the share was 0.10&nbsp;% with mix-back against 0.61&nbsp;% for the mix.</p>
-        </div>
-        <div class="finding">
+        </div> -->
+        <!-- <div class="finding">
           <h3>Mix-back also leads with mdx_extra and large-v3</h3>
           <p>With mdx_extra in place of HTDemucs, the vocals alone help tiny (long-form and windows survive correction) and are level with the mix for large-v2, and mix-back gives the lowest WER in every combination. For large-v2 its gain over the mix survives correction in long-form mode only (2.35 points). No interval between the two separators excludes zero, though mdx_extra takes 21.7 minutes instead of 7.4 and peaks at 7.3&nbsp;GB instead of 1.4.</p>
           <p>For large-v3, plain separation is no better than the mix and mix-back has the lowest WER in all three segmentations. It beats plain separation in long-form mode (2.86 points) and with windows (3.26) after correction; over the mix only the windows gain survives (2.25). With vocal-activity clips large-v3 on mix-back audio reaches 17.77&nbsp;% on all songs. On the held-out songs the three best pipelines (large-v2 with each separator, and large-v3, all on mix-back clips) are within 0.3 points of each other, so we don't rank them. Large-v3 on the plain mix with clips is close behind them.</p>
           <p class="small">The extensions have one run each and were corrected within their own families of comparisons.</p>
-        </div>
+        </div> -->
       </div>
     </div>
   </section>

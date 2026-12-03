@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>When does source separation help Whisper transcribe lyrics?</title>
+<meta name="description" content="Full mix, HTDemucs vocals and vocals with 20 % of the mix added back, across Whisper tiny to large-v3 on Jam-ALT, with a timed-lyrics demo.">
+<script>
+const themeRoot = document.documentElement;
+const themeStorageKey = "jam-alt-theme";
+try {
+  const savedTheme = localStorage.getItem(themeStorageKey);
+  if (savedTheme === "light" || savedTheme === "dark") themeRoot.dataset.theme = savedTheme;
+} catch {
+  // The system preference still applies when storage is unavailable.
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600&family=JetBrains+Mono:wght@400;500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Layout: one reading column for prose, widening to the full container for the table, demo and figures. */
+:root {
+  color-scheme: light;
+  --bg: #f6f8fa;
+  --surface: #ffffff;
+  --ink: #1f2328;
+  --muted: #59636e;
+  --line: #d1d9e0;
+  --accent: #0969da;
+  --accent-soft: #ddf4ff;
+  --best-bg: #bdeecb;
+  --primary: #1a7f37;
+  --primary-hover: #146c2e;
+  --now: #fff8c5;
+  --mix: #0969da;
+  --vocals: #bc4c00;
+  --post: #1a7f37;
+  --figure: #ffffff;
+  --font-display: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --radius: 12px;
+  --control-radius: 8px;
+  --gutter: 24px;
+}
+@media (max-width: 600px) { :root { --gutter: 16px; } }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0d1117; --surface: #151b23; --ink: #e6edf3; --muted: #9da7b3; --line: #30363d;
+    --accent: #58a6ff; --accent-soft: #172c49; --now: #3d2e12;
+    --best-bg: #214731;
+    --mix: #58a6ff; --vocals: #f0883e; --post: #56d364;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d1117; --surface: #151b23; --ink: #e6edf3; --muted: #9da7b3; --line: #30363d;
+  --accent: #58a6ff; --accent-soft: #172c49; --now: #3d2e12;
+  --best-bg: #214731;
+  --mix: #58a6ff; --vocals: #f0883e; --post: #56d364;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 var(--font-body);
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--accent); text-underline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-left: max(var(--gutter), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--gutter), env(safe-area-inset-right, 0px));
+}
+.prose { max-width: 68ch; }
+section.block { padding-block: 40px; border-top: 1px solid var(--line); }
+
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; margin: 0; line-height: 1.15; }
+h1 { max-width: 54rem; font-size: clamp(2rem, 4.6vw, 3.25rem); letter-spacing: -0.015em; text-wrap: balance; }
+h2 { font-size: clamp(1.5rem, 2.6vw, 1.875rem); }
+h3 { font-size: 1.0625rem; }
+p { margin: 0; }
+.stack { display: grid; gap: 16px; }
+.small { font-size: 0.9rem; color: var(--muted); }
+
+/* Header */
+header.top { padding-block: 32px 40px; }
+@media (max-width: 600px) { header.top { padding-block: 24px 32px; } }
+.masthead { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.theme-toggle {
+  display: inline-grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px;
+  padding: 0; border: 0; border-radius: var(--control-radius);
+  background: transparent; color: var(--ink); cursor: pointer;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { color: var(--accent); }
+.theme-toggle svg {
+  display: block; width: 20px; height: 20px; fill: none; stroke: currentColor;
+  stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;
+}
+.theme-toggle[aria-pressed="false"] .theme-sun,
+.theme-toggle[aria-pressed="true"] .theme-moon { display: none; }
+.lede { font-size: 1.2rem; max-width: 62ch; }
+.answer {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-inline-start: 2px solid var(--accent);
+  padding: 12px 16px;
+  border-radius: var(--control-radius);
+  max-width: 72ch;
+}
+.links { display: flex; flex-wrap: wrap; gap: 8px; }
+.button {
+  display: inline-flex; align-items: center; min-height: 44px;
+  padding: 8px 16px; border-radius: var(--control-radius);
+  border: 1px solid var(--line); color: var(--ink);
+  font-weight: 600; text-decoration: none;
+}
+.button:hover { background: var(--accent-soft); }
+.button.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+.button.primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+
+/* Segmented controls */
+.controls { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: start; }
+.controls > div { display: grid; gap: 4px; justify-items: start; min-width: 0; }
+.toggle {
+  display: inline-flex; flex-wrap: wrap; gap: 4px;
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 4px; background: var(--surface);
+}
+.toggle button {
+  font: 600 0.9rem/1.2 var(--font-body); color: var(--muted); min-height: 36px;
+  background: none; border: 1px solid transparent; border-radius: var(--control-radius); padding: 8px 12px; cursor: pointer;
+}
+.toggle button:hover { color: var(--ink); border-color: var(--line); }
+.toggle button[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); }
+.label { font-size: 0.85rem; color: var(--muted); }
+@media (max-width: 600px) {
+  .toggle { flex-wrap: nowrap; max-width: 100%; }
+  .toggle button { min-width: 0; min-height: 40px; padding-inline: 4px; overflow-wrap: anywhere; text-wrap: balance; }
+}
+
+/* Results table */
+.table-scroll { overflow-x: auto; }
+table.results {
+  border-collapse: collapse; width: 100%; max-width: 720px;
+  background: var(--surface); border-radius: var(--radius); overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+.results th, .results td { padding: 8px 16px; text-align: right; border-bottom: 1px solid var(--line); }
+.results thead th { font: 600 0.85rem/1.3 var(--font-body); color: var(--muted); vertical-align: bottom; }
+.results th[scope="row"], .results thead th:first-child { text-align: left; font-family: var(--font-mono); font-weight: 500; font-size: 0.95rem; color: var(--ink); }
+.results tbody tr:last-child > * { border-bottom: 0; }
+.results td.best { font-weight: 600; color: var(--ink); background: var(--accent-soft); }
+.results td.overall-best { background: var(--best-bg); }
+.key { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-inline-end: 8px; }
+.key-mix { background: var(--mix); }
+.key-vocals { background: var(--vocals); border-radius: 2px; }
+.key-mixback20 { background: var(--post); border-radius: 1px; transform: rotate(45deg); }
+@media (max-width: 600px) {
+  .results th, .results td { padding-inline: 8px; }
+  .results .key { margin-inline-end: 4px; }
+}
+
+/* Demo */
+.songs {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 1fr); gap: 8px;
+  overflow-x: auto; scrollbar-width: thin; scroll-snap-type: x proximity; scroll-padding-inline: 4px;
+  padding: 4px; margin: -4px;
+}
+.song {
+  text-align: left; cursor: pointer;
+  font: inherit;
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--line); border-radius: var(--control-radius); padding: 8px 12px;
+  display: grid; gap: 4px; align-content: start; min-width: 0; scroll-snap-align: start;
+}
+.song:hover { border-color: var(--accent); }
+.song[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.song-title { font-weight: 600; overflow-wrap: anywhere; }
+.song-meta { font-size: 0.85rem; color: var(--muted); overflow-wrap: anywhere; }
+.player {
+  display: grid; gap: 12px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px;
+}
+.player audio { width: 100%; }
+@media (max-width: 600px) { .player { padding: 12px; } }
+.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.col { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); min-width: 0; display: grid; grid-template-rows: auto 1fr; }
+@supports (grid-template-rows: subgrid) {
+  .col { grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
+}
+.col > header {
+  display: flex; align-items: baseline; align-content: start; flex-wrap: wrap; justify-content: space-between;
+  gap: 4px 12px; padding: 12px; border-bottom: 1px solid var(--line);
+}
+.wer { font: 500 0.875rem/1.2 var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.wer-note { flex-basis: 100%; }
+.lines { position: relative; list-style: none; margin: 0; padding: 4px; max-height: 340px; overflow-y: auto; }
+.line {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: baseline;
+  width: 100%; text-align: left; cursor: pointer;
+  background: none; border: 0; border-radius: var(--control-radius); padding: 4px 8px;
+  color: var(--ink); font: 0.95rem/1.4 var(--font-body);
+}
+.line time { font: 0.75rem/1.4 var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.line span { overflow-wrap: anywhere; }
+.line:hover { background: var(--accent-soft); }
+.line.active { background: var(--now); }
+.notice { padding: 12px 16px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted); }
+
+/* Findings */
+.findings { display: grid; gap: 28px; }
+.finding { display: grid; gap: 8px; max-width: 72ch; }
+.finding h3 { font-size: 1.15rem; }
+figure { margin: 0; display: grid; gap: 8px; }
+figure img { background: var(--figure); border-radius: var(--radius); padding: 12px; border: 1px solid var(--line); }
+figcaption { font-size: 0.9rem; color: var(--muted); max-width: 72ch; }
+.figure-row { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 24px; align-items: start; }
+@media (max-width: 800px) { .figure-row { grid-template-columns: 1fr; } }
+
+/* Pipeline strip */
+.pipeline { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; list-style: none; padding: 0; margin: 0; }
+.pipeline li { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-size: 0.95rem; }
+.pipeline li.arrow { border: 0; background: none; padding: 0; color: var(--muted); }
+.pipeline li em { font-style: normal; color: var(--muted); font-size: 0.85rem; display: block; }
+
+footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap stack">
+    <div class="masthead">
+      <p class="small">Audio Processing and Indexing · 2026 project</p>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/>
+        </svg>
+        <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m0-14-1.4 1.4M6.4 17.6 5 19"/>
+        </svg>
+      </button>
+    </div>
+    <h1>When does source separation help Whisper transcribe lyrics?</h1>
+    <p class="lede">On 79 Jam-ALT songs, we compared the full mix, vocals isolated with HTDemucs, and those vocals with 20% of the mix added back. We tested five Whisper models and three ways to segment the audio.</p>
+    <div class="answer">
+      <p><strong>Mix-back gave the lowest word error rate in all 15 combinations</strong> on the 59 held-out songs. Separated vocals alone helped tiny and base. For large-v2, the gains over the full mix fell short of statistical significance after correction for multiple comparisons.</p>
+    </div>
+    <div class="links">
+      <a class="button primary" href="paper.pdf">Read the paper (PDF)</a>
+      <a class="button" href="#demo">Try the demo</a>
+      <a class="button" href="https://github.com/YousefSwed/API-Final-Project">Code on GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="block" aria-labelledby="table-heading">
+    <div class="wrap stack">
+      <h2 id="table-heading">Word error rate by model</h2>
+      <p class="prose">Corpus word error rate (WER) in percent, scored with alt-eval. A green background marks the lowest WER in the table. We used 20 songs to choose settings and evaluated gains on the remaining 59.</p>
+      <div class="controls">
+        <div><span class="label" id="seg-label">Segmentation</span>
+          <span class="toggle" role="group" aria-labelledby="seg-label" id="seg-toggle">
+            <button type="button" data-seg="native" aria-pressed="true">Long-form</button>
+            <button type="button" data-seg="windows" aria-pressed="false">Overlapping windows</button>
+            <button type="button" data-seg="rms" aria-pressed="false">Vocal-activity clips</button>
+          </span>
+        </div>
+        <div><span class="label" id="set-label">Songs</span>
+          <span class="toggle" role="group" aria-labelledby="set-label" id="set-toggle">
+            <button type="button" data-set="all" aria-pressed="true">All 79</button>
+            <button type="button" data-set="held" aria-pressed="false">59 held out</button>
+          </span>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="results" aria-labelledby="table-heading" aria-describedby="table-note">
+          <thead>
+            <tr>
+              <th scope="col">Whisper</th>
+              <th scope="col"><span class="key key-mix"></span>Full mix</th>
+              <th scope="col"><span class="key key-vocals"></span>Separated vocals</th>
+              <th scope="col"><span class="key key-mixback20"></span>20% mix-back</th>
+            </tr>
+          </thead>
+          <tbody id="results-body"><tr><td colspan="4" class="small">Loading results</td></tr></tbody>
+        </table>
+      </div>
+      <p class="small" id="table-note">Values are means over three seeds, except large-v3, which is an extension with a single run.</p>
+    </div>
+  </section>
+
+  <section class="block" id="demo" aria-labelledby="demo-heading">
+    <div class="wrap stack">
+      <h2 id="demo-heading">Timed lyrics demo</h2>
+      <p class="prose">Choose a song and press play to follow the three transcripts. Select a line to jump to its start.</p>
+      <div class="songs" id="songs" role="group" aria-label="Demo songs"></div>
+      <div class="player">
+        <div class="controls">
+          <div><span class="label" id="size-label">Model</span>
+            <span class="toggle" role="group" aria-labelledby="size-label" id="size-toggle">
+              <button type="button" data-size="tiny" aria-pressed="false">tiny</button>
+              <button type="button" data-size="large-v2" aria-pressed="true">large-v2</button>
+            </span>
+          </div>
+          <div><span class="label" id="listen-label">Listen to</span>
+            <span class="toggle" role="group" aria-labelledby="listen-label" id="listen-toggle">
+              <button type="button" data-listen="mix" aria-pressed="true">Full mix</button>
+              <button type="button" data-listen="vocals" aria-pressed="false">Separated vocals</button>
+              <button type="button" data-listen="mixback20" aria-pressed="false">20% mix-back</button>
+            </span>
+          </div>
+        </div>
+        <!-- Whole-file preload, so seeking works even on servers without range requests. -->
+        <audio id="audio" controls preload="auto"></audio>
+        <p class="small" id="credit"></p>
+      </div>
+      <div class="columns" id="columns"><p class="notice">Loading the demo</p></div>
+      <p class="prose small">The player uses the same 16&nbsp;kHz mono audio as Whisper. Line starts come from Whisper's word timings. Across all 79 songs, large-v2 with mix-back had a median absolute error of 0.24&nbsp;s, and 88% of starts fell within 1&nbsp;s. Starts tended to be early. The analysis covers the 2,922 of 3,593 Jam-ALT lines whose first word could be matched.</p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="findings-heading">
+    <div class="wrap stack">
+      <h2 id="findings-heading">Findings</h2>
+      <div class="findings">
+        <figure>
+          <img src="figures/differences.svg" alt="Three bar charts, one per segmentation (long-form, overlapping windows, vocal-activity clips), showing the change in WER against the full mix for separated vocals (left, orange) and 20% mix-back (right, green) at each Whisper size from tiny to large-v2, with 95% intervals. Both inputs are well below zero for tiny and base. From small upwards separated vocals sit around zero or above, while mix-back stays 0.6 to 2.4 points below zero. Solid bars, which survive Holm's correction, appear only for tiny, base and small with vocal-activity clips." width="1025" height="347">
+          <figcaption>Change in WER points against the full mix on the 59 held-out songs, with 95% bootstrap intervals. Below zero is better than the mix. In each pair the left (orange) bar is separated vocals and the right (green) bar 20% mix-back (“Separated + post” in the legend). Solid bars remain statistically significant after Holm’s correction for 30 comparisons; pale bars could be chance.</figcaption>
+        </figure>
+        <div class="finding">
+          <h3>Separated vocals alone help tiny and base</h3>
+          <p>On the held-out songs, separated vocals cut tiny's WER by 4.7 to 6.4 points in every segmentation, and on base by 2.6 to 4.3, where the long-form gain of 2.6 does not survive correction. From small upwards they are level with the mix or worse, and large-v3 shows no gain either. With separated vocals large-v2 in long-form mode skips stretches of singing: deletions rise from 2,054 to 2,595 on all songs, 240 of those 542 in one song.</p>
+        </div>
+        <div class="finding">
+          <h3>Adding back 20% of the mix works better than filtering</h3>
+          <p>We tried seven post-processing steps on 20 tuning songs. A noise gate and spectral noise reduction did little or hurt. Adding a little of the original mix back to the vocals helped most, and on the held-out songs it has lower WER than the mix and the plain vocals in every configuration. For large-v2 it beats plain separation by 3.17 points in long-form mode and 2.32 with vocal-activity clips, both surviving correction. Its gains over the mix, 0.6 to 1.5 points, do not survive correction. Levels of 30, 50 and 100&nbsp;% were added later: 30&nbsp;% was best on average on the tuning songs (mostly through tiny), but on the held-out songs none of its differences from 20&nbsp;% survives correction.</p>
+        </div>
+        <div class="finding">
+          <h3>Overlapping windows add time on the full mix</h3>
+          <p>Cutting songs into 30&nbsp;s windows with 6&nbsp;s overlap gave no clear gain over Whisper's own long-form mode on the mix and took 39 to 56&nbsp;% longer there (41 to 65&nbsp;% averaged over the three inputs). On all songs the share of words in long runs of wrong words on the mix was lower with windows for tiny, small and medium but not for base or large-v2 (not tested for significance), and windows helped the separated vocals of small and the mix-back audio of base, both surviving correction.</p>
+        </div>
+        <div class="figure-row">
+          <div class="finding">
+            <h3>Medium with mix-back approaches large-v2 on the full mix</h3>
+            <p>On the held-out songs in long-form mode, medium with separation and mix-back reached 22.61% WER. Large-v2 on the full mix reached 22.12%. The 95% interval for the 0.49-point gap ran from −1.12 to +2.36. It spans zero and allows for medium to be up to 2.4 points worse.</p>
+            <p>Across all 79 songs, medium took 20.3 minutes including separation and used 3.0&nbsp;GB of peak GPU memory. Large-v2 took 17.7 minutes and used 5.5&nbsp;GB. HTDemucs accounted for 7.4 minutes of the medium runtime across 283 minutes of audio.</p>
+            <p>In three runs timed from Python startup to exit, the median was 20.0 minutes for medium with separation and 17.6 minutes for large-v2 on the mix. Separation and decoding ran 4 to 6% faster in these runs. The timings included audio and model loading, with about 3 seconds spent loading the model in either pipeline.</p>
+            <p>In the main grid the lowest WER is large-v2 on mix-back audio, with the vocal-activity clips decoded in one batched pass: 18.73&nbsp;% on all songs (18.93&nbsp;% held out), with 4.1 minutes of decoding instead of 17.7, though at a 6.9&nbsp;GB peak.</p>
+          </div>
+          <figure>
+            <img src="figures/cost.svg" alt="WER against total minutes for the three inputs in long-form mode. At each size the separated-plus-post point is lower than the mix point but further right, because separation adds 7.4 minutes, so at equal time the mix line is the lower one. Separated vocals alone lie above and to the right of the post line. Medium with post lands next to large-v2 on the mix." width="700" height="500">
+            <figcaption>WER on all 79 songs against total time in long-form mode, separation included. On all songs medium with mix-back is just below large-v2 on the mix (22.01 against 22.63&nbsp;%); on the held-out songs quoted above it is just above. Each line runs from tiny (top) to large-v2 (bottom).</figcaption>
+          </figure>
+        </div>
+        <div class="finding">
+          <h3>With batched clips, mix-back had more repetition loops</h3>
+          <p>With large-v2's batched decoder the share of words in long runs of wrong words was 1.37&nbsp;% with mix-back against 0.31&nbsp;% for the mix on all songs (1.21 against 0.43&nbsp;% on the held-out songs, where the interval includes zero). More than half of those words on all songs come from two reggae songs, one of them a tuning song, where Whisper repeats a phrase over and over. The last song in the demo is the other. With large-v3 the loops did not reappear: the share was 0.10&nbsp;% with mix-back against 0.61&nbsp;% for the mix.</p>
+        </div>
+        <div class="finding">
+          <h3>Mix-back also leads with mdx_extra and large-v3</h3>
+          <p>With mdx_extra in place of HTDemucs, the vocals alone help tiny (long-form and windows survive correction) and are level with the mix for large-v2, and mix-back gives the lowest WER in every combination. For large-v2 its gain over the mix survives correction in long-form mode only (2.35 points). No interval between the two separators excludes zero, though mdx_extra takes 21.7 minutes instead of 7.4 and peaks at 7.3&nbsp;GB instead of 1.4.</p>
+          <p>For large-v3, plain separation is no better than the mix and mix-back has the lowest WER in all three segmentations. It beats plain separation in long-form mode (2.86 points) and with windows (3.26) after correction; over the mix only the windows gain survives (2.25). With vocal-activity clips large-v3 on mix-back audio reaches 17.77&nbsp;% on all songs. On the held-out songs the three best pipelines (large-v2 with each separator, and large-v3, all on mix-back clips) are within 0.3 points of each other, so we don't rank them. Large-v3 on the plain mix with clips is close behind them.</p>
+          <p class="small">The extensions have one run each and were corrected within their own families of comparisons.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="method-heading">
+    <div class="wrap stack">
+      <h2 id="method-heading">Transcription pipeline</h2>
+      <ol class="pipeline" aria-label="Pipeline">
+        <li>Song<em>full mix</em></li><li class="arrow" aria-hidden="true">→</li>
+        <li>HTDemucs<em>vocal stem</em></li><li class="arrow" aria-hidden="true">→</li>
+        <li>+ 20&nbsp;% of the mix<em>post-processing</em></li><li class="arrow" aria-hidden="true">→</li>
+        <li>Segment audio<em>long-form, windows or clips</em></li><li class="arrow" aria-hidden="true">→</li>
+        <li>Whisper<em>tiny to large-v3</em></li><li class="arrow" aria-hidden="true">→</li>
+        <li>Scoring<em>WER (alt-eval tokens), IR10</em></li>
+      </ol>
+      <div class="prose stack">
+        <p>All decoding uses faster-whisper with beam size 5, the language given and no conditioning on previous text. Vocal-activity clips follow Syed et al. (2025): wherever the separated vocals are above 10&nbsp;% of their peak level counts as singing, and those stretches are merged into clips of up to 30&nbsp;s. IR10 is the share of words in runs of ten or more consecutive insertions, or of ten or more consecutive substitutions (a mixed run is split), in % of the reference words. Twenty songs, five per language, were used to choose every setting. Intervals come from a paired bootstrap over songs, and the main comparisons are corrected with Holm's method.</p>
+        <p class="small">Data: Jam-ALT v1.4.0 (79 songs in German, English, Spanish and French). Models: Whisper, HTDemucs, mdx_extra. Scoring: alt-eval. Hardware: one RTX 5070 laptop GPU with 8&nbsp;GB.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap stack">
+    <h2 id="credits">Song credits</h2>
+    <p class="prose small">The demo songs come from Jamendo through the Jam-ALT dataset. They were picked from held-out songs whose Creative Commons licences allow sharing changed copies: one per language where mix-back helped large-v2, and the song where it hurt most. They are examples, not a sample. The audio was converted to 16&nbsp;kHz mono, separated with HTDemucs, and mixed back at 20&nbsp;%, and it is shared under each song's own licence.</p>
+    <ul class="small" id="credit-list"></ul>
+  </div>
+</footer>
+
+<script>
+const INPUTS = ["mix", "vocals", "mixback20"];
+const NAMES = { mix: "Full mix", vocals: "Separated vocals", mixback20: "20% mix-back" };
+const LANGUAGES = { de: "German", en: "English", es: "Spanish", fr: "French" };
+const LICENCES = "https://creativecommons.org/share-your-work/cclicenses/";
+const state = { seg: "native", set: "all", song: 0, size: "large-v2", listen: "mix" };
+let demo = [], results = null;
+
+const $ = (id) => document.getElementById(id);
+const themeToggle = $("theme-toggle");
+const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+const activeTheme = () => themeRoot.dataset.theme ?? (systemTheme.matches ? "dark" : "light");
+
+function updateThemeToggle() {
+  themeToggle.setAttribute("aria-pressed", String(activeTheme() === "dark"));
+}
+
+themeToggle.addEventListener("click", () => {
+  const theme = activeTheme() === "dark" ? "light" : "dark";
+  themeRoot.dataset.theme = theme;
+  updateThemeToggle();
+  try {
+    localStorage.setItem(themeStorageKey, theme);
+  } catch {
+    // The selection still applies to the current page.
+  }
+});
+systemTheme.addEventListener("change", updateThemeToggle);
+updateThemeToggle();
+themeToggle.hidden = false;
+
+const audio = $("audio");
+const columns = $("columns");
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function esc(text) {
+  return String(text).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function stamp(t) {
+  return `[${String(Math.floor(t / 60)).padStart(2, "0")}:${(t % 60).toFixed(2).padStart(5, "0")}]`;
+}
+
+function press(group, key, value) {
+  for (const button of $(group).querySelectorAll("button")) {
+    button.setAttribute("aria-pressed", String(button.dataset[key] === value));
+  }
+}
+
+function renderTable() {
+  const key = state.set === "all" ? "wer_all" : "wer_held_out";
+  const rows = results.sizes.map((size) => ({
+    size,
+    values: INPUTS.map((input) => results.conditions[`${size}|${state.seg}|${input}`][key]),
+  }));
+  const overallBest = Math.min(...rows.flatMap((row) => row.values));
+  const winningRow = rows.find((row) => row.values.includes(overallBest));
+
+  $("results-body").innerHTML = rows.map((row) => {
+    const rowBest = Math.min(...row.values);
+    const winningColumn = row === winningRow ? row.values.indexOf(overallBest) : -1;
+    const cells = row.values.map((value, column) => {
+      const classes = value === rowBest ? ["best"] : [];
+      if (column === winningColumn) classes.push("overall-best");
+      return `<td${classes.length ? ` class="${classes.join(" ")}"` : ""}>${value.toFixed(2)}</td>`;
+    }).join("");
+    return `<tr><th scope="row">${row.size}</th>${cells}</tr>`;
+  }).join("");
+  $("table-note").textContent = state.seg === "rms"
+    ? "The large models decode vocal-activity clips in one batched pass without random fallback, so they are single runs (a second large-v2 run on the mix gave identical text); the smaller models decode them one at a time and are means over three seeds. large-v3 is an extension."
+    : "Means over three seeds, except large-v3, which is an extension with a single run.";
+}
+
+function renderSongs() {
+  $("songs").innerHTML = demo.map((song, i) => `
+    <button type="button" class="song" data-song="${i}" aria-pressed="${i === state.song}">
+      <span class="song-title">${esc(song.title)}</span>
+      <span class="song-meta">${esc(song.artist)} · ${LANGUAGES[song.language]} · ${esc(song.genre)}</span>
+    </button>`).join("");
+  $("credit-list").innerHTML = demo.map((song) =>
+    `<li>“${esc(song.title)}” by ${esc(song.artist)}, <a href="${LICENCES}">${esc(song.license_type.replace(/\s+/g, " "))}</a>, via Jamendo.</li>`).join("");
+}
+
+function renderColumns() {
+  const song = demo[state.song];
+  const runs = song.results[state.size];
+  const hurt = runs.mixback20.wer > runs.mix.wer;
+  columns.innerHTML = INPUTS.map((input) => {
+    const r = runs[input];
+    const lines = r.lines.map((line) => `
+      <li><button type="button" class="line" data-start="${line.start}" data-end="${line.end}">
+        <time>${stamp(line.start)}</time><span>${esc(line.text)}</span>
+      </button></li>`).join("");
+    const note = input === "mixback20" && hurt ? '<span class="small wer-note">Higher WER than the full mix</span>' : "";
+    return `<section class="col" aria-label="${NAMES[input]} transcript">
+      <header>
+        <h3><span class="key key-${input}"></span>${NAMES[input]}</h3>
+        <span class="wer">WER ${r.wer.toFixed(1)}%</span>
+        ${note}
+      </header>
+      <ol class="lines">${lines}</ol>
+    </section>`;
+  }).join("");
+  sync();
+}
+
+function loadAudio(keepPosition) {
+  const time = keepPosition ? audio.currentTime : 0;
+  const playing = keepPosition && !audio.paused;
+  audio.src = `audio/${demo[state.song].number}_${state.listen}.mp3`;
+  audio.addEventListener("canplaythrough", () => {
+    audio.currentTime = time;
+    if (playing) audio.play().catch(() => {});
+  }, { once: true });
+  const song = demo[state.song];
+  $("credit").textContent = `“${song.title}” by ${song.artist}, ${song.license_type.replace(/\s+/g, " ")}`;
+}
+
+function sync() {
+  const t = audio.currentTime;
+  for (const list of columns.querySelectorAll(".lines")) {
+    let active = null;
+    for (const button of list.querySelectorAll(".line")) {
+      const on = t >= +button.dataset.start && t < +button.dataset.end + 0.3;
+      button.classList.toggle("active", on);
+      if (on) active = button;
+    }
+    if (active && active !== list.current) {
+      list.current = active;
+      list.scrollTo({ top: active.offsetTop - list.clientHeight / 3, behavior: reduced ? "auto" : "smooth" });
+    }
+  }
+}
+
+let frame = 0;
+function tick() { sync(); frame = requestAnimationFrame(tick); }
+audio.addEventListener("play", () => { cancelAnimationFrame(frame); tick(); });
+audio.addEventListener("pause", () => cancelAnimationFrame(frame));
+audio.addEventListener("seeked", sync);
+// Without this a missing file fails silently and the player just stays at 0:00.
+audio.addEventListener("error", () => {
+  $("credit").textContent = `The ${NAMES[state.listen].toLowerCase()} audio for this song didn't load. If you're viewing the page locally, check that the web server (python -m http.server -d docs) is still running, then try again.`;
+});
+
+columns.addEventListener("click", (event) => {
+  const line = event.target.closest(".line");
+  if (!line) return;
+  audio.currentTime = +line.dataset.start;
+  audio.play().catch(() => {});
+});
+$("songs").addEventListener("click", (event) => {
+  const button = event.target.closest(".song");
+  if (!button) return;
+  state.song = +button.dataset.song;
+  for (const b of $("songs").querySelectorAll(".song")) b.setAttribute("aria-pressed", String(b === button));
+  loadAudio(false);
+  renderColumns();
+});
+$("seg-toggle").addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button || !results) return;
+  state.seg = button.dataset.seg; press("seg-toggle", "seg", state.seg); renderTable();
+});
+$("set-toggle").addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button || !results) return;
+  state.set = button.dataset.set; press("set-toggle", "set", state.set); renderTable();
+});
+$("size-toggle").addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button || !demo.length) return;
+  state.size = button.dataset.size; press("size-toggle", "size", state.size); renderColumns();
+});
+$("listen-toggle").addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button || !demo.length) return;
+  state.listen = button.dataset.listen; press("listen-toggle", "listen", state.listen); loadAudio(true);
+});
+
+// "no-cache" asks the server whether the data changed, so a regenerated results.json is never shadowed by an old copy.
+Promise.all([fetch("demo.json", { cache: "no-cache" }), fetch("results.json", { cache: "no-cache" })])
+  .then((responses) => Promise.all(responses.map((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })))
+  .then(([demoData, resultData]) => {
+    demo = demoData; results = resultData;
+    renderTable(); renderSongs(); loadAudio(false); renderColumns();
+  })
+  .catch((error) => {
+    console.error(error);
+    const message = "The results and demo load from files next to this page, which browsers block when it is opened straight from disk. Serve the folder instead, for example with: python -m http.server -d docs";
+    $("results-body").innerHTML = `<tr><td colspan="4" class="small">${message}</td></tr>`;
+    columns.innerHTML = `<p class="notice">${message}</p>`;
+  });
+</script>
+</body>
+</html>

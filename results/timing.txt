@@ -1,0 +1,24 @@
+﻿
+tiny mix
+  all 79 songs: 1573 of 3593 line starts: median error 0.18 s (median signed -0.05 s), 67 % within 0.3 s, 79 % within 0.5 s, 91 % within 1.0 s; matched words inside their line 91 %, within 1 s 97 %
+  5 demo songs: 61 of 200 line starts: median error 0.25 s (median signed -0.16 s), 56 % within 0.3 s, 66 % within 0.5 s, 82 % within 1.0 s; matched words inside their line 82 %, within 1 s 91 %
+
+tiny vocals
+  all 79 songs: 1765 of 3593 line starts: median error 0.14 s (median signed +0.02 s), 73 % within 0.3 s, 83 % within 0.5 s, 92 % within 1.0 s; matched words inside their line 92 %, within 1 s 96 %
+  5 demo songs: 88 of 200 line starts: median error 0.20 s (median signed +0.01 s), 60 % within 0.3 s, 66 % within 0.5 s, 73 % within 1.0 s; matched words inside their line 78 %, within 1 s 83 %
+
+tiny mixback20
+  all 79 songs: 1868 of 3593 line starts: median error 0.17 s (median signed -0.01 s), 70 % within 0.3 s, 82 % within 0.5 s, 92 % within 1.0 s; matched words inside their line 92 %, within 1 s 97 %
+  5 demo songs: 104 of 200 line starts: median error 0.19 s (median signed -0.09 s), 63 % within 0.3 s, 76 % within 0.5 s, 88 % within 1.0 s; matched words inside their line 88 %, within 1 s 97 %
+
+large-v2 mix
+  all 79 songs: 2878 of 3593 line starts: median error 0.26 s (median signed -0.25 s), 56 % within 0.3 s, 72 % within 0.5 s, 86 % within 1.0 s; matched words inside their line 91 %, within 1 s 99 %
+  5 demo songs: 154 of 200 line starts: median error 0.30 s (median signed -0.28 s), 49 % within 0.3 s, 67 % within 0.5 s, 83 % within 1.0 s; matched words inside their line 89 %, within 1 s 97 %
+
+large-v2 vocals
+  all 79 songs: 2848 of 3593 line starts: median error 0.19 s (median signed -0.18 s), 65 % within 0.3 s, 78 % within 0.5 s, 90 % within 1.0 s; matched words inside their line 92 %, within 1 s 99 %
+  5 demo songs: 159 of 200 line starts: median error 0.21 s (median signed -0.17 s), 58 % within 0.3 s, 70 % within 0.5 s, 88 % within 1.0 s; matched words inside their line 91 %, within 1 s 99 %
+
+large-v2 mixback20
+  all 79 songs: 2922 of 3593 line starts: median error 0.24 s (median signed -0.23 s), 60 % within 0.3 s, 74 % within 0.5 s, 88 % within 1.0 s; matched words inside their line 91 %, within 1 s 99 %
+  5 demo songs: 162 of 200 line starts: median error 0.30 s (median signed -0.24 s), 51 % within 0.3 s, 68 % within 0.5 s, 84 % within 1.0 s; matched words inside their line 87 %, within 1 s 96 %

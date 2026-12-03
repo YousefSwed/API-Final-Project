@@ -1,0 +1,202 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{url}
+
+\begin{document}
+
+\title{When Does Source Separation Help Whisper\\Transcribe Lyrics?}
+
+\author{\IEEEauthorblockN{Yousef Swed}
+\IEEEauthorblockA{Audio Processing and Indexing 2026}}
+
+\maketitle
+
+\begin{abstract}
+Separating the vocals from a song before transcribing it with Whisper sometimes helps and sometimes hurts, and earlier studies disagree. We test full mixes and HTDemucs vocals on Jam-ALT (79 songs in four languages) across five Whisper sizes and three ways of cutting a song into Whisper's 30\,s inputs. We also test seven ways of post-processing the separated vocals on 20 tuning songs and evaluate the best one on the other 59. Only the two smallest models show gains from plain separation that survive Holm correction. Adding 20\,\% of the mix back to the separated vocals gives a lower word error rate (WER) than both the mix and the plain vocals in all 15 combinations of model size and segmentation. After Holm correction it beats plain separation in 8 of 15 combinations, including two of the three for large-v2, but in the main grid its gain over the mix holds only for tiny, base and, in one segmentation, small. Filters that remove leftover bleed and noise did little or hurt on the tuning songs, and overlapping 30\,s windows gave no clear WER gain on the mix while taking 39--56\,\% longer. The lowest WER of the main grid, from large-v2 on mix-back audio cut at vocal activity, is 18.93\,\% on the held-out songs against 22.12\,\% for large-v2 on the mix in its own long-form mode. Decoding is about four times faster (4.1 against 17.7 minutes for all songs). Measured separation plus decoding takes 11.5 minutes. In the second-separator and Whisper large-v3 experiments, mix-back again has the lowest WER in every comparison. On the held-out songs the best pipelines of the three setups lie within 0.3 points of each other.
+\end{abstract}
+
+\section{Introduction}
+
+Lyrics transcription turns the singing in a song into written lyrics. Whisper~\cite{radford2023whisper} was trained on speech, and in a song the accompaniment masks parts of the voice. An obvious fix is to separate the vocals first, for example with HTDemucs~\cite{rouard2023htdemucs}, and transcribe the separated signal. Separation costs time, though, and its artifacts may cause errors of their own.
+
+Published results point in different directions. On Jam-ALT, C\'ifka et al.~\cite{cifka2024humans} found that HTDemucs vocals raised large-v2's WER from 27.9 to 33.5\,\%. Syed et al.~\cite{syed2025mss} found separated input roughly neutral (23.02 to 22.87\,\%), but used the separated vocals to find where singing occurs and cut the mix there, which lowered WER to 20.35\,\%. Both studies report the large Whisper models, and neither changed the separated audio before transcription.
+
+This project asks when separation pays off, along four lines:
+\begin{enumerate}
+\item \emph{Model size.} Does the effect of separation change from tiny to large-v2?
+\item \emph{Post-processing.} Can a simple step after separation remove the artifacts that hurt Whisper?
+\item \emph{Segmentation.} Whisper reads exactly 30\,s at a time. Do overlapping 30\,s windows beat Whisper's own long-form mode and Syed et al.'s vocal-activity clips?
+\item \emph{Cost.} Is a smaller model with separation a better use of time and memory than a larger model alone?
+\end{enumerate}
+We also break the results down by language and genre, and provide a demo that shows segment-timed lyrics.
+
+\section{Related work}
+
+Whisper decodes long audio by moving through it in 30\,s windows and restarting from the last predicted timestamp; when an output looks like a repetition loop or has a low average log-probability, it decodes again at a higher temperature~\cite{radford2023whisper}. C\'ifka et al.~\cite{cifka2024humans} introduced the Jam-ALT benchmark and the alt-eval scorer, which normalises lyrics before computing WER. Syed et al.~\cite{syed2025mss} studied separation for Whisper on Jam-ALT and MUSDB-ALT, introduced a vocal-activity detector based on the level of the separated vocals, and measured hallucinations with IR10, which their paper defines as the share of words in runs of ten or more insertions. For speech, Iwamoto et al.~\cite{iwamoto2022artifacts} showed that enhancement artifacts hurt recognition more than leftover noise does, and that adding some of the original signal back to the enhanced one reduces the damage.
+
+\section{Method}
+
+\subsection{Data and scoring}
+
+Jam-ALT v1.4.0 contains 79 songs: 20 each in German, English and Spanish and 19 in French, 283 minutes in total. The genre labels are uneven, so we report Pop (22 songs), Rock (16), Hip-Hop (9), Indie (8) and Reggae (7) on their own and pool the other 17 songs as Other. We score with alt-eval's tokeniser and report corpus WER, summing substitutions, deletions and insertions over all songs and dividing by the number of reference words. Our IR10 counts the words in runs of at least ten consecutive insertions or ten consecutive substitutions, as a percentage of the reference words; a run of mixed types is split. Including substitutions goes beyond the definition in Syed et al.~\cite{syed2025mss}, but it gives values close to theirs (1.33 against their 1.31\,\% for large-v2 on the mix in long-form mode), while counting insertions alone gives 0.30\,\%.
+
+\subsection{Inputs}
+
+\emph{Mix} is the song itself and \emph{Separated} is the vocal stem from HTDemucs (the \texttt{htdemucs} model) with its default settings. Both are converted to 16\,kHz mono. For post-processing we tested seven candidates on the separated vocals $v$, using the mix $m$ where needed: a gate that mutes frames below 10\,\% of the song's peak vocal level; mix-back $v + \alpha m$ with $\alpha \in \{0.05, 0.1, 0.2\}$; the gate applied after mix-back with $\alpha = 0.1$; and spectral gating with noisereduce~\cite{sainburg2020noisereduce,sainburg2019noisereduce} at full and half strength. The gate and spectral gating target leftover bleed and noise; mix-back restores some of what separation removed. \emph{Post} below means mix-back with $\alpha = 0.2$, the candidate chosen on the tuning songs (Section~\ref{sec:tuning}).
+
+\subsection{Segmentation and decoding}
+
+All runs use faster-whisper~\cite{fasterwhisper} in float16 with beam size 5, the language given and no conditioning on previous text, following Syed et al.
+\emph{Native long-form} is Whisper's own sliding decoder.
+\emph{Overlapping windows} cut the song into 30\,s windows that overlap by 6\,s, decode each window independently with word timestamps, and keep each word in the window whose half of the overlap contains the word's midpoint.
+\emph{Vocal-activity clips} port Syed et al.'s detector: frames of the separated vocals above 10\,\% of the peak level count as singing, gaps shorter than 1\,s are bridged, and the resulting segments are merged into clips of at most 30\,s. In the main grid the boundaries come from the HTDemucs vocals for every input. Tiny through medium decode the clips sequentially. Large-v2 uses batched decoding, with up to eight clips per batch and no temperature fallback, following Syed et al.\ This worked better for large-v2 on the tuning songs.
+
+\subsection{Protocol and statistics}
+\label{sec:protocol}
+
+Twenty songs (five per language, drawn with a fixed seed) were used to choose every setting: the window overlap, whether to keep Whisper's no-speech check (kept), the decoder for the clips, and the post-processing. We fixed the choice rule before looking at the other 59 songs, and all WER differences and significance claims for new methods use only those held-out songs. Error counts, IR10, cost and the language and genre table describe all 79 songs, so they include the tuning songs; where a result on the held-out songs differs, we say so. Baseline results on all 79 songs are reported for comparison with earlier work.
+
+The temperature fallback makes decoding random, so each run is seeded and runs in its own process. Every condition of the main grid has three seeds except large-v2's batched clips, which decode without fallback: a second run on the mix gave the same text for every song, so we ran those once. Across the 42 conditions with three seeds the standard deviation of corpus WER on all songs was 0.02 to 1.39 points. That is smaller than the uncertainty from the choice of songs (a bootstrap standard deviation of 1.5 to 3.4 points on the held-out songs) but close to the standard error of the paired differences from the mix (0.6 to 1.6). The intervals below resample songs only, so they contain no decoding noise, which matters most for conditions with one seed. The second and third seeds of small, medium and four large-v2 conditions (the three inputs with windows, and Post in long-form mode) were added after we had seen first results with one seed. They moved two of the differences in Section~\ref{sec:sizes} out of significance: 14 of the 30 differences from the mix survived correction in the first round and 12 do now, because Post with windows on small and on medium dropped out.
+
+Confidence intervals come from a paired bootstrap over songs with 10{,}000 resamples~\cite{bisani2004bootstrap}. Two-sided bootstrap $p$-values are corrected with Holm's method~\cite{holm1979} at 5\,\% within each family of comparisons: inputs against the mix (30 comparisons), Post against Separated (15), and segmentations against native long-form (30). With 200{,}000 resamples the same differences survive. Four survivors sit close to their threshold and drop out under some random seeds at 10{,}000: small's Post against the mix with clips, base's separated vocals against the mix with windows, large-v2's clips on the separated vocals, and base's Post with windows against long-form. A few non-survivors near the threshold enter under some seeds (medium's Post against its separated vocals with clips, and small's clips on the separated vocals), and among the extensions tiny's mdx\_extra vocals with windows and large-v3's Post in long-form mode are similarly borderline. Breakdowns by language and genre are descriptive and not corrected.
+
+After the main grid was finished we added three extensions, again with the comparisons fixed before their results: mix-back above 20\,\% (30, 50 and 100\,\% on the tuning songs, then 30\,\% on all songs), mdx\_extra as a second separator, and Whisper large-v3 (Section~\ref{sec:extensions}). Each has one seed and its own Holm family (12, 30 and 9 comparisons), so the families above keep their membership. The mdx\_extra vocal and mix-back runs use boundaries from their own vocal stems. The full-mix baseline uses HTDemucs boundaries. Large-v3 uses the large-v2 decoder settings without additional tuning.
+
+We time separation and decoding separately on an RTX~5070 laptop GPU with 8\,GB. The decoding timer starts after Whisper model loading and input preparation, including audio loading and mix-back. It includes clip detection where applicable. We add the measured separation time for separated inputs and for vocal-activity clips on any input. Peak GPU memory is read from the driver, because PyTorch cannot see CTranslate2's allocations. For the two pipelines compared in Section~\ref{sec:cost} we also timed whole runs, from starting Python to the end of the process: three each, in the order ABBAAB, each a fresh process that loads the models and audio and separates anew, with the models already downloaded and the file cache not cleared between runs.
+
+\section{Results}
+
+\subsection{Choosing the post-processing}
+\label{sec:tuning}
+
+The rule was to send the candidate with the largest mean WER gain over plain separated vocals, across tiny and large-v2 and all three segmentations, to the held-out songs. Mix-back at 20\,\% gained 3.57 points on average, against 3.38 at 10\,\% and 3.19 at 5\,\%. The gate with mix-back gained 1.12, the gate alone 0.42 and half-strength spectral gating 0.04, while full spectral gating lost 8.43 points. The candidates that remove leftover bleed and noise therefore did little or hurt. The three mix-back levels are close, and 20\,\% was the largest level tested here; Section~\ref{sec:extensions} tests higher ones.
+
+\begin{table*}[t]
+\centering
+\caption{WER and IR10 by model, segmentation and input. Sep.\ is the HTDemucs vocals; Post adds 20\,\% of the mix back to them. Bold marks the lowest value in each group of three. Values are means over three seeds, except for large-v2's vocal-activity clips, which use batched decoding and are deterministic.}
+\label{tab:wer}
+\small
+\input{tables/wer.tex}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/differences.pdf}
+\caption{WER change against the mix on the 59 held-out songs, with 95\,\% bootstrap intervals. Below zero is better than the mix. Solid bars survive Holm's correction within the 30 comparisons against the mix; pale bars do not. In each pair the left bar is Separated and the right Separated + post.}
+\label{fig:differences}
+\end{figure*}
+
+\subsection{Separation and post-processing by model size}
+\label{sec:sizes}
+
+Table~\ref{tab:wer} gives every condition, Fig.~\ref{fig:differences} the differences from the mix on held-out songs, and Table~\ref{tab:inputs} the same differences with intervals. The largest gains from plain separation are on tiny and base. On tiny it lowers WER by 4.7 to 6.4 points in every segmentation, and all three gains survive correction. On base it gains 2.6 to 4.3 points, and two of three survive. For small and above, no gain from plain separation survives correction. In long-form mode the change is $+3.15$ points for small (CI $+0.85$ to $+5.54$), $+1.06$ for medium and $+1.75$ for large-v2, and none of these survives correction. For large-v2 in long-form mode we measure 22.63\,\% on the mix and 23.81\,\% on the vocals across all songs. Syed et al.\ report 23.02 and 22.87\,\% with a different separator, and C\'ifka et al.\ a rise of 5.6 points, so our separation effect lies between theirs.
+
+Post gives the lowest WER in all 15 combinations, on all songs and on the held-out songs alike. Against plain separation it survives correction in 8 of 15 combinations, including large-v2 in long-form mode ($-3.17$, CI $-5.59$ to $-1.20$) and with vocal-activity clips ($-2.32$, CI $-4.26$ to $-0.72$). Against the mix it survives for tiny and base in all three segmentations and for small with clips, but not for medium or large-v2. The uncorrected estimates (long-form, windows, clips) are $-1.24$, $-1.93$ and $-1.28$ for medium, and $-1.42$, $-0.62$ and $-1.50$ for large-v2. So for large-v2 the safe claim is that mix-back repairs separation; all three estimates favour it over the mix, but that gain is not established.
+
+The error types show what mix-back changes. For large-v2 in long-form mode on all songs, separation trades substitutions for deletions: from 2563 to 2253 substitutions, but from 2054 to 2595 deletions (means over three seeds), because Whisper skips stretches of separated singing; one song holds 240 of the 542 extra deletions. With mix-back, deletions fall back to about the mix's level (2013 on all songs; on the held-out songs 1614 against 1475 for the mix and 1983 for separation), while substitutions stay as low as with separation (2153; 1548 against 1612 held out). This fits mix-back restoring part of what separation removed rather than cleaning the separated signal, though we did not test the mechanism directly. Iwamoto et al.\ saw a similar benefit from adding the input back after speech enhancement~\cite{iwamoto2022artifacts}.
+
+\begin{table*}[t]
+\centering
+\caption{Paired WER differences in points on the 59 held-out songs, with 95\,\% bootstrap intervals. Negative is better for the first-named input. $^*$ marks differences that survive Holm's correction at 5\,\% within their family: inputs against the mix (30 comparisons) or Post against Sep.\ (15).}
+\label{tab:inputs}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\input{tables/inputs.tex}
+\end{table*}
+
+\subsection{Segmentation}
+
+Table~\ref{tab:segmentation} compares each segmentation with native long-form decoding. Overlapping 30\,s windows gave no clear WER gain on the mix at any size (from $-1.84$ to $+0.53$ points), and they took 39 to 56\,\% longer on the mix (41 to 65\,\% averaged over the three inputs, Table~\ref{tab:cost}). They do help the separated vocals of small ($-2.71$, CI $-4.46$ to $-1.02$, survives correction), perhaps because decoding each window independently stops Whisper from skipping stretches of separated singing. Windows also lowered IR10 on the mix for tiny, small and medium on all songs, for example from 1.70 to 0.82\,\% for medium (Table~\ref{tab:wer}c), and on the held-out songs for base too (5.88 to 5.51\,\%), but not for large-v2, and we did not test these differences.
+
+Vocal-activity clips help most when the input is the separated vocals: $-2.70$ for base, $-3.34$ for small, $-1.80$ for medium and $-2.63$ for large-v2, of which base and large-v2 survive correction. For large-v2 the clips also switch to batched decoding, so that gain mixes the two changes. With the mix as input and batched decoding, large-v2's WER falls by 1.69 points on the held-out songs (CI of the difference $-2.94$ to $-0.48$), which does not survive correction among 30 comparisons. On all songs it falls by 2.51 points, from 22.63 to 20.13\,\%, in line with Syed et al.'s $-2.67$ (23.02 to 20.35\,\%). Only four segmentation differences survive: clips for the separated vocals of base and large-v2, windows for the separated vocals of small, and windows for Post on base.
+
+\begin{table}[t]
+\centering
+\caption{Segmentation against native long-form decoding on the 59 held-out songs, in WER points with 95\,\% intervals. $^*$ survives Holm's correction within these 30 comparisons.}
+\label{tab:segmentation}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{tables/segmentation.tex}
+\end{table}
+
+\subsection{Hallucinations}
+\label{sec:hallucinations}
+
+IR10 falls from 6--14\,\% for tiny to 0.8--2.4\,\% for medium and 0.3--1.6\,\% for large-v2 on all songs (Table~\ref{tab:wer}c), though large-v2 is not below medium in every column. On all songs Post has the lowest IR10 in 8 of the 12 combinations for tiny to medium and in none for large-v2; on the held-out songs it is lowest in 6 of the 12 and for large-v2 in long-form mode. With batched clips large-v2's IR10 is 1.37\,\% for Post against 0.31\,\% for the mix on all songs, and 1.21 against 0.43\,\% on the held-out songs, where the interval includes zero ($+0.78$ points, CI $-0.19$ to $+2.14$). Two reggae songs account for more than half of those words (93 and 79 of 317; the first is a tuning song). In both, Whisper repeats a phrase over and over. The batched decoder has no temperature fallback to stop such loops, but that alone does not explain the effect: large-v2's clips with the sequential decoder, which has fallback, reached an IR10 of 2.10\,\% on the mix in one seed, far above the batched 0.31\,\%. In long-form mode large-v2's IR10 on all songs is 1.57\,\% for Post against 1.33\,\% for the mix, but a single tuning song holds more than half of Post's words (208 of 365), and on the held-out songs Post is lower (0.72 against 1.45\,\%). So large-v2 with mix-back and batched clips had more long repetition loops than the mix, but we did not establish the effect. With large-v3 the loops did not reappear (Section~\ref{sec:extensions}).
+
+\subsection{Languages and genres}
+
+Table~\ref{tab:groups} breaks the long-form results down by language and genre. For tiny, separation helps in every language, most of all German ($-12.87$), and in every genre, though the Reggae interval just reaches zero (as does the English one on the held-out songs). For large-v2, separation hurts Spanish ($+6.03$, CI $+1.42$ to $+12.75$), Hip-Hop ($+2.17$) and Reggae ($+4.37$). Post brings these groups back to about the mix's level: Spanish $+0.20$, Hip-Hop $+0.36$ and Reggae $-2.64$, all with intervals that include zero. It also gains on German ($-4.18$), French ($-3.06$) and Rock ($-5.21$). These figures include the 20 tuning songs, among them 5 of the 7 reggae songs. For large-v2 on the held-out songs alone, the gains on German, French and Rock hold ($-2.96$, $-4.45$, $-5.43$), separation's loss is clearest for English ($+3.57$) and Hip-Hop ($+2.11$), and the Spanish interval crosses zero; only two reggae songs are held out, too few to judge. The groups have 7 to 22 songs (2 to 17 held out) and these intervals are not corrected, so they describe this dataset rather than genres in general.
+
+\begin{table*}[t]
+\centering
+\caption{WER differences against the mix by language and genre, native long-form, all 79 songs, with 95\,\% bootstrap intervals. Not corrected for multiple comparisons.}
+\label{tab:groups}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\input{tables/groups.tex}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Extensions: paired WER differences in points on the 59 held-out songs with 95\,\% bootstrap intervals. $^*$ marks differences that survive Holm's correction within that extension's family: (a)~9, (b)~30 and (c)~12 comparisons. Bold marks the lowest WER. Extensions have one seed. In (b) and (c) the mix and HTDemucs references are means over three seeds, except in batched clips; in (a) the references, and in (b) the MDX Sep.\ references, also have one seed. In (b), the clip rows against the mix compare pipelines with MDX boundaries for MDX inputs and HTDemucs boundaries for the mix. MDX Post and MDX Sep.\ use the same boundaries.}
+\label{tab:extensions}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{tables/extensions.tex}
+\end{table*}
+
+\subsection{Cost}
+\label{sec:cost}
+
+\begin{table}[t]
+\centering
+\caption{Decoding time for all 79 songs (283 minutes of audio), averaged over the three inputs, and peak GPU memory, the median over inputs, segmentations and seeds. For large-v2, the batched clips decoder's peak is in brackets. HTDemucs runs once per song, before decoding, and adds its time to every separated input and to clips on any input.}
+\label{tab:cost}
+\small
+\input{tables/cost.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/cost.pdf}
+\caption{WER against measured separation plus decoding time in native long-form mode. Each line runs from tiny (top left) to large-v2 (bottom right). The separated inputs include 7.4 minutes of separation.}
+\label{fig:cost}
+\end{figure}
+
+HTDemucs took 7.4 minutes for all 79 songs (3.9 to 8.7\,s per song) and 1.39\,GB of GPU memory (Table~\ref{tab:cost}). Because separation and decoding run one after the other, the pipeline's peak is the larger of the two. To compare a smaller model with separation against a larger model alone, we stay within one decoder (Fig.~\ref{fig:cost}). Medium with Post reaches 22.01\,\% on all songs in 20.3 minutes with a 2.99\,GB peak, against 22.63\,\% for large-v2 on the mix in 17.7 minutes with 5.50\,GB. On the held-out songs the difference is $+0.49$ points (CI $-1.12$ to $+2.36$), so we cannot tell medium with separation and mix-back apart from large-v2 alone, although it could be up to 2.4 points worse. It takes about a seventh more time and about half the memory. Timed end to end, they take 20.0 and 17.6 minutes (medians of three runs, each run within 0.2 minutes of its median), so medium takes 14\,\% longer; every run reproduced the grid's first seed word for word. Medium's time splits into 5.6 minutes of separation, 12.1 of decoding, 1.2 of reading audio and 1.0 of writing the vocals, plus 5\,s of imports and 3\,s of model loading; large-v2's into 17.0 minutes of decoding, 0.4 of reading audio and 9\,s of imports and loading. Separation with reading and writing (7.0 against 7.4 minutes) and decoding (by 4 to 6\,\%) ran faster than in the grid, so these totals lie below the sums above despite the extra steps. Across decoders, the lowest WER in the main grid is large-v2 on Post with batched vocal-activity clips: 18.73\,\% on all songs and $-3.19$ points against large-v2 on the mix in long-form mode on held-out songs (CI $-4.79$ to $-1.41$). Decoding takes 4.1 minutes against 17.7 for long-form decoding on the mix. Measured separation plus decoding takes 11.5 minutes, with a peak of 6.90\,GB.
+
+\subsection{Extensions}
+\label{sec:extensions}
+
+Table~\ref{tab:extensions} lists the three extensions on the held-out songs. They use one seed each and otherwise follow Section~\ref{sec:protocol}.
+
+\emph{Higher mix-back levels.} On the tuning songs the mean gain over plain separation was 4.32 points at 30\,\%, against 3.57 at 20\,\%, 3.47 at 50\,\% and 2.85 at 100\,\%, but the lead of 30\,\% comes from tiny (for large-v2 alone 50\,\% gains most), and the interval for 30 against 20\,\% includes zero ($-0.75$ points in WER, CI $-1.71$ to $+0.14$). By the rule we had fixed, the best level above 20\,\% then ran on all songs and 20\,\% stayed our main setting. On the held-out songs 30 and 20\,\% differ by $-1.14$ to $+0.26$ points and no difference survives correction, so we cannot tell the two levels apart. Against the mix, 30\,\% survives for tiny in all three segmentations and for large-v2 in long-form mode ($-1.65$, CI $-2.81$ to $-0.54$, $p=0.004$). The 20\,\% estimate there is similar ($-1.42$, CI $-2.67$ to $-0.22$, $p=0.020$) and is not significant after correction, in its family of 30 or in one of 12. The 30\,\% result rests on one seed, so we do not read it as 30\,\% working where 20\,\% does not.
+
+\emph{A second separator.} mdx\_extra's vocals behave much like HTDemucs's. Alone they help tiny ($-4.25$ to $-6.14$ points; long-form and windows survive) and are level with the mix for large-v2 ($-0.29$ to $+1.23$). With mix-back they beat the mix for tiny in all three segmentations and for large-v2 in long-form mode ($-2.35$, CI $-3.65$ to $-1.20$); the other two large-v2 estimates also favour mix-back but do not survive. This differs from HTDemucs, whose large-v2 gain over the mix survives nowhere in the main grid, although every interval between mdx\_extra and HTDemucs, with or without mix-back, includes zero. mdx\_extra costs more: 21.7 minutes against 7.4 for all songs, and a 7.32\,GB peak against 1.39\,GB.
+
+\emph{Large-v3.} Plain separated vocals are again no better than the mix ($+0.52$ to $+1.01$ points, all intervals include zero), and Post has the lowest WER in all three segmentations, on all songs and on the held-out songs. Against plain separation Post survives in long-form mode ($-2.86$) and with windows ($-3.26$). Against the mix only windows survive ($-2.25$, CI $-3.58$ to $-1.03$): long-form is $-2.00$ (CI $-3.46$ to $-0.49$) and clips $-0.49$ (CI $-1.52$ to $+0.61$). Large-v3 on Post with clips has the lowest WER we measured on all songs, 17.77\,\%, but this does not rank the pipelines. On the held-out songs the three best are within 0.3 points: large-v2 on mdx\_extra with mix-back 18.64\,\%, large-v3 with HTDemucs and mix-back 18.74\,\%, and large-v2 with HTDemucs and mix-back 18.93\,\%, all with clips. Large-v3 on the plain mix with clips, which uses separation only to find the boundaries, already reaches 19.23\,\%. The repetition loops of Section~\ref{sec:hallucinations} did not reappear: with clips, IR10 is 0.10\,\% for Post and 0.61\,\% for the mix on all songs (0.14 and 0.77\,\% held out).
+
+\section{Demo}
+
+The demo turns any song into segment-timed lyrics. By default it separates the vocals and adds 20\,\% of the mix back (the mix or the plain vocals can be chosen instead), then decodes vocal-activity clips for large-v2, the lowest WER of the main grid, and overlapping windows for the smaller models. Asking faster-whisper for word timestamps after batched decoding left the text unchanged, so for large-v2 the demo's WER equals the grid's on all five demo songs. The words are grouped into lines at pauses of at least 0.5\,s, at sentence ends or after ten words, and written as an LRC file. The project page plays five held-out songs whose licences allow sharing changed copies, one per language where mix-back helped large-v2 plus the song where it hurt most, with the lines of each input highlighted as the song plays. WER measures words, not timing, so we checked the timestamps against Jam-ALT's line timings. After aligning each transcript to the reference words, we compare the start of every reference line whose first word was matched with that word's start in the transcript. For large-v2 on mix-back audio this covers 2922 of 3593 lines on all songs: the median error is 0.24\,s, Whisper's times are usually early (median $-0.23$\,s), and 88\,\% of line starts are within 1\,s. 91\,\% of matched words fall inside their reference line. Tiny with windows matches fewer lines (1868) with a similar median error of 0.17\,s.
+
+\section{Limitations}
+
+The main grid has three seeds per condition rather than the five planned in our proposal, the extensions and the batched large-v2 clips have one run each, and 20 tuning songs proved a noisy guide: Post gained 0.03 points for large-v2 with clips on the tuning songs but 2.32 on the held-out songs. The second and third seeds of small, medium and four of the nine large-v2 conditions were added after the first results and changed two conclusions (Section~\ref{sec:protocol}). Our intervals resample songs and not decoding randomness. We tested two separators and one dataset, and the data do not separate the best mix-back levels or the best pipelines. IR10 and error counts were not tested for significance except where we give an interval. Timings come from one laptop GPU, and the driver's memory reading covers the whole card. Only the two Cost pipelines were timed end to end; the other decoding times leave out model and audio loading, while the separation times include reading and writing audio. Section~\ref{sec:protocol} lists the corrections we applied; the genre and language results, the comparisons between whole pipelines in the Cost section and comparisons between large-v3 and large-v2 were not corrected.
+
+\section{Conclusion}
+
+Only tiny and base show gains from plain separation that survive Holm correction. From small upwards the estimates favour two other uses of separation, as a guide for where to cut the song and as an input once 20\,\% of the mix is added back, but most of these gains over the plain mix do not survive correction. That simple mix-back step gave lower WER than both the mix and plain separation in every configuration we tested, and for every model size at least one of its gains over plain separation survived correction, whereas filters that remove leftover bleed and noise did little or hurt on the tuning songs, the only songs we ran them on. Its gain over the mix held after correction for tiny, base and, with clips, small, but not for medium or large-v2 in the main grid. In the second-separator and large-v3 experiments, mix-back again had the lowest WER in every comparison. For the large models its gain over the mix survived in one segmentation each: long-form for large-v2 with mdx\_extra and windows for large-v3 (for tiny with mdx\_extra it survived in all three). Overlapping 30\,s windows were not worth their extra time on the mix. Medium with separation and mix-back could not be told apart from large-v2 alone on the held-out songs ($+0.49$ points, CI $-1.12$ to $+2.36$) with about half the memory, and large-v2 with mix-back and batched vocal-activity clips gave the lowest WER of the main grid while being one of the fastest pipelines.
+
+The code, the per-run results and the scripts behind every table and figure are at \url{https://github.com/YousefSwed/API-Final-Project}, and the project page with the timed-lyrics demo is at \url{https://yousefswed.github.io/API-Final-Project/}. Jam-ALT v1.4.0 is at \url{https://huggingface.co/datasets/jamendolyrics/jam-alt}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

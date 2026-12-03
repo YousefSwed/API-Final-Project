@@ -1,0 +1,28 @@
+\begin{tabular}{lccccccccc}
+\toprule
+ & \multicolumn{3}{c}{Native long-form} & \multicolumn{3}{c}{Overlapping windows} & \multicolumn{3}{c}{Vocal-activity clips} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10}
+Whisper & Mix & Sep. & Post & Mix & Sep. & Post & Mix & Sep. & Post \\
+\midrule
+\multicolumn{10}{l}{\emph{(a) WER (\%), all 79 songs}} \\
+tiny & 63.83 & 57.07 & \textbf{54.73} & 62.43 & 57.46 & \textbf{54.07} & 63.18 & 56.47 & \textbf{54.26} \\
+base & 49.48 & 45.98 & \textbf{43.11} & 49.12 & 44.54 & \textbf{40.89} & 47.89 & 43.36 & \textbf{41.49} \\
+small & 31.92 & 33.62 & \textbf{29.48} & 30.65 & 31.52 & \textbf{29.01} & 31.09 & 30.56 & \textbf{28.47} \\
+medium & 25.16 & 25.21 & \textbf{22.01} & 23.83 & 24.00 & \textbf{21.64} & 22.70 & 22.67 & \textbf{21.01} \\
+large-v2 & 22.63 & 23.81 & \textbf{20.99} & 23.21 & 22.56 & \textbf{21.16} & 20.13 & 20.42 & \textbf{18.73} \\
+\midrule
+\multicolumn{10}{l}{\emph{(b) WER (\%), 59 held-out songs}} \\
+tiny & 62.41 & 56.09 & \textbf{54.51} & 60.57 & 55.83 & \textbf{53.37} & 62.27 & 55.92 & \textbf{54.56} \\
+base & 47.65 & 45.03 & \textbf{42.48} & 47.47 & 43.16 & \textbf{39.91} & 46.58 & 42.33 & \textbf{40.76} \\
+small & 30.34 & 33.49 & \textbf{28.67} & 29.78 & 30.78 & \textbf{27.93} & 30.80 & 30.15 & \textbf{28.41} \\
+medium & 23.85 & 24.91 & \textbf{22.61} & 23.60 & 24.08 & \textbf{21.67} & 22.64 & 23.11 & \textbf{21.36} \\
+large-v2 & 22.12 & 23.88 & \textbf{20.71} & 22.66 & 22.65 & \textbf{22.03} & 20.43 & 21.24 & \textbf{18.93} \\
+\midrule
+\multicolumn{10}{l}{\emph{(c) IR10 (\%), all 79 songs}} \\
+tiny & 11.73 & 8.68 & \textbf{7.63} & 9.63 & 7.29 & \textbf{6.17} & 14.08 & 10.94 & \textbf{8.72} \\
+base & 6.38 & 5.33 & \textbf{4.80} & 6.45 & 4.52 & \textbf{3.06} & 7.66 & \textbf{5.35} & 5.77 \\
+small & 2.24 & 2.46 & \textbf{1.39} & \textbf{1.36} & 1.37 & 1.54 & 2.76 & 2.29 & \textbf{2.25} \\
+medium & 1.70 & 2.36 & \textbf{1.33} & \textbf{0.82} & 1.23 & 1.11 & 1.21 & \textbf{1.03} & 1.17 \\
+large-v2 & \textbf{1.33} & 1.37 & 1.57 & 1.55 & \textbf{0.87} & 1.07 & \textbf{0.31} & 0.73 & 1.37 \\
+\bottomrule
+\end{tabular}

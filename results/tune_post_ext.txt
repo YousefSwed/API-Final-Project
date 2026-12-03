@@ -1,0 +1,84 @@
+﻿
+tiny native: plain vocals 60.14
+  gate         60.37  D1305 I383  vs vocals:  +0.24  CI -1.91 to +2.72
+  mixback5     55.92  D1125 I360  vs vocals:  -4.22  CI -7.22 to -0.83
+  mixback10    57.33  D876 I480  vs vocals:  -2.81  CI -5.76 to -0.04
+  mixback20    55.73  D1256 I381  vs vocals:  -4.40  CI -7.15 to -1.99
+  mixback30    54.86  D781 I429  vs vocals:  -5.27  CI -7.00 to -3.34
+  mixback50    57.78  D1151 I531  vs vocals:  -2.35  CI -5.37 to +0.55
+  mixback100   57.10  D798 I423  vs vocals:  -3.03  CI -5.89 to -0.26
+  gatemix10    57.03  D1278 I296  vs vocals:  -3.11  CI -6.92 to +0.44
+  spectral     68.79  D1579 I357  vs vocals:  +8.65  CI +5.13 to +12.40
+  spectral50   58.64  D1297 I305  vs vocals:  -1.50  CI -4.33 to +1.46
+
+tiny windows6: plain vocals 61.45
+  gate         59.24  D1160 I401  vs vocals:  -2.21  CI -7.54 to +2.02
+  mixback5     57.44  D957 I410  vs vocals:  -4.01  CI -6.83 to -1.80
+  mixback10    55.87  D974 I364  vs vocals:  -5.57  CI -11.21 to -1.21
+  mixback20    57.50  D1055 I469  vs vocals:  -3.95  CI -8.88 to +0.25
+  mixback30    55.51  D974 I340  vs vocals:  -5.94  CI -10.39 to -2.50
+  mixback50    55.97  D835 I397  vs vocals:  -5.48  CI -10.49 to -1.72
+  mixback100   57.85  D1211 I326  vs vocals:  -3.60  CI -9.47 to +0.88
+  gatemix10    57.07  D1097 I366  vs vocals:  -4.37  CI -9.92 to +0.15
+  spectral     70.32  D1573 I353  vs vocals:  +8.87  CI +4.97 to +12.31
+  spectral50   60.12  D1298 I319  vs vocals:  -1.33  CI -5.30 to +1.87
+
+tiny rms: plain vocals 56.54
+  gate         58.43  D630 I644  vs vocals:  +1.89  CI -4.01 to +9.65
+  mixback5     53.58  D547 I420  vs vocals:  -2.95  CI -6.15 to -0.53
+  mixback10    53.66  D579 I422  vs vocals:  -2.87  CI -6.63 to -0.03
+  mixback20    53.87  D562 I523  vs vocals:  -2.67  CI -4.61 to -0.78
+  mixback30    52.27  D598 I427  vs vocals:  -4.26  CI -8.22 to -1.60
+  mixback50    55.07  D613 I516  vs vocals:  -1.47  CI -3.67 to +0.48
+  mixback100   55.21  D582 I441  vs vocals:  -1.33  CI -5.14 to +1.76
+  gatemix10    54.91  D582 I469  vs vocals:  -1.63  CI -6.03 to +2.97
+  spectral     69.83  D590 I688  vs vocals: +13.29  CI +8.10 to +18.84
+  spectral50   60.28  D528 I750  vs vocals:  +3.74  CI -3.59 to +14.13
+
+large-v2 native: plain vocals 24.17
+  gate         21.03  D494 I199  vs vocals:  -3.14  CI -7.10 to +0.25
+  mixback5     19.91  D513 I158  vs vocals:  -4.26  CI -9.79 to +0.74
+  mixback10    20.11  D528 I156  vs vocals:  -4.06  CI -6.46 to -2.30
+  mixback20    18.50  D375 I195  vs vocals:  -5.67  CI -9.42 to -2.61
+  mixback30    18.74  D394 I207  vs vocals:  -5.43  CI -10.01 to -1.59
+  mixback50    18.01  D411 I157  vs vocals:  -6.16  CI -10.59 to -2.66
+  mixback100   20.40  D507 I206  vs vocals:  -3.77  CI -7.51 to -0.60
+  gatemix10    24.87  D475 I446  vs vocals:  +0.69  CI -4.73 to +5.72
+  spectral     28.94  D784 I235  vs vocals:  +4.77  CI +0.40 to +10.18
+  spectral50   24.22  D676 I217  vs vocals:  +0.05  CI -3.33 to +3.88
+
+large-v2 windows6: plain vocals 23.16
+  gate         22.80  D565 I215  vs vocals:  -0.36  CI -3.41 to +2.72
+  mixback5     21.00  D501 I202  vs vocals:  -2.16  CI -5.50 to +1.40
+  mixback10    20.08  D505 I164  vs vocals:  -3.08  CI -6.81 to +0.97
+  mixback20    18.46  D388 I206  vs vocals:  -4.70  CI -7.82 to -1.55
+  mixback30    19.99  D517 I175  vs vocals:  -3.17  CI -5.65 to -0.45
+  mixback50    19.39  D487 I184  vs vocals:  -3.77  CI -6.61 to -0.99
+  mixback100   19.67  D480 I155  vs vocals:  -3.49  CI -7.43 to +1.04
+  gatemix10    23.82  D639 I263  vs vocals:  +0.66  CI -1.95 to +3.62
+  spectral     31.89  D801 I344  vs vocals:  +8.73  CI +3.99 to +14.65
+  spectral50   21.47  D483 I223  vs vocals:  -1.69  CI -3.92 to +0.59
+
+large-v2 rms_batched: plain vocals 18.22
+  gate         19.26  D498 I124  vs vocals:  +1.04  CI +0.34 to +1.73
+  mixback5     16.67  D415 I115  vs vocals:  -1.55  CI -3.94 to +0.28
+  mixback10    16.31  D383 I106  vs vocals:  -1.91  CI -4.14 to +0.12
+  mixback20    18.19  D387 I174  vs vocals:  -0.03  CI -3.69 to +4.11
+  mixback30    16.39  D411 I100  vs vocals:  -1.83  CI -4.01 to -0.06
+  mixback50    16.62  D442 I95  vs vocals:  -1.59  CI -3.97 to +0.39
+  mixback100   16.31  D387 I106  vs vocals:  -1.91  CI -3.87 to -0.18
+  gatemix10    19.23  D562 I114  vs vocals:  +1.01  CI -2.53 to +5.60
+  spectral     24.49  D604 I135  vs vocals:  +6.27  CI +4.53 to +8.04
+  spectral50   18.69  D475 I130  vs vocals:  +0.47  CI -0.23 to +1.29
+
+Average WER gain over plain vocals, largest first
+  mixback30   +4.32  by cell [5.27, 5.94, 4.26, 5.43, 3.17, 1.83]
+  mixback20   +3.57  by cell [4.4, 3.95, 2.67, 5.67, 4.7, 0.03]
+  mixback50   +3.47  by cell [2.35, 5.48, 1.47, 6.16, 3.77, 1.59]
+  mixback10   +3.38  by cell [2.81, 5.57, 2.87, 4.06, 3.08, 1.91]
+  mixback5    +3.19  by cell [4.22, 4.01, 2.95, 4.26, 2.16, 1.55]
+  mixback100  +2.85  by cell [3.03, 3.6, 1.33, 3.77, 3.49, 1.91]
+  gatemix10   +1.12  by cell [3.11, 4.37, 1.63, -0.69, -0.66, -1.01]
+  gate        +0.42  by cell [-0.24, 2.21, -1.89, 3.14, 0.36, -1.04]
+  spectral50  +0.04  by cell [1.5, 1.33, -3.74, -0.05, 1.69, -0.47]
+  spectral    -8.43  by cell [-8.65, -8.87, -13.29, -4.77, -8.73, -6.27]

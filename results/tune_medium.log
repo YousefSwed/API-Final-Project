@@ -1,0 +1,12 @@
+﻿uv : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limit
+s and faster downloads.
+At line:1 char:420
++ ... 'medium') { uv run python -u experiment.py tune $size rms rms_batched ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+results\tuning\medium_mix_rms.json
+results\tuning\medium_mix_rms_batched.json
+results\tuning\medium_vocals_rms.json
+results\tuning\medium_vocals_rms_batched.json

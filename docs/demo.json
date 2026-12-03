@@ -1,0 +1,4477 @@
+[
+ {
+  "number": 1,
+  "title": "Vision",
+  "artist": "LUNABLIND",
+  "language": "en",
+  "genre": "Pop",
+  "license_type": "CC BY-NC",
+  "results": {
+   "tiny": {
+    "mix": {
+     "wer": 47.8,
+     "lines": [
+      {
+       "start": 3.88,
+       "end": 5.28,
+       "text": "Music"
+      },
+      {
+       "start": 23.38,
+       "end": 26.4,
+       "text": "I can inject my mind up, can I be tell"
+      },
+      {
+       "start": 26.4,
+       "end": 29.26,
+       "text": "the time I don't care though?"
+      },
+      {
+       "start": 29.5,
+       "end": 33.68,
+       "text": "I don't care though Since 30 messages drunk And 30"
+      },
+      {
+       "start": 33.68,
+       "end": 37.62,
+       "text": "messages drunk But I don't look No I can't be"
+      },
+      {
+       "start": 37.62,
+       "end": 41.84,
+       "text": "until I I cannot breathe"
+      },
+      {
+       "start": 42.46,
+       "end": 45.2,
+       "text": "You took it all on me"
+      },
+      {
+       "start": 46.1,
+       "end": 51.02,
+       "text": "Just suffocating please But since I"
+      },
+      {
+       "start": 53.02,
+       "end": 58.96,
+       "text": "I can't see for the first time"
+      },
+      {
+       "start": 61.02,
+       "end": 66.26,
+       "text": "And I can't see for the first time"
+      },
+      {
+       "start": 68.7,
+       "end": 74.42,
+       "text": "And I can't see for the first time"
+      },
+      {
+       "start": 75.38,
+       "end": 80.0,
+       "text": "and I can't sing for the first time"
+      },
+      {
+       "start": 87.7,
+       "end": 92.48,
+       "text": "You can't challenge easily, it's not making it easy But"
+      },
+      {
+       "start": 92.48,
+       "end": 93.48,
+       "text": "what was I expecting?"
+      },
+      {
+       "start": 94.08,
+       "end": 97.06,
+       "text": "It's a very fitting ending You see, I heard you"
+      },
+      {
+       "start": 97.06,
+       "end": 100.14,
+       "text": "burn well, it was never my And I was to"
+      },
+      {
+       "start": 100.14,
+       "end": 102.72,
+       "text": "clean up for myself And know what am I meant"
+      },
+      {
+       "start": 102.72,
+       "end": 106.28,
+       "text": "to help But I cannot breathe"
+      },
+      {
+       "start": 107.2,
+       "end": 109.6,
+       "text": "You took it all on me"
+      },
+      {
+       "start": 111.0,
+       "end": 112.32,
+       "text": "Get suffocating,"
+      },
+      {
+       "start": 114.16,
+       "end": 114.16,
+       "text": "breathe"
+      },
+      {
+       "start": 114.88,
+       "end": 118.66,
+       "text": "It seems I want you to be I'm not dead"
+      },
+      {
+       "start": 118.66,
+       "end": 122.14,
+       "text": "And I can't stay for the first time"
+      },
+      {
+       "start": 182.36,
+       "end": 188.74,
+       "text": "I can't see for the first time, I can't see"
+      },
+      {
+       "start": 188.74,
+       "end": 193.92,
+       "text": "for the first time, I can't see for the first"
+      },
+      {
+       "start": 193.92,
+       "end": 198.08,
+       "text": "time, For the first time For the first time"
+      },
+      {
+       "start": 198.78,
+       "end": 202.0,
+       "text": "I can't see for the first time"
+      },
+      {
+       "start": 202.6,
+       "end": 207.88,
+       "text": "I can't see for the first time I can't see"
+      },
+      {
+       "start": 207.88,
+       "end": 212.46,
+       "text": "for the first time For the first time For the"
+      },
+      {
+       "start": 212.46,
+       "end": 213.88,
+       "text": "first time"
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 38.5,
+     "lines": [
+      {
+       "start": 23.54,
+       "end": 26.1,
+       "text": "Back in a jacket, my mind up, can I be"
+      },
+      {
+       "start": 26.1,
+       "end": 27.0,
+       "text": "10 at a time?"
+      },
+      {
+       "start": 26.82,
+       "end": 31.8,
+       "text": "am, don't care no, I don't care no Since 30"
+      },
+      {
+       "start": 31.8,
+       "end": 36.36,
+       "text": "messages drunk and 30 messages drunk, but I don't look,"
+      },
+      {
+       "start": 36.66,
+       "end": 41.22,
+       "text": "no I can't be But to love, I cannot breathe,"
+      },
+      {
+       "start": 41.22,
+       "end": 45.06,
+       "text": "you took it all on me,"
+      },
+      {
+       "start": 46.5,
+       "end": 48.96,
+       "text": "can you suffricate and please"
+      },
+      {
+       "start": 49.72,
+       "end": 51.0,
+       "text": "And since I"
+      },
+      {
+       "start": 53.52,
+       "end": 62.68,
+       "text": "I can't see for the first time and I can't"
+      },
+      {
+       "start": 62.68,
+       "end": 66.64,
+       "text": "see for the first time and I can't see"
+      },
+      {
+       "start": 68.82,
+       "end": 73.32,
+       "text": "And I can't see for the first time, for the"
+      },
+      {
+       "start": 73.32,
+       "end": 75.1,
+       "text": "first time."
+      },
+      {
+       "start": 74.98,
+       "end": 80.0,
+       "text": "and I can't see for the first time."
+      },
+      {
+       "start": 88.4,
+       "end": 89.2,
+       "text": "You get jealous easily,"
+      },
+      {
+       "start": 90.32,
+       "end": 93.04,
+       "text": "you did not make it easy, but what was I"
+      },
+      {
+       "start": 93.04,
+       "end": 93.46,
+       "text": "expecting?"
+      },
+      {
+       "start": 93.98,
+       "end": 95.5,
+       "text": "It's a very Christian ending."
+      },
+      {
+       "start": 96.16,
+       "end": 98.34,
+       "text": "You see, I heard you back, well, it was never"
+      },
+      {
+       "start": 98.34,
+       "end": 99.22,
+       "text": "my intent."
+      },
+      {
+       "start": 98.72,
+       "end": 102.62,
+       "text": "intent, I was looking out for myself Not a moment,"
+      },
+      {
+       "start": 102.76,
+       "end": 105.82,
+       "text": "so hell, it's been an I can't not breathe"
+      },
+      {
+       "start": 106.9,
+       "end": 113.1,
+       "text": "You took your soul on me, it's just suffocatingly,"
+      },
+      {
+       "start": 114.52,
+       "end": 118.66,
+       "text": "it's But since I watched you leave, I'm not dead"
+      },
+      {
+       "start": 118.66,
+       "end": 127.86,
+       "text": "That can't see for the first time I can't see"
+      },
+      {
+       "start": 127.86,
+       "end": 136.8,
+       "text": "for the first time, I can't see for the first"
+      },
+      {
+       "start": 136.8,
+       "end": 141.96,
+       "text": "time, For the first time, for the first time, and"
+      },
+      {
+       "start": 141.96,
+       "end": 145.36,
+       "text": "I can't see for the first time."
+      },
+      {
+       "start": 171.74,
+       "end": 179.18,
+       "text": "there is no better solution, there is no better solution."
+      },
+      {
+       "start": 184.04,
+       "end": 186.96,
+       "text": "I can't see for the first time,"
+      },
+      {
+       "start": 187.62,
+       "end": 190.68,
+       "text": "I can't see for the first time."
+      },
+      {
+       "start": 190.68,
+       "end": 199.84,
+       "text": "I can't see for the first time, for I can't"
+      },
+      {
+       "start": 199.84,
+       "end": 204.16,
+       "text": "see you for the first time, I can't see you"
+      },
+      {
+       "start": 204.16,
+       "end": 208.44,
+       "text": "for the first time, I can't see you for the"
+      },
+      {
+       "start": 208.44,
+       "end": 209.64,
+       "text": "first time, I can't see you for the first time,"
+      },
+      {
+       "start": 209.64,
+       "end": 213.2,
+       "text": "for the first time, for the first time, for the"
+      },
+      {
+       "start": 213.2,
+       "end": 213.66,
+       "text": "first time, for the first time."
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 31.6,
+     "lines": [
+      {
+       "start": 23.22,
+       "end": 27.34,
+       "text": "Look at me, I can't even imagine what time?"
+      },
+      {
+       "start": 27.68,
+       "end": 32.26,
+       "text": "Don't care, no, I don't care, no Send 30 messages,"
+      },
+      {
+       "start": 32.72,
+       "end": 36.98,
+       "text": "drunk, and 30 messages, drunk But I don't look, no,"
+      },
+      {
+       "start": 37.12,
+       "end": 41.4,
+       "text": "I can't be until I can not breathe"
+      },
+      {
+       "start": 42.14,
+       "end": 45.14,
+       "text": "You took it all on me,"
+      },
+      {
+       "start": 46.62,
+       "end": 49.06,
+       "text": "you suffricating please"
+      },
+      {
+       "start": 49.84,
+       "end": 51.02,
+       "text": "But since I"
+      },
+      {
+       "start": 53.08,
+       "end": 58.0,
+       "text": "I can't see for the first time"
+      },
+      {
+       "start": 61.02,
+       "end": 65.34,
+       "text": "And I can't see for the first time And I"
+      },
+      {
+       "start": 65.34,
+       "end": 74.9,
+       "text": "can't see for the first time the first time,"
+      },
+      {
+       "start": 76.6,
+       "end": 81.0,
+       "text": "And I can't see for the first time"
+      },
+      {
+       "start": 87.74,
+       "end": 89.34,
+       "text": "You get jealous easily"
+      },
+      {
+       "start": 90.0,
+       "end": 93.04,
+       "text": "It did not make it easy But what was I"
+      },
+      {
+       "start": 93.04,
+       "end": 93.48,
+       "text": "expecting?"
+      },
+      {
+       "start": 93.94,
+       "end": 97.4,
+       "text": "It's a very fitting ending So I heard you back"
+      },
+      {
+       "start": 97.4,
+       "end": 100.62,
+       "text": "well It was never my intent I was looking out"
+      },
+      {
+       "start": 100.62,
+       "end": 104.06,
+       "text": "for myself And not a moment so hell But I"
+      },
+      {
+       "start": 104.06,
+       "end": 106.38,
+       "text": "cannot breathe"
+      },
+      {
+       "start": 107.2,
+       "end": 109.28,
+       "text": "You took it all on me"
+      },
+      {
+       "start": 110.64,
+       "end": 114.02,
+       "text": "You suffocate and breathe"
+      },
+      {
+       "start": 114.8,
+       "end": 119.26,
+       "text": "But since I watched you leave, I'm not dead And"
+      },
+      {
+       "start": 119.26,
+       "end": 122.18,
+       "text": "I can't see for the first time"
+      },
+      {
+       "start": 147.46,
+       "end": 159.52,
+       "text": "There is no better solution there is no better solution"
+      },
+      {
+       "start": 159.52,
+       "end": 167.24,
+       "text": "there is no better solution there is no better deduction"
+      },
+      {
+       "start": 167.24,
+       "end": 171.0,
+       "text": "there is no better solution"
+      },
+      {
+       "start": 171.52,
+       "end": 174.9,
+       "text": "there is no better deduction,"
+      },
+      {
+       "start": 175.46,
+       "end": 179.14,
+       "text": "there is no better solution."
+      },
+      {
+       "start": 184.04,
+       "end": 187.0,
+       "text": "I can't see for the first time,"
+      },
+      {
+       "start": 187.56,
+       "end": 191.0,
+       "text": "I can't see for the first time."
+      },
+      {
+       "start": 191.0,
+       "end": 195.76,
+       "text": "I can't see for the first time, for the first"
+      },
+      {
+       "start": 195.76,
+       "end": 200.7,
+       "text": "time For the first time I can't see you for"
+      },
+      {
+       "start": 200.7,
+       "end": 202.02,
+       "text": "the first time"
+      },
+      {
+       "start": 202.68,
+       "end": 206.0,
+       "text": "I can't see you for the first time"
+      },
+      {
+       "start": 206.6,
+       "end": 210.4,
+       "text": "I can't see you for the first time For the"
+      },
+      {
+       "start": 210.4,
+       "end": 213.98,
+       "text": "first time For the first time"
+      }
+     ]
+    }
+   },
+   "large-v2": {
+    "mix": {
+     "wer": 23.6,
+     "lines": [
+      {
+       "start": 23.48,
+       "end": 26.26,
+       "text": "Racking and jacking my mind up Can I be ten"
+      },
+      {
+       "start": 26.26,
+       "end": 26.92,
+       "text": "at a time?"
+      },
+      {
+       "start": 27.06,
+       "end": 31.72,
+       "text": "I don't care, no I don't care, no Send thirty"
+      },
+      {
+       "start": 31.72,
+       "end": 36.2,
+       "text": "messages drunk And dirty messages drunk But I don't look"
+      },
+      {
+       "start": 36.2,
+       "end": 40.66,
+       "text": "No, I can't be put to luck I cannot breathe"
+      },
+      {
+       "start": 40.66,
+       "end": 50.38,
+       "text": "You took your toll on me You're suffocating, please But"
+      },
+      {
+       "start": 50.38,
+       "end": 52.02,
+       "text": "since I watched you leave"
+      },
+      {
+       "start": 54.04,
+       "end": 62.64,
+       "text": "I can't see for the first time And I can't"
+      },
+      {
+       "start": 62.64,
+       "end": 71.04,
+       "text": "see for the first time And I can't see for"
+      },
+      {
+       "start": 71.04,
+       "end": 77.82,
+       "text": "the first time For the first time And I can't"
+      },
+      {
+       "start": 77.82,
+       "end": 80.08,
+       "text": "see for the first time"
+      },
+      {
+       "start": 88.08,
+       "end": 91.56,
+       "text": "You get jealous easily, it does not make it easy"
+      },
+      {
+       "start": 91.56,
+       "end": 93.44,
+       "text": "But what was I expecting,"
+      },
+      {
+       "start": 93.96,
+       "end": 96.92,
+       "text": "it's a very fitting ending You say I hurt you"
+      },
+      {
+       "start": 96.92,
+       "end": 100.22,
+       "text": "bad, well, it was never my intent I was looking"
+      },
+      {
+       "start": 100.22,
+       "end": 103.94,
+       "text": "out for myself, in order my mental health And I"
+      },
+      {
+       "start": 103.94,
+       "end": 105.44,
+       "text": "could not breathe,"
+      },
+      {
+       "start": 106.96,
+       "end": 113.06,
+       "text": "you took it all on me You're suffocating please"
+      },
+      {
+       "start": 114.77,
+       "end": 119.31,
+       "text": "But since I watched you leave I've noticed That I"
+      },
+      {
+       "start": 119.31,
+       "end": 128.25,
+       "text": "can't see for the first time I can't see for"
+      },
+      {
+       "start": 128.25,
+       "end": 129.55,
+       "text": "the first time"
+      },
+      {
+       "start": 134.0,
+       "end": 138.06,
+       "text": "And I can't see for the first time, for the"
+      },
+      {
+       "start": 138.06,
+       "end": 142.9,
+       "text": "first time, for the first time And I can't see"
+      },
+      {
+       "start": 142.9,
+       "end": 144.94,
+       "text": "for the first time"
+      },
+      {
+       "start": 148.34,
+       "end": 155.64,
+       "text": "There is no better deduction There is no better solution"
+      },
+      {
+       "start": 155.64,
+       "end": 163.26,
+       "text": "There is no better deduction There is no better solution"
+      },
+      {
+       "start": 163.26,
+       "end": 170.86,
+       "text": "There is no better deduction There is no better solution"
+      },
+      {
+       "start": 170.86,
+       "end": 176.34,
+       "text": "There is no better deduction There is no"
+      },
+      {
+       "start": 176.88,
+       "end": 178.58,
+       "text": "It's a solution"
+      },
+      {
+       "start": 183.54,
+       "end": 188.26,
+       "text": "I can't see you for the first time I can't"
+      },
+      {
+       "start": 188.26,
+       "end": 190.4,
+       "text": "see you for the first time"
+      },
+      {
+       "start": 211.5,
+       "end": 213.36,
+       "text": "For the first time"
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 14.6,
+     "lines": [
+      {
+       "start": 23.48,
+       "end": 26.28,
+       "text": "Racking and jacking my mind up Can I be 10"
+      },
+      {
+       "start": 26.28,
+       "end": 26.9,
+       "text": "the time?"
+      },
+      {
+       "start": 27.12,
+       "end": 31.72,
+       "text": "I don't care, no I don't care, no Send 30"
+      },
+      {
+       "start": 31.72,
+       "end": 36.24,
+       "text": "messages drunk And dirty messages drunk But I don't look"
+      },
+      {
+       "start": 36.24,
+       "end": 40.7,
+       "text": "No, I can't be put to luck I cannot breathe"
+      },
+      {
+       "start": 40.7,
+       "end": 50.36,
+       "text": "You took your toll on me You're suffocating, please But"
+      },
+      {
+       "start": 50.36,
+       "end": 52.04,
+       "text": "since I watched you leave"
+      },
+      {
+       "start": 54.04,
+       "end": 62.62,
+       "text": "I can't see for the first time And I can't"
+      },
+      {
+       "start": 62.62,
+       "end": 71.04,
+       "text": "see for the first time And I can't see for"
+      },
+      {
+       "start": 71.04,
+       "end": 77.82,
+       "text": "the first time, for the first time And I can't"
+      },
+      {
+       "start": 77.82,
+       "end": 80.1,
+       "text": "see for the first time"
+      },
+      {
+       "start": 88.08,
+       "end": 91.56,
+       "text": "He'd get jealous easily He did not make it easy"
+      },
+      {
+       "start": 91.56,
+       "end": 93.44,
+       "text": "Oh, what was I expecting?"
+      },
+      {
+       "start": 93.88,
+       "end": 96.92,
+       "text": "It's a very fitting ending You say I hurt you"
+      },
+      {
+       "start": 96.92,
+       "end": 97.3,
+       "text": "bad?"
+      },
+      {
+       "start": 97.38,
+       "end": 100.54,
+       "text": "Well, it was never my intent I was looking out"
+      },
+      {
+       "start": 100.54,
+       "end": 104.48,
+       "text": "for myself In order my mental health And I cannot"
+      },
+      {
+       "start": 104.48,
+       "end": 113.04,
+       "text": "breathe You took your toll on me You're suffocating, please"
+      },
+      {
+       "start": 114.77,
+       "end": 119.35,
+       "text": "But since I watched you leave I've noticed That I"
+      },
+      {
+       "start": 119.35,
+       "end": 128.17,
+       "text": "can't see for the first time I can't see for"
+      },
+      {
+       "start": 128.17,
+       "end": 129.57,
+       "text": "the first time"
+      },
+      {
+       "start": 134.0,
+       "end": 138.5,
+       "text": "I can't see for the first time, for the first"
+      },
+      {
+       "start": 138.5,
+       "end": 141.02,
+       "text": "time, for the first time."
+      },
+      {
+       "start": 141.54,
+       "end": 144.86,
+       "text": "And I can't see for the first time."
+      },
+      {
+       "start": 148.34,
+       "end": 155.62,
+       "text": "There is no better deduction There is no better solution"
+      },
+      {
+       "start": 155.62,
+       "end": 163.22,
+       "text": "There is no better deduction There is no better solution"
+      },
+      {
+       "start": 163.22,
+       "end": 170.9,
+       "text": "There is no better deduction There is no better solution"
+      },
+      {
+       "start": 170.9,
+       "end": 178.6,
+       "text": "There is no better deduction There is no MetaSolution"
+      },
+      {
+       "start": 183.54,
+       "end": 188.26,
+       "text": "I can't see you for the first time I can't"
+      },
+      {
+       "start": 188.26,
+       "end": 192.6,
+       "text": "see you for the first time I can't see you"
+      },
+      {
+       "start": 192.6,
+       "end": 197.06,
+       "text": "for the first time For the first time For the"
+      },
+      {
+       "start": 197.06,
+       "end": 201.34,
+       "text": "first time, yeah I can't see you for the first"
+      },
+      {
+       "start": 201.34,
+       "end": 206.82,
+       "text": "time I can't see you for the first time I"
+      },
+      {
+       "start": 206.82,
+       "end": 210.86,
+       "text": "can't see you for the first time For the first"
+      },
+      {
+       "start": 210.86,
+       "end": 213.36,
+       "text": "time For the first time"
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 13.6,
+     "lines": [
+      {
+       "start": 23.48,
+       "end": 26.28,
+       "text": "Racking and jacking my mind up Can I be telling"
+      },
+      {
+       "start": 26.28,
+       "end": 26.9,
+       "text": "the time?"
+      },
+      {
+       "start": 27.04,
+       "end": 31.72,
+       "text": "I don't care, no I don't care, no Send 30"
+      },
+      {
+       "start": 31.72,
+       "end": 36.22,
+       "text": "messages drunk And dirty messages drunk But I don't look"
+      },
+      {
+       "start": 36.22,
+       "end": 43.02,
+       "text": "No, I can't be told I cannot breathe You took"
+      },
+      {
+       "start": 43.02,
+       "end": 50.94,
+       "text": "your toll on me You're suffocating, please But since I"
+      },
+      {
+       "start": 50.94,
+       "end": 52.04,
+       "text": "watched you leave"
+      },
+      {
+       "start": 54.04,
+       "end": 62.64,
+       "text": "I can't see for the first time And I can't"
+      },
+      {
+       "start": 62.64,
+       "end": 71.04,
+       "text": "see for the first time And I can't see for"
+      },
+      {
+       "start": 71.04,
+       "end": 77.82,
+       "text": "the first time, for the first time And I can't"
+      },
+      {
+       "start": 77.82,
+       "end": 80.1,
+       "text": "see for the first time"
+      },
+      {
+       "start": 88.08,
+       "end": 91.56,
+       "text": "You get jealous easily It did not make it easy"
+      },
+      {
+       "start": 91.56,
+       "end": 93.44,
+       "text": "But what was I expecting?"
+      },
+      {
+       "start": 93.9,
+       "end": 96.92,
+       "text": "It's a very fitting ending You say I hurt you"
+      },
+      {
+       "start": 96.92,
+       "end": 100.2,
+       "text": "bad, well It was never my intent I was looking"
+      },
+      {
+       "start": 100.2,
+       "end": 103.96,
+       "text": "out for myself In order my mental health And I"
+      },
+      {
+       "start": 103.96,
+       "end": 112.18,
+       "text": "cannot breathe You took your toll on me You're suffocating"
+      },
+      {
+       "start": 112.18,
+       "end": 113.04,
+       "text": "please"
+      },
+      {
+       "start": 114.77,
+       "end": 119.35,
+       "text": "But since I watched you leave I've noticed That I"
+      },
+      {
+       "start": 119.35,
+       "end": 128.19,
+       "text": "can't see for the first time I can't see for"
+      },
+      {
+       "start": 128.19,
+       "end": 129.55,
+       "text": "the first time"
+      },
+      {
+       "start": 134.0,
+       "end": 138.06,
+       "text": "I can't see you for the first time, for the"
+      },
+      {
+       "start": 138.06,
+       "end": 142.86,
+       "text": "first time, for the first time And I can't see"
+      },
+      {
+       "start": 142.86,
+       "end": 144.88,
+       "text": "you for the first time"
+      },
+      {
+       "start": 148.34,
+       "end": 155.64,
+       "text": "There is no better deduction There is no better solution"
+      },
+      {
+       "start": 155.64,
+       "end": 163.22,
+       "text": "There is no better deduction There is no better solution"
+      },
+      {
+       "start": 163.22,
+       "end": 170.9,
+       "text": "There is no better deduction There is no better solution"
+      },
+      {
+       "start": 170.9,
+       "end": 176.38,
+       "text": "There is no better deduction There is no"
+      },
+      {
+       "start": 176.88,
+       "end": 178.62,
+       "text": "MetaSolution"
+      },
+      {
+       "start": 183.54,
+       "end": 188.26,
+       "text": "I can't see you for the first time I can't"
+      },
+      {
+       "start": 188.26,
+       "end": 192.6,
+       "text": "see you for the first time I can't see you"
+      },
+      {
+       "start": 192.6,
+       "end": 197.08,
+       "text": "for the first time For the first time, for the"
+      },
+      {
+       "start": 197.08,
+       "end": 202.04,
+       "text": "first time I can't see you for the first time"
+      },
+      {
+       "start": 202.04,
+       "end": 207.32,
+       "text": "I can't see you for the first time I can't"
+      },
+      {
+       "start": 207.32,
+       "end": 211.3,
+       "text": "see you for the first time For the first time"
+      },
+      {
+       "start": 211.5,
+       "end": 213.38,
+       "text": "For the first time"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "number": 2,
+  "title": "Freifliegen",
+  "artist": "Durch Dick und Dünn",
+  "language": "de",
+  "genre": "Rock",
+  "license_type": "CC BY-SA",
+  "results": {
+   "tiny": {
+    "mix": {
+     "wer": 67.4,
+     "lines": [
+      {
+       "start": 21.84,
+       "end": 29.68,
+       "text": "Ich will entfliehen, dem Käf ich dir mich hält,"
+      },
+      {
+       "start": 30.34,
+       "end": 37.52,
+       "text": "dass dich allein zurückfolge dem was mich hoch."
+      },
+      {
+       "start": 37.52,
+       "end": 49.04,
+       "text": "Nächte lang geredet, geweint geschwont personnt, gesteht auch endlich ja"
+      },
+      {
+       "start": 49.04,
+       "end": 58.76,
+       "text": "ein Asmacht macht nicht frei Ich wollte meinem Herstern Woher"
+      },
+      {
+       "start": 58.76,
+       "end": 61.0,
+       "text": "er ist aufruft"
+      },
+      {
+       "start": 61.56,
+       "end": 67.74,
+       "text": "Und klingt nicht frei von jeden's dran Ein Kälfte zu"
+      },
+      {
+       "start": 67.74,
+       "end": 73.08,
+       "text": "klein Sieht aus, was ich lieben bin."
+      },
+      {
+       "start": 74.8,
+       "end": 78.76,
+       "text": "Lebern, Lebern, Lebern, Lebern, Lebern."
+      },
+      {
+       "start": 78.76,
+       "end": 81.4,
+       "text": "Das wird wir geben,"
+      },
+      {
+       "start": 82.54,
+       "end": 89.24,
+       "text": "Könnt ich dir Schmerzer zerspannen, doch dies gebechnet."
+      },
+      {
+       "start": 89.78,
+       "end": 92.74,
+       "text": "Meine Freiheit gehört mir."
+      },
+      {
+       "start": 126.74,
+       "end": 132.14,
+       "text": "Keif die Chance Fass auf"
+      },
+      {
+       "start": 133.72,
+       "end": 137.0,
+       "text": "Befeier dich auf"
+      },
+      {
+       "start": 137.78,
+       "end": 140.1,
+       "text": "Befeier dich auf"
+      },
+      {
+       "start": 170.86,
+       "end": 177.04,
+       "text": "man nennt, Willung deiner Träume,"
+      },
+      {
+       "start": 178.66,
+       "end": 185.18,
+       "text": "will ich dir wünschen, er bauen ja eine neue Fett,"
+      },
+      {
+       "start": 185.18,
+       "end": 190.04,
+       "text": "Einen Käf des Heads"
+      },
+      {
+       "start": 248.82,
+       "end": 250.22,
+       "text": "Copyright WDR 2021"
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 47.4,
+     "lines": [
+      {
+       "start": 21.5,
+       "end": 24.66,
+       "text": "Ich will Lämflin,"
+      },
+      {
+       "start": 25.64,
+       "end": 29.92,
+       "text": "dem Käfig, der mich hält,"
+      },
+      {
+       "start": 30.46,
+       "end": 33.5,
+       "text": "lasst mich allein zurück."
+      },
+      {
+       "start": 34.08,
+       "end": 46.26,
+       "text": "Folge dem was mich rumt, nicht den Angerädet, geweint geschwohnfersinnt,"
+      },
+      {
+       "start": 46.4,
+       "end": 49.22,
+       "text": "gesteht doch endlich ja."
+      },
+      {
+       "start": 49.22,
+       "end": 53.3,
+       "text": "Einer's Smacht nicht frei."
+      },
+      {
+       "start": 53.8,
+       "end": 55.74,
+       "text": "Ich soll gemeinsam,"
+      },
+      {
+       "start": 57.2,
+       "end": 60.82,
+       "text": "woher es noch ruft."
+      },
+      {
+       "start": 61.94,
+       "end": 69.32,
+       "text": "Und flieg mich rein von jedem Song, ein kippliches Zugleim."
+      },
+      {
+       "start": 69.7,
+       "end": 73.0,
+       "text": "Für das was ich lebern will."
+      },
+      {
+       "start": 75.42,
+       "end": 77.42,
+       "text": "Lebern will,"
+      },
+      {
+       "start": 78.6,
+       "end": 81.68,
+       "text": "es wird wir geben,"
+      },
+      {
+       "start": 82.56,
+       "end": 85.5,
+       "text": "könnte ich dir schmerzerspann,"
+      },
+      {
+       "start": 86.0,
+       "end": 89.44,
+       "text": "doch die es gebe ich nicht."
+      },
+      {
+       "start": 89.44,
+       "end": 93.76,
+       "text": "Meine Freiheit gehört mir"
+      },
+      {
+       "start": 126.02,
+       "end": 129.84,
+       "text": "Reif die Chance,"
+      },
+      {
+       "start": 130.88,
+       "end": 137.46,
+       "text": "faszammutsch, befahre dich ja,"
+      },
+      {
+       "start": 137.98,
+       "end": 142.8,
+       "text": "befahre dich von mir."
+      },
+      {
+       "start": 145.36,
+       "end": 146.76,
+       "text": "Ah!"
+      },
+      {
+       "start": 147.82,
+       "end": 151.92,
+       "text": "Ich freue gemeinsam,"
+      },
+      {
+       "start": 153.6,
+       "end": 160.14,
+       "text": "wo wir es da ruft und fliegt mich frei von"
+      },
+      {
+       "start": 160.14,
+       "end": 166.78,
+       "text": "jedem Das vom Einkehrpilch ist zu klein Für das was"
+      },
+      {
+       "start": 166.78,
+       "end": 169.18,
+       "text": "ich lieben will"
+      },
+      {
+       "start": 170.56,
+       "end": 177.5,
+       "text": "Leber und will Erfüllung deiner Zweume,"
+      },
+      {
+       "start": 178.34,
+       "end": 183.68,
+       "text": "will ich dir wünschen, er bauen ja eine neue"
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 47.4,
+     "lines": [
+      {
+       "start": 21.5,
+       "end": 24.62,
+       "text": "Ich will Lämflin,"
+      },
+      {
+       "start": 25.6,
+       "end": 29.76,
+       "text": "dem Käfig der mich hält,"
+      },
+      {
+       "start": 30.52,
+       "end": 33.46,
+       "text": "lasst dich allein zurück."
+      },
+      {
+       "start": 34.04,
+       "end": 38.02,
+       "text": "Folge dem, was mich ruft,"
+      },
+      {
+       "start": 38.62,
+       "end": 45.74,
+       "text": "nicht den Angerätet, geweint geschwohnfersimmt,"
+      },
+      {
+       "start": 46.42,
+       "end": 49.28,
+       "text": "gesteht auch endlich ja."
+      },
+      {
+       "start": 49.28,
+       "end": 53.2,
+       "text": "Einer's macht nicht frei."
+      },
+      {
+       "start": 54.02,
+       "end": 60.86,
+       "text": "Ich soll gemeinsam herzten, woher es doch ruft."
+      },
+      {
+       "start": 61.92,
+       "end": 65.48,
+       "text": "Und flieg mich frei von jeden's dran."
+      },
+      {
+       "start": 65.52,
+       "end": 69.32,
+       "text": "Ein kebliches Zugleim."
+      },
+      {
+       "start": 69.72,
+       "end": 73.08,
+       "text": "Für das was ich lebern will."
+      },
+      {
+       "start": 77.78,
+       "end": 81.56,
+       "text": "Ich würde wir geben,"
+      },
+      {
+       "start": 82.56,
+       "end": 88.0,
+       "text": "könnte ich dir Schmerzer spannen, doch die es gebe ich"
+      },
+      {
+       "start": 88.0,
+       "end": 89.44,
+       "text": "nicht."
+      },
+      {
+       "start": 89.44,
+       "end": 93.5,
+       "text": "Meine Freiheit gehört mir"
+      },
+      {
+       "start": 126.0,
+       "end": 130.04,
+       "text": "Drift die Chance,"
+      },
+      {
+       "start": 132.42,
+       "end": 142.78,
+       "text": "Fasselutsch, defeier dich ja, defeier dich von mir."
+      },
+      {
+       "start": 148.72,
+       "end": 157.0,
+       "text": "Ich folge meine Pärzte, wo geh er erst da ruft"
+      },
+      {
+       "start": 157.0,
+       "end": 163.36,
+       "text": "Und fliegt mich frei von jedem Sam Ein Käppel ist"
+      },
+      {
+       "start": 163.36,
+       "end": 169.5,
+       "text": "zu klein Für das was ich lebern bin"
+      },
+      {
+       "start": 172.82,
+       "end": 182.36,
+       "text": "Leverndin Erbildung deiner Träume will ich dir wünschen, er bauen"
+      },
+      {
+       "start": 182.36,
+       "end": 188.06,
+       "text": "ja eine neue Ich habe es nicht mehr."
+      }
+     ]
+    }
+   },
+   "large-v2": {
+    "mix": {
+     "wer": 14.8,
+     "lines": [
+      {
+       "start": 22.42,
+       "end": 24.84,
+       "text": "Ich will entfliehen,"
+      },
+      {
+       "start": 25.52,
+       "end": 29.48,
+       "text": "dem Käfig, der mich hält."
+      },
+      {
+       "start": 30.06,
+       "end": 32.22,
+       "text": "Lass dich allein zurück,"
+      },
+      {
+       "start": 34.0,
+       "end": 37.26,
+       "text": "folge dem, was mich ruft."
+      },
+      {
+       "start": 38.23,
+       "end": 45.49,
+       "text": "Nächte lang geredet, geweint, geschworen, versinnt."
+      },
+      {
+       "start": 46.25,
+       "end": 49.23,
+       "text": "Gesteh doch endlich ein,"
+      },
+      {
+       "start": 50.05,
+       "end": 53.19,
+       "text": "all das macht nicht fein."
+      },
+      {
+       "start": 53.75,
+       "end": 57.09,
+       "text": "Ich folge meinem Herzen,"
+      },
+      {
+       "start": 57.79,
+       "end": 60.67,
+       "text": "woher es doch ruft."
+      },
+      {
+       "start": 61.49,
+       "end": 65.25,
+       "text": "und leg mich frei von jedem Zwang."
+      },
+      {
+       "start": 65.57,
+       "end": 71.73,
+       "text": "Ein Käfig ist zu klein für das, was ich leben"
+      },
+      {
+       "start": 71.73,
+       "end": 72.75,
+       "text": "will,"
+      },
+      {
+       "start": 73.73,
+       "end": 77.13,
+       "text": "leben will."
+      },
+      {
+       "start": 78.36,
+       "end": 81.34,
+       "text": "Ich würd viel geben,"
+      },
+      {
+       "start": 82.48,
+       "end": 89.34,
+       "text": "könnt ich dir Schmerz ersparen, doch dies geb ich nicht,"
+      },
+      {
+       "start": 89.74,
+       "end": 93.18,
+       "text": "meine Freiheit gehört mir."
+      },
+      {
+       "start": 126.42,
+       "end": 129.66,
+       "text": "Treib dich ab,"
+      },
+      {
+       "start": 130.88,
+       "end": 142.02,
+       "text": "wasserruf, befreie dich ab, befreie dich von mir."
+      },
+      {
+       "start": 149.49,
+       "end": 152.45,
+       "text": "Ich folge meinem Herzen,"
+      },
+      {
+       "start": 153.43,
+       "end": 160.69,
+       "text": "wo der Läster ruft und flieg' mich frei von jedem"
+      },
+      {
+       "start": 160.69,
+       "end": 161.23,
+       "text": "Zwang."
+      },
+      {
+       "start": 161.51,
+       "end": 167.77,
+       "text": "Ein Käfig ist zu klein für das, was ich lieben"
+      },
+      {
+       "start": 167.77,
+       "end": 168.71,
+       "text": "will."
+      },
+      {
+       "start": 171.37,
+       "end": 181.41,
+       "text": "Leben in Erfüllung deiner Träume will ich dir wünschen."
+      },
+      {
+       "start": 181.89,
+       "end": 185.11,
+       "text": "Erbau dir eine neue Welt,"
+      },
+      {
+       "start": 185.79,
+       "end": 189.77,
+       "text": "einen Käfig, der sie hält."
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 11.1,
+     "lines": [
+      {
+       "start": 22.42,
+       "end": 24.76,
+       "text": "Ich will entfliehen,"
+      },
+      {
+       "start": 25.54,
+       "end": 29.46,
+       "text": "dem Käfig, der mich hält."
+      },
+      {
+       "start": 30.3,
+       "end": 32.34,
+       "text": "Lass dich allein zurück,"
+      },
+      {
+       "start": 34.02,
+       "end": 37.26,
+       "text": "folge dem, was mich ruht."
+      },
+      {
+       "start": 38.23,
+       "end": 45.49,
+       "text": "Nächte lang geredet, geweint, geschworen, versinnt."
+      },
+      {
+       "start": 46.25,
+       "end": 49.33,
+       "text": "Gesteh doch endlich ein,"
+      },
+      {
+       "start": 50.07,
+       "end": 53.05,
+       "text": "all das macht nicht frei."
+      },
+      {
+       "start": 53.73,
+       "end": 57.11,
+       "text": "Ich folge meinem Herzen,"
+      },
+      {
+       "start": 57.73,
+       "end": 60.65,
+       "text": "woher es noch ruft."
+      },
+      {
+       "start": 61.49,
+       "end": 65.23,
+       "text": "und leg mich frei von jedem Zwang."
+      },
+      {
+       "start": 65.55,
+       "end": 71.71,
+       "text": "Ein Käppich ist zu klein für das, was ich leben"
+      },
+      {
+       "start": 71.71,
+       "end": 72.55,
+       "text": "will,"
+      },
+      {
+       "start": 73.99,
+       "end": 77.13,
+       "text": "leben will."
+      },
+      {
+       "start": 78.36,
+       "end": 81.52,
+       "text": "Es wird viel geben,"
+      },
+      {
+       "start": 82.42,
+       "end": 85.32,
+       "text": "könnte ich dir Schmerz ersparen,"
+      },
+      {
+       "start": 86.02,
+       "end": 89.34,
+       "text": "doch dies geb ich nicht."
+      },
+      {
+       "start": 89.74,
+       "end": 93.18,
+       "text": "Meine Freiheit gehört mir."
+      },
+      {
+       "start": 126.42,
+       "end": 129.78,
+       "text": "Greif die Chance,"
+      },
+      {
+       "start": 130.78,
+       "end": 136.78,
+       "text": "fasse Mut, befreie dich ja,"
+      },
+      {
+       "start": 137.58,
+       "end": 142.64,
+       "text": "befreie dich von mir."
+      },
+      {
+       "start": 149.49,
+       "end": 153.11,
+       "text": "Ich folge meinem Herzen,"
+      },
+      {
+       "start": 153.75,
+       "end": 156.75,
+       "text": "wo wer es doch ruft,"
+      },
+      {
+       "start": 157.71,
+       "end": 161.21,
+       "text": "und schmieg mich frei von jedem Zwang."
+      },
+      {
+       "start": 161.51,
+       "end": 167.69,
+       "text": "Ein Käfig ist zu klein für das, was ich leben"
+      },
+      {
+       "start": 167.69,
+       "end": 168.61,
+       "text": "will."
+      },
+      {
+       "start": 169.59,
+       "end": 182.27,
+       "text": "Leben will Erfüllung deiner Träume Will ich dir wünschen Erbau"
+      },
+      {
+       "start": 182.27,
+       "end": 189.79,
+       "text": "dir eine neue Welt Einen Käfig, der sie hält"
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 8.1,
+     "lines": [
+      {
+       "start": 22.42,
+       "end": 24.84,
+       "text": "Ich will entfliehen,"
+      },
+      {
+       "start": 25.54,
+       "end": 29.46,
+       "text": "dem Käfig, der mich hält."
+      },
+      {
+       "start": 30.32,
+       "end": 32.3,
+       "text": "Lass dich allein zurück,"
+      },
+      {
+       "start": 34.0,
+       "end": 37.26,
+       "text": "folge dem, was mich ruft."
+      },
+      {
+       "start": 38.23,
+       "end": 45.49,
+       "text": "Nächte lang geredet, geweint, geschworen, versinnt."
+      },
+      {
+       "start": 46.25,
+       "end": 49.23,
+       "text": "Gesteh doch endlich ein,"
+      },
+      {
+       "start": 50.05,
+       "end": 53.05,
+       "text": "all das macht nicht frei."
+      },
+      {
+       "start": 53.75,
+       "end": 57.09,
+       "text": "Ich folge meinem Herzen,"
+      },
+      {
+       "start": 57.77,
+       "end": 60.65,
+       "text": "woher es doch ruft."
+      },
+      {
+       "start": 61.49,
+       "end": 65.23,
+       "text": "und leg mich frei von jedem Zwang."
+      },
+      {
+       "start": 65.55,
+       "end": 71.71,
+       "text": "Ein Käppich ist zu klein für das, was ich leben"
+      },
+      {
+       "start": 71.71,
+       "end": 72.55,
+       "text": "will,"
+      },
+      {
+       "start": 74.01,
+       "end": 77.13,
+       "text": "leben will."
+      },
+      {
+       "start": 78.36,
+       "end": 81.38,
+       "text": "Es wird viel geben,"
+      },
+      {
+       "start": 82.36,
+       "end": 89.34,
+       "text": "könnte ich dir Schmerz erspannen, doch dies geb ich nicht."
+      },
+      {
+       "start": 89.74,
+       "end": 93.2,
+       "text": "Meine Freiheit gehört mir."
+      },
+      {
+       "start": 126.42,
+       "end": 129.76,
+       "text": "Greif die Chance,"
+      },
+      {
+       "start": 130.82,
+       "end": 141.98,
+       "text": "fasse Mut, befreie dich auch, befreie dich von mir."
+      },
+      {
+       "start": 149.49,
+       "end": 153.13,
+       "text": "Ich folge meinem Herzen,"
+      },
+      {
+       "start": 153.79,
+       "end": 156.75,
+       "text": "woher es da ruft,"
+      },
+      {
+       "start": 157.73,
+       "end": 161.23,
+       "text": "und flieg mich frei von jedem Zwang."
+      },
+      {
+       "start": 161.51,
+       "end": 167.69,
+       "text": "Mein Käfig ist zu klein für das, was ich leben"
+      },
+      {
+       "start": 167.69,
+       "end": 168.63,
+       "text": "will."
+      },
+      {
+       "start": 169.59,
+       "end": 182.25,
+       "text": "Leben will Erfüllung deiner Träume Will ich dir wünschen Erbau"
+      },
+      {
+       "start": 182.25,
+       "end": 189.79,
+       "text": "dir eine neue Welt Einen Käfig, der sie hält"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "number": 3,
+  "title": "Mère nature",
+  "artist": "LAW'",
+  "language": "fr",
+  "genre": "Rock",
+  "license_type": "CC BY-SA",
+  "results": {
+   "tiny": {
+    "mix": {
+     "wer": 82.6,
+     "lines": [
+      {
+       "start": 10.52,
+       "end": 11.8,
+       "text": "..."
+      },
+      {
+       "start": 17.94,
+       "end": 24.78,
+       "text": "La térémonie, J'aime en compte Je suis la mer Du"
+      },
+      {
+       "start": 24.78,
+       "end": 30.08,
+       "text": "désolzir Quand je m'énerve De trois voltons"
+      },
+      {
+       "start": 30.92,
+       "end": 35.98,
+       "text": "Un tir de l'huile Et un tour de monde Je"
+      },
+      {
+       "start": 35.98,
+       "end": 39.0,
+       "text": "ne peux pas nir Que l'avis m'est vu"
+      },
+      {
+       "start": 39.62,
+       "end": 45.8,
+       "text": "Mais pas te faire Une galette m'on se fait Je"
+      },
+      {
+       "start": 45.8,
+       "end": 49.64,
+       "text": "suis là Je suis là Je suis là Je"
+      },
+      {
+       "start": 50.56,
+       "end": 52.92,
+       "text": "a Tu vois qu'il en a,"
+      },
+      {
+       "start": 53.68,
+       "end": 58.84,
+       "text": "tu vois qu'il va Le bon nom, l'outil se trouve"
+      },
+      {
+       "start": 58.84,
+       "end": 66.84,
+       "text": "qu'il a De toute sa foule, tu vois C'est une"
+      },
+      {
+       "start": 66.84,
+       "end": 67.54,
+       "text": "vie,"
+      },
+      {
+       "start": 68.34,
+       "end": 72.04,
+       "text": "de l'huile, de l'huile On t'a convite,"
+      },
+      {
+       "start": 72.56,
+       "end": 76.46,
+       "text": "on t'a m'as ce que tu vois Après j'y vais"
+      },
+      {
+       "start": 76.46,
+       "end": 77.92,
+       "text": "Mais t'es au déla film"
+      },
+      {
+       "start": 78.88,
+       "end": 83.0,
+       "text": "Voici l'unce D'accord que tu te sens plus"
+      },
+      {
+       "start": 83.6,
+       "end": 84.46,
+       "text": "Et voici"
+      },
+      {
+       "start": 85.0,
+       "end": 90.96,
+       "text": "Je sens ta vie Tu te vois jamais Tout mes"
+      },
+      {
+       "start": 90.96,
+       "end": 96.82,
+       "text": "zombies Je suis là Je suis là Je suis là"
+      },
+      {
+       "start": 97.66,
+       "end": 102.52,
+       "text": "Je suis là Je suis là terme, tu es une"
+      },
+      {
+       "start": 102.52,
+       "end": 107.64,
+       "text": "fille d'art Le bon nom, tu es une fille d"
+      },
+      {
+       "start": 107.64,
+       "end": 111.32,
+       "text": "'art De toute la pourite, tu es"
+      },
+      {
+       "start": 113.78,
+       "end": 119.48,
+       "text": "J'aime trop la vie, de les sémeries J'aime trop la"
+      },
+      {
+       "start": 119.48,
+       "end": 124.96,
+       "text": "mort pour te laisser sourire M si je te me"
+      },
+      {
+       "start": 124.96,
+       "end": 126.12,
+       "text": "n'est celui-là"
+      },
+      {
+       "start": 127.06,
+       "end": 128.74,
+       "text": "Viens ton chambre,"
+      },
+      {
+       "start": 129.24,
+       "end": 134.0,
+       "text": "c'est l'équipe à l'heure Je suis là"
+      },
+      {
+       "start": 134.78,
+       "end": 138.28,
+       "text": "Je suis là, mais on a tu vois il là"
+      },
+      {
+       "start": 138.86,
+       "end": 143.32,
+       "text": "Je suis là, t'es au match, tu peux c'est pas"
+      },
+      {
+       "start": 143.32,
+       "end": 147.0,
+       "text": "De bon nom, plus c'est tout mon filat"
+      },
+      {
+       "start": 147.54,
+       "end": 153.32,
+       "text": "Ne plus d'appu les chioux au filat Je suis dans"
+      },
+      {
+       "start": 153.32,
+       "end": 159.44,
+       "text": "le majeur au filat Je suis d'appu les chioux au"
+      },
+      {
+       "start": 159.44,
+       "end": 166.68,
+       "text": "filat J'ai pas se tirer au filat J'ai pas se"
+      },
+      {
+       "start": 166.68,
+       "end": 170.0,
+       "text": "tirer au filat"
+      },
+      {
+       "start": 204.62,
+       "end": 207.76,
+       "text": "L'Ontario L'Ontario L'Ontario"
+      },
+      {
+       "start": 216.92,
+       "end": 222.48,
+       "text": "L'Ontario L'Ontario mais il n'y a pas du tout"
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 61.9,
+     "lines": [
+      {
+       "start": 5.72,
+       "end": 6.92,
+       "text": "..."
+      },
+      {
+       "start": 18.14,
+       "end": 20.0,
+       "text": "La téromanche,"
+      },
+      {
+       "start": 20.54,
+       "end": 22.0,
+       "text": "J'en avance,"
+      },
+      {
+       "start": 22.72,
+       "end": 27.48,
+       "text": "J'ai su la mer Tous les autres ayons Quand je"
+      },
+      {
+       "start": 27.48,
+       "end": 28.46,
+       "text": "m'énerve,"
+      },
+      {
+       "start": 29.02,
+       "end": 31.02,
+       "text": "de ou trois vacances,"
+      },
+      {
+       "start": 31.62,
+       "end": 32.8,
+       "text": "un petit délume,"
+      },
+      {
+       "start": 33.3,
+       "end": 35.18,
+       "text": "et un trou de monde,"
+      },
+      {
+       "start": 35.78,
+       "end": 40.24,
+       "text": "je ne peux pas dire que l'avis mes durs, je"
+      },
+      {
+       "start": 40.24,
+       "end": 44.3,
+       "text": "vais pas te faire de garder ma sphère,"
+      },
+      {
+       "start": 45.58,
+       "end": 46.92,
+       "text": "je suis là,"
+      },
+      {
+       "start": 47.68,
+       "end": 50.52,
+       "text": "je suis la mer virtue pour celui"
+      },
+      {
+       "start": 52.3,
+       "end": 57.04,
+       "text": "Je suis la terre, m'attue, je suis pas De bon"
+      },
+      {
+       "start": 57.04,
+       "end": 61.62,
+       "text": "nom pure, c'est étude, j'en suis là De tout d"
+      },
+      {
+       "start": 61.62,
+       "end": 64.0,
+       "text": "'appouris-tu"
+      },
+      {
+       "start": 65.74,
+       "end": 71.12,
+       "text": "J'ai bien envie de me pourrir un peu Qu'on t"
+      },
+      {
+       "start": 71.12,
+       "end": 71.84,
+       "text": "'as compris,"
+      },
+      {
+       "start": 72.64,
+       "end": 74.22,
+       "text": "dont masquer-tu bah"
+      },
+      {
+       "start": 75.04,
+       "end": 78.02,
+       "text": "Après j'ai vêt, Me dobbles la pileur."
+      },
+      {
+       "start": 79.4,
+       "end": 80.3,
+       "text": "Ronté lunettes,"
+      },
+      {
+       "start": 81.04,
+       "end": 83.08,
+       "text": "D'accord qu'est-ce qu'est-ce qu'on pule?"
+      },
+      {
+       "start": 83.84,
+       "end": 87.16,
+       "text": "Des fois que je sens d'avis,"
+      },
+      {
+       "start": 88.18,
+       "end": 89.3,
+       "text": "Je vais voir jamais,"
+      },
+      {
+       "start": 89.96,
+       "end": 92.34,
+       "text": "Il t'aud mes ans-vies."
+      },
+      {
+       "start": 93.5,
+       "end": 94.78,
+       "text": "Je suis là,"
+      },
+      {
+       "start": 95.64,
+       "end": 97.34,
+       "text": "Je suis là-mère nature,"
+      },
+      {
+       "start": 98.32,
+       "end": 103.24,
+       "text": "là, Je suis la terme, Tu veux se vivre"
+      },
+      {
+       "start": 104.42,
+       "end": 108.18,
+       "text": "Devant mon bureau, C'est sûr, Je suis là,"
+      },
+      {
+       "start": 109.02,
+       "end": 111.5,
+       "text": "De tout à pour étudier."
+      },
+      {
+       "start": 114.16,
+       "end": 117.9,
+       "text": "J'aime trop la vie, Pour te laisser mourir,"
+      },
+      {
+       "start": 118.92,
+       "end": 122.0,
+       "text": "J'aime trop la mort Pour te laisser sourir,"
+      },
+      {
+       "start": 122.7,
+       "end": 129.08,
+       "text": "Ben Même si je tourne la celui-là, Vais attention à"
+      },
+      {
+       "start": 129.08,
+       "end": 132.16,
+       "text": "ces liques qui valent,"
+      },
+      {
+       "start": 132.8,
+       "end": 134.48,
+       "text": "Je suis là."
+      },
+      {
+       "start": 135.2,
+       "end": 138.48,
+       "text": "Je suis là, mais on artue, je suis là."
+      },
+      {
+       "start": 139.34,
+       "end": 143.16,
+       "text": "Je suis la terre matue, je ne suis pas."
+      },
+      {
+       "start": 143.72,
+       "end": 147.0,
+       "text": "Devant nous purer les tuves en celui-là,"
+      },
+      {
+       "start": 148.0,
+       "end": 151.22,
+       "text": "De toute appouriture, on s'ilah"
+      },
+      {
+       "start": 152.0,
+       "end": 159.26,
+       "text": "Je suis l'ammerma, tu from s'ilah J'ai suite appouriture, je"
+      },
+      {
+       "start": 159.26,
+       "end": 164.3,
+       "text": "suis l'ammerma J'ai pas ce terrain, tu le s'ilah"
+      },
+      {
+       "start": 165.14,
+       "end": 168.18,
+       "text": "D'être ta mère là-dessus"
+      },
+      {
+       "start": 218.72,
+       "end": 222.96,
+       "text": "'eau pour étude"
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 55.5,
+     "lines": [
+      {
+       "start": 20.82,
+       "end": 26.2,
+       "text": "Je suis la mère, tous les océans,"
+      },
+      {
+       "start": 27.24,
+       "end": 28.13,
+       "text": "je m'énerve"
+      },
+      {
+       "start": 28.8,
+       "end": 33.92,
+       "text": "D'où tu vois votre temps Un petit délux et un"
+      },
+      {
+       "start": 33.92,
+       "end": 39.0,
+       "text": "tremblement Je ne peux pas dire que l'avez mes durs"
+      },
+      {
+       "start": 39.82,
+       "end": 45.8,
+       "text": "J'vais pas te faire une galette m'on se fait Je"
+      },
+      {
+       "start": 45.8,
+       "end": 51.0,
+       "text": "suis là Je suis la mer maturef dans celui-là"
+      },
+      {
+       "start": 51.68,
+       "end": 56.0,
+       "text": "Je suis là, mais on va, tu me suis pas"
+      },
+      {
+       "start": 56.0,
+       "end": 61.88,
+       "text": "Devant l'enbure, c'est sûr, j'en suis là De toute la"
+      },
+      {
+       "start": 61.88,
+       "end": 63.8,
+       "text": "pouritude"
+      },
+      {
+       "start": 65.86,
+       "end": 71.14,
+       "text": "J'ai bien envie de me couler un bon Qu'on t"
+      },
+      {
+       "start": 71.14,
+       "end": 71.92,
+       "text": "'as compris,"
+      },
+      {
+       "start": 72.7,
+       "end": 74.2,
+       "text": "ton masque est du bar"
+      },
+      {
+       "start": 75.04,
+       "end": 78.02,
+       "text": "Après j'y vais Me donner la filule"
+      },
+      {
+       "start": 79.0,
+       "end": 85.24,
+       "text": "Fronté lunette D'accord qu'est-ce que tu t'empires Des fois que"
+      },
+      {
+       "start": 85.24,
+       "end": 91.38,
+       "text": "je sens d'avis Je prévoie jamais Tout de mes ans"
+      },
+      {
+       "start": 91.38,
+       "end": 92.0,
+       "text": "vies"
+      },
+      {
+       "start": 92.94,
+       "end": 98.38,
+       "text": "Je suis là Je suis la mère nature Je suis"
+      },
+      {
+       "start": 98.38,
+       "end": 103.16,
+       "text": "là Je suis la termature, je suis bas"
+      },
+      {
+       "start": 104.38,
+       "end": 109.36,
+       "text": "Devant au bureau, c'est sûr, je suis là De toute"
+      },
+      {
+       "start": 109.36,
+       "end": 111.0,
+       "text": "apportitude"
+      },
+      {
+       "start": 113.86,
+       "end": 117.1,
+       "text": "J'aime trop la vie, de laisser mourir"
+      },
+      {
+       "start": 118.32,
+       "end": 122.0,
+       "text": "J'aime trop la mort pour te laisser sourir"
+      },
+      {
+       "start": 122.86,
+       "end": 129.32,
+       "text": "Même si je tourne la celui-là Vais attention à ces"
+      },
+      {
+       "start": 129.32,
+       "end": 136.26,
+       "text": "liques qui valent Je suis là Je suis la mère"
+      },
+      {
+       "start": 136.26,
+       "end": 141.3,
+       "text": "nature, je suis là Je suis la terre, ma tue,"
+      },
+      {
+       "start": 141.6,
+       "end": 146.5,
+       "text": "je suis pas Devant nous puissent suivre en celui"
+      },
+      {
+       "start": 147.94,
+       "end": 151.3,
+       "text": "De toute la pourite, tu veux c'est là"
+      },
+      {
+       "start": 151.88,
+       "end": 155.36,
+       "text": "Je suis la mer mature en filat"
+      },
+      {
+       "start": 156.46,
+       "end": 160.0,
+       "text": "J'ai suite la pourite, tu dis filat"
+      },
+      {
+       "start": 160.74,
+       "end": 164.34,
+       "text": "J'ai pas de tirat, tu veux c'est là"
+      },
+      {
+       "start": 165.22,
+       "end": 168.52,
+       "text": "D'être ta mer là, tu"
+      },
+      {
+       "start": 204.08,
+       "end": 206.48,
+       "text": "Je suis là,"
+      },
+      {
+       "start": 207.84,
+       "end": 210.7,
+       "text": "mais en nature tu es mal,"
+      },
+      {
+       "start": 212.34,
+       "end": 214.66,
+       "text": "pour y tu es là,"
+      },
+      {
+       "start": 219.48,
+       "end": 222.88,
+       "text": "pour étude"
+      }
+     ]
+    }
+   },
+   "large-v2": {
+    "mix": {
+     "wer": 18.9,
+     "lines": [
+      {
+       "start": 18.04,
+       "end": 23.3,
+       "text": "La terre est ma plus jeune enfant Je suis la"
+      },
+      {
+       "start": 23.3,
+       "end": 28.32,
+       "text": "mer, tous les océans Quand je m'énerve,"
+      },
+      {
+       "start": 28.84,
+       "end": 34.7,
+       "text": "deux ou trois volcans Un petit déluge et un tremblement"
+      },
+      {
+       "start": 34.7,
+       "end": 39.64,
+       "text": "Je ne peux pas dire que la vie m'est dure"
+      },
+      {
+       "start": 39.64,
+       "end": 44.16,
+       "text": "Je vais pas te faire une gueule d'atmosphère"
+      },
+      {
+       "start": 45.27,
+       "end": 46.57,
+       "text": "Je suis là,"
+      },
+      {
+       "start": 47.21,
+       "end": 51.13,
+       "text": "je suis la mer nature J'en suis là,"
+      },
+      {
+       "start": 52.01,
+       "end": 55.25,
+       "text": "je suis la terre mature Je suis bas,"
+      },
+      {
+       "start": 56.37,
+       "end": 59.87,
+       "text": "devant l'ombure c'est sûr J'en suis là,"
+      },
+      {
+       "start": 60.67,
+       "end": 63.15,
+       "text": "de toute appourriture"
+      },
+      {
+       "start": 66.07,
+       "end": 71.07,
+       "text": "J'ai bien envie de me couler un bain Prends ta"
+      },
+      {
+       "start": 71.07,
+       "end": 77.19,
+       "text": "combi, ton masque et tu vas Après j'irai me donner"
+      },
+      {
+       "start": 77.19,
+       "end": 83.07,
+       "text": "la pilule Prends tes lunettes, ta casquette et ton pull"
+      },
+      {
+       "start": 83.07,
+       "end": 89.33,
+       "text": "Des fois que je change d'avis Je ne prévois jamais"
+      },
+      {
+       "start": 89.33,
+       "end": 94.51,
+       "text": "toutes mes envies Je suis là"
+      },
+      {
+       "start": 95.44,
+       "end": 100.48,
+       "text": "Je suis la mère nature, j'en suis là Je suis"
+      },
+      {
+       "start": 100.48,
+       "end": 105.86,
+       "text": "la terre mature, je ne suis pas Devant nos puretés"
+      },
+      {
+       "start": 105.86,
+       "end": 110.96,
+       "text": "sûres, j'en suis là De toute apourriture"
+      },
+      {
+       "start": 114.0,
+       "end": 119.12,
+       "text": "J'aime trop la vie pour te laisser mourir J'aime trop"
+      },
+      {
+       "start": 119.12,
+       "end": 124.4,
+       "text": "la mort pour te laisser sourire Même si je te"
+      },
+      {
+       "start": 124.4,
+       "end": 132.86,
+       "text": "laisse celui-là Fais attention, c'est lui qui va là Je"
+      },
+      {
+       "start": 132.86,
+       "end": 133.56,
+       "text": "suis là"
+      },
+      {
+       "start": 134.74,
+       "end": 139.76,
+       "text": "Je suis la mer mature, j'en suis là Je suis"
+      },
+      {
+       "start": 139.76,
+       "end": 145.82,
+       "text": "la terre mature, je suis là Devant l'aubure, c'est sûr,"
+      },
+      {
+       "start": 145.92,
+       "end": 152.56,
+       "text": "j'en suis là De toute apourriture, je suis là Je"
+      },
+      {
+       "start": 152.56,
+       "end": 158.8,
+       "text": "suis la mer mature, j'en suis là J'essuie ta pourriture,"
+      },
+      {
+       "start": 159.0,
+       "end": 160.06,
+       "text": "j'y suis là"
+      },
+      {
+       "start": 160.91,
+       "end": 167.59,
+       "text": "J'ai pas tout érasé, c'est là D'être ta mère nature"
+      },
+      {
+       "start": 204.63,
+       "end": 213.69,
+       "text": "Je suis la mère nature Tu es ma nourriture Je"
+      },
+      {
+       "start": 213.69,
+       "end": 222.21,
+       "text": "suis la mère nature Tu es ma nourriture"
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 17.4,
+     "lines": [
+      {
+       "start": 18.04,
+       "end": 23.3,
+       "text": "La terre est ma plus jeune enfant Je suis la"
+      },
+      {
+       "start": 23.3,
+       "end": 28.32,
+       "text": "mer de tous les océans Quand je m'énerve,"
+      },
+      {
+       "start": 28.82,
+       "end": 34.86,
+       "text": "deux ou trois volcans Un petit déluge et un tremblement"
+      },
+      {
+       "start": 34.86,
+       "end": 39.18,
+       "text": "Je ne peux pas dire que la vie m'est dure"
+      },
+      {
+       "start": 39.18,
+       "end": 44.18,
+       "text": "Je vais pas te faire une gueule d'atmosphère"
+      },
+      {
+       "start": 45.27,
+       "end": 46.55,
+       "text": "Je suis là,"
+      },
+      {
+       "start": 47.63,
+       "end": 51.11,
+       "text": "je suis la mère nature J'en suis là,"
+      },
+      {
+       "start": 52.01,
+       "end": 56.67,
+       "text": "je suis la terre mature Je ne suis pas de"
+      },
+      {
+       "start": 56.67,
+       "end": 59.69,
+       "text": "bonne ou de pure césure J'en suis là,"
+      },
+      {
+       "start": 60.71,
+       "end": 63.09,
+       "text": "de toute apourriture"
+      },
+      {
+       "start": 66.07,
+       "end": 71.07,
+       "text": "J'ai bien envie de me pouler un bain Prends ta"
+      },
+      {
+       "start": 71.07,
+       "end": 71.93,
+       "text": "combi,"
+      },
+      {
+       "start": 72.57,
+       "end": 77.53,
+       "text": "ton masque et tu vas Après j'irai me doper la"
+      },
+      {
+       "start": 77.53,
+       "end": 83.99,
+       "text": "pilule Prends tes lunettes, ta casquette et ton pull Des"
+      },
+      {
+       "start": 83.99,
+       "end": 90.29,
+       "text": "fois que je change d'avis Je ne revois jamais toutes"
+      },
+      {
+       "start": 90.29,
+       "end": 94.47,
+       "text": "mes envies Je suis là"
+      },
+      {
+       "start": 95.44,
+       "end": 100.48,
+       "text": "Je suis la mère nature, j'en suis là Je suis"
+      },
+      {
+       "start": 100.48,
+       "end": 105.7,
+       "text": "la terre mature, je le suis bien Devant l'aubure, c"
+      },
+      {
+       "start": 105.7,
+       "end": 110.92,
+       "text": "'est sûr, j'en suis là De toute apourriture"
+      },
+      {
+       "start": 114.0,
+       "end": 119.14,
+       "text": "J'aime trop la vie pour te laisser mourir J'aime trop"
+      },
+      {
+       "start": 119.14,
+       "end": 124.4,
+       "text": "la mort pour te laisser sourire Même si je te"
+      },
+      {
+       "start": 124.4,
+       "end": 132.86,
+       "text": "laisse celui-là Fais attention à celui qui va là Je"
+      },
+      {
+       "start": 132.86,
+       "end": 133.66,
+       "text": "suis là"
+      },
+      {
+       "start": 134.74,
+       "end": 139.76,
+       "text": "Je suis la mer nature, j'en suis là Je suis"
+      },
+      {
+       "start": 139.76,
+       "end": 145.76,
+       "text": "la terre mature, j'le suis pas Devant l'aubure, c'est sûr,"
+      },
+      {
+       "start": 145.88,
+       "end": 151.42,
+       "text": "j'en suis là De toute ta pourriture, j'en suis là"
+      },
+      {
+       "start": 151.42,
+       "end": 157.5,
+       "text": "Je suis la mer mature, j'en suis là J'essuie ta"
+      },
+      {
+       "start": 157.5,
+       "end": 159.84,
+       "text": "pourriture, j'y suis là"
+      },
+      {
+       "start": 160.91,
+       "end": 166.63,
+       "text": "J'ai pas cette hériture que c'est là D'être ta mère"
+      },
+      {
+       "start": 166.63,
+       "end": 167.33,
+       "text": "nature"
+      },
+      {
+       "start": 204.63,
+       "end": 213.65,
+       "text": "Je suis là Mère nature, tu es ma pourriture Je"
+      },
+      {
+       "start": 213.65,
+       "end": 222.57,
+       "text": "suis là Mère nature, tu es ma pourriture"
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 13.9,
+     "lines": [
+      {
+       "start": 18.04,
+       "end": 23.3,
+       "text": "La terre est ma plus jeune enfant Je suis la"
+      },
+      {
+       "start": 23.3,
+       "end": 28.3,
+       "text": "mer de tous les océans Quand je m'énerve,"
+      },
+      {
+       "start": 28.8,
+       "end": 34.86,
+       "text": "deux ou trois volcans Un petit déluge et un tremblement"
+      },
+      {
+       "start": 34.86,
+       "end": 39.42,
+       "text": "Je ne peux pas dire que la vie m'est dure"
+      },
+      {
+       "start": 39.42,
+       "end": 44.2,
+       "text": "Je vais pas te faire une gueule d'atmosphère"
+      },
+      {
+       "start": 45.27,
+       "end": 46.55,
+       "text": "Je suis là,"
+      },
+      {
+       "start": 47.63,
+       "end": 51.11,
+       "text": "je suis la mère nature J'en suis là,"
+      },
+      {
+       "start": 52.01,
+       "end": 56.65,
+       "text": "je suis la terre mature Je ne suis pas de"
+      },
+      {
+       "start": 56.65,
+       "end": 59.79,
+       "text": "bonne augure, c'est sûr J'en suis là,"
+      },
+      {
+       "start": 60.71,
+       "end": 63.07,
+       "text": "de toute apourriture"
+      },
+      {
+       "start": 66.07,
+       "end": 71.07,
+       "text": "J'ai bien envie de me couler un bain Prends ta"
+      },
+      {
+       "start": 71.07,
+       "end": 77.19,
+       "text": "combi, ton masque et tu bars Après j'irai me donner"
+      },
+      {
+       "start": 77.19,
+       "end": 83.05,
+       "text": "la pilule Prends tes lunettes, ta casquette et ton pull"
+      },
+      {
+       "start": 83.05,
+       "end": 90.31,
+       "text": "Des fois que je change d'avis Je prévois jamais toutes"
+      },
+      {
+       "start": 90.31,
+       "end": 94.61,
+       "text": "mes envies Je suis là"
+      },
+      {
+       "start": 95.44,
+       "end": 100.48,
+       "text": "Je suis la mère nature, j'en suis là Je suis"
+      },
+      {
+       "start": 100.48,
+       "end": 105.56,
+       "text": "la terre mature, je le suis bien Devant nos murs"
+      },
+      {
+       "start": 105.56,
+       "end": 111.2,
+       "text": "c'est sûr, j'en suis là De toute apourriture"
+      },
+      {
+       "start": 114.0,
+       "end": 119.12,
+       "text": "J'aime trop la vie pour te laisser mourir J'aime trop"
+      },
+      {
+       "start": 119.12,
+       "end": 124.26,
+       "text": "la mort pour te laisser sourire Même si je te"
+      },
+      {
+       "start": 124.26,
+       "end": 132.88,
+       "text": "nais celui-là Fais attention à celui qui va là Je"
+      },
+      {
+       "start": 132.88,
+       "end": 133.64,
+       "text": "suis là"
+      },
+      {
+       "start": 134.74,
+       "end": 139.76,
+       "text": "Je suis la mer mature J'en suis là Je suis"
+      },
+      {
+       "start": 139.76,
+       "end": 144.82,
+       "text": "la terre mature Je ne suis pas Devant nos pures"
+      },
+      {
+       "start": 144.82,
+       "end": 150.64,
+       "text": "césures J'en suis là De toute ta pourriture Je suis"
+      },
+      {
+       "start": 150.64,
+       "end": 156.84,
+       "text": "là Je suis la mer mature J'en suis là J"
+      },
+      {
+       "start": 156.84,
+       "end": 159.84,
+       "text": "'essuie ta pourriture J'y suis là"
+      },
+      {
+       "start": 160.91,
+       "end": 166.63,
+       "text": "J'ai pas ce télérature, je suis là D'être ta mère"
+      },
+      {
+       "start": 166.63,
+       "end": 167.53,
+       "text": "nature"
+      },
+      {
+       "start": 204.63,
+       "end": 213.69,
+       "text": "Je suis la mère nature Tu es ma pourriture Je"
+      },
+      {
+       "start": 213.69,
+       "end": 222.45,
+       "text": "suis la mère nature Tu es ma pourriture"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "number": 4,
+  "title": "Disparan",
+  "artist": "CRIATURA",
+  "language": "es",
+  "genre": "Rock",
+  "license_type": "CC BY-NC-SA",
+  "results": {
+   "tiny": {
+    "mix": {
+     "wer": 95.4,
+     "lines": [
+      {
+       "start": 1.66,
+       "end": 3.52,
+       "text": "¿Qué es esto?"
+      },
+      {
+       "start": 74.96,
+       "end": 75.9,
+       "text": "mal, ¿no?"
+      },
+      {
+       "start": 75.9,
+       "end": 76.46,
+       "text": "¡Es una línea!"
+      },
+      {
+       "start": 77.06,
+       "end": 79.28,
+       "text": "¡Y que vas a la cabeza, que tú quisiera!"
+      },
+      {
+       "start": 79.96,
+       "end": 81.38,
+       "text": "¡Get a and!"
+      },
+      {
+       "start": 81.42,
+       "end": 81.84,
+       "text": "¡Sugar!"
+      },
+      {
+       "start": 82.42,
+       "end": 82.7,
+       "text": "¡Sugar!"
+      },
+      {
+       "start": 84.02,
+       "end": 84.66,
+       "text": "¡Ludar!"
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 67.0,
+     "lines": [
+      {
+       "start": 50.58,
+       "end": 58.64,
+       "text": "suetparan La piel hay que atentar No creen, son útas"
+      },
+      {
+       "start": 58.64,
+       "end": 63.58,
+       "text": "que es mejor La señalca, no creen"
+      },
+      {
+       "start": 64.54,
+       "end": 67.96,
+       "text": "La cruzar, no es la vida O sea, pará por"
+      },
+      {
+       "start": 67.96,
+       "end": 71.22,
+       "text": "el sitio O lo que era por estar Tó a"
+      },
+      {
+       "start": 71.22,
+       "end": 72.58,
+       "text": "la pizza Hey,"
+      },
+      {
+       "start": 73.08,
+       "end": 75.7,
+       "text": "yo, tú y que más Los que vanas!"
+      },
+      {
+       "start": 75.74,
+       "end": 78.5,
+       "text": "Tu sala líneas, te salas a las letras que a"
+      },
+      {
+       "start": 78.5,
+       "end": 84.1,
+       "text": "tu piquirás ¡Geren el contraar su lugar!"
+      },
+      {
+       "start": 123.62,
+       "end": 126.22,
+       "text": "No puedo parar, no quiero parar."
+      },
+      {
+       "start": 126.6,
+       "end": 129.84,
+       "text": "No sigas al ir, hecido matar, no puedo esperar."
+      },
+      {
+       "start": 130.34,
+       "end": 132.3,
+       "text": "No quiero esperar, quiero lo mejor."
+      },
+      {
+       "start": 132.7,
+       "end": 134.82,
+       "text": "Me quiero hablar, no puedo parar."
+      },
+      {
+       "start": 135.2,
+       "end": 138.64,
+       "text": "No quiero parar, yo quiero empezar en otro lugar."
+      },
+      {
+       "start": 138.9,
+       "end": 142.64,
+       "text": "Me quiero salir, te fío grabar, te fío salir en"
+      },
+      {
+       "start": 142.64,
+       "end": 143.36,
+       "text": "otro lugar."
+      },
+      {
+       "start": 143.72,
+       "end": 146.98,
+       "text": "No puedo parar, no quiero parar, no quiero parar."
+      },
+      {
+       "start": 147.06,
+       "end": 151.38,
+       "text": "en otro lugar No quiero partir No quiero parar, no"
+      },
+      {
+       "start": 151.38,
+       "end": 156.7,
+       "text": "quiero salir No traer No puedo parar, no puedo parar"
+      },
+      {
+       "start": 156.7,
+       "end": 158.14,
+       "text": "No puedo parar, no puedo parar"
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 70.1,
+     "lines": [
+      {
+       "start": 17.12,
+       "end": 23.78,
+       "text": "La línea entre cruzta la línea que se va Suro"
+      },
+      {
+       "start": 23.78,
+       "end": 27.39,
+       "text": "mundo que es mejor Plus de la verdad La vida"
+      },
+      {
+       "start": 27.54,
+       "end": 30.42,
+       "text": "O sea, te va con sitio O en lugar a"
+      },
+      {
+       "start": 30.42,
+       "end": 35.3,
+       "text": "postar Toma fita El jojo, tu y que no Sus"
+      },
+      {
+       "start": 35.3,
+       "end": 39.12,
+       "text": "guapanas Trusar a línea Y salas a la chatea Su"
+      },
+      {
+       "start": 39.12,
+       "end": 44.92,
+       "text": "grito y no Queden dentro de ahora O en lugar"
+      },
+      {
+       "start": 47.06,
+       "end": 50.18,
+       "text": "Disparan La línea y que cruzar"
+      },
+      {
+       "start": 74.94,
+       "end": 78.36,
+       "text": "vanas que sala líneas y sala a las latas que"
+      },
+      {
+       "start": 78.36,
+       "end": 84.32,
+       "text": "atuquís vida quieren ir a encontrar su lugar"
+      },
+      {
+       "start": 123.62,
+       "end": 124.88,
+       "text": "No puedo parar,"
+      },
+      {
+       "start": 125.42,
+       "end": 128.18,
+       "text": "no quiero parar, no fíjas al ir, de ti no"
+      },
+      {
+       "start": 128.18,
+       "end": 132.32,
+       "text": "matar, no puedo esperar, no quieres esperar, quiero dormir con."
+      },
+      {
+       "start": 132.66,
+       "end": 136.48,
+       "text": "Me quiero amar, no puedo parar, no quiero parar, yo"
+      },
+      {
+       "start": 136.48,
+       "end": 138.28,
+       "text": "quiero empezar en otro lugar,"
+      },
+      {
+       "start": 138.86,
+       "end": 142.62,
+       "text": "me quiero salir, me quiero probar, me quiero salir en"
+      },
+      {
+       "start": 142.62,
+       "end": 146.62,
+       "text": "otro lugar, no puedo parar, no quiero parar, ¡Los quiero"
+      },
+      {
+       "start": 146.62,
+       "end": 150.8,
+       "text": "petlar en otro lugar No quiero partir Fere tido hablar"
+      },
+      {
+       "start": 150.8,
+       "end": 154.94,
+       "text": "Fere tido salir en otro lugar No puedo parar No"
+      },
+      {
+       "start": 154.94,
+       "end": 157.68,
+       "text": "puedo parar No puedo parar No puedo parar No puedo"
+      },
+      {
+       "start": 157.68,
+       "end": 158.12,
+       "text": "parar"
+      }
+     ]
+    }
+   },
+   "large-v2": {
+    "mix": {
+     "wer": 19.1,
+     "lines": [
+      {
+       "start": 17.34,
+       "end": 23.7,
+       "text": "Disparan la línea entre brotar La línea que separa su"
+      },
+      {
+       "start": 23.7,
+       "end": 28.36,
+       "text": "nombre que es mento Brotar, vender la vida Buscarte bajo"
+      },
+      {
+       "start": 28.36,
+       "end": 33.62,
+       "text": "un sitio, un lugar Apostar toda una ficha Él, yo,"
+      },
+      {
+       "start": 34.06,
+       "end": 36.76,
+       "text": "tú y quién más Los que van a cruzar la"
+      },
+      {
+       "start": 36.76,
+       "end": 42.64,
+       "text": "línea Pinsar las balas, la cerca, su dignidad Quieren encontrar"
+      },
+      {
+       "start": 42.64,
+       "end": 44.58,
+       "text": "un lugar"
+      },
+      {
+       "start": 46.8,
+       "end": 53.82,
+       "text": "Disparan, la línea hay que cruzar Separan, la tierra hay"
+      },
+      {
+       "start": 53.82,
+       "end": 57.08,
+       "text": "que alcanzar Protegen,"
+      },
+      {
+       "start": 57.8,
+       "end": 63.06,
+       "text": "su mundo que es mejor No se dejan, con la"
+      },
+      {
+       "start": 63.06,
+       "end": 68.38,
+       "text": "fuerza A cruzar, evitar la vida Buscar trabajo, un sitio,"
+      },
+      {
+       "start": 68.76,
+       "end": 73.61,
+       "text": "un lugar A repostar, toda mi vida Él, yo ¿Tú"
+      },
+      {
+       "start": 73.61,
+       "end": 74.39,
+       "text": "y qué más?"
+      },
+      {
+       "start": 74.43,
+       "end": 75.55,
+       "text": "¡Nos quieren robar!"
+      },
+      {
+       "start": 75.75,
+       "end": 76.69,
+       "text": "¡Cruzan las líneas!"
+      },
+      {
+       "start": 76.91,
+       "end": 77.67,
+       "text": "¡Cruzan las malas!"
+      },
+      {
+       "start": 77.69,
+       "end": 79.21,
+       "text": "¡Los dejan su felicidad!"
+      },
+      {
+       "start": 79.81,
+       "end": 83.93,
+       "text": "¡Quieren encontrar un lugar!"
+      },
+      {
+       "start": 123.8,
+       "end": 128.74,
+       "text": "No puedo parar, no quiero parar Decido salir, decido marchar"
+      },
+      {
+       "start": 128.74,
+       "end": 132.74,
+       "text": "No puedo esperar, no quiero esperar Quiero algo mejor, me"
+      },
+      {
+       "start": 132.74,
+       "end": 136.0,
+       "text": "tiro a la mar No puedo parar, no quiero parar"
+      },
+      {
+       "start": 136.0,
+       "end": 139.54,
+       "text": "Yo quiero empezar en otro lugar Decido partir,"
+      },
+      {
+       "start": 140.04,
+       "end": 144.64,
+       "text": "decido probar Decido salir y no tragar No puedo parar,"
+      },
+      {
+       "start": 144.9,
+       "end": 149.0,
+       "text": "no quiero parar Yo quiero entrar en otro lugar Decido"
+      },
+      {
+       "start": 149.0,
+       "end": 153.94,
+       "text": "partir, decido probar Decido salir y no tragar No puedo"
+      },
+      {
+       "start": 153.94,
+       "end": 158.0,
+       "text": "parar, no puedo parar No puedo parar, no puedo parar"
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 18.6,
+     "lines": [
+      {
+       "start": 17.24,
+       "end": 21.26,
+       "text": "disparan la línea y cree brutal la línea que se"
+      },
+      {
+       "start": 21.26,
+       "end": 26.72,
+       "text": "va a ser un mundo que es mento brutal andar"
+      },
+      {
+       "start": 26.72,
+       "end": 31.58,
+       "text": "la vida buscarte bajo un sitio un lugar apostar todo"
+      },
+      {
+       "start": 31.58,
+       "end": 36.58,
+       "text": "maficha tú y quién más los que van a cruzar"
+      },
+      {
+       "start": 36.58,
+       "end": 40.9,
+       "text": "la línea pinzar las balas la cerca su dignidad quieren"
+      },
+      {
+       "start": 40.9,
+       "end": 42.56,
+       "text": "encontrar"
+      },
+      {
+       "start": 46.82,
+       "end": 53.84,
+       "text": "disparan, la línea hay que cruzar, separan, la tierra hay"
+      },
+      {
+       "start": 53.84,
+       "end": 57.0,
+       "text": "que plantar, protegen,"
+      },
+      {
+       "start": 57.82,
+       "end": 62.3,
+       "text": "su mundo que es mejor, no se alejan,"
+      },
+      {
+       "start": 62.8,
+       "end": 63.54,
+       "text": "con la fuerza."
+      },
+      {
+       "start": 64.72,
+       "end": 69.34,
+       "text": "Entruzan, plantar la vida, buscar trabajo, un sitio, un lugar,"
+      },
+      {
+       "start": 69.76,
+       "end": 74.39,
+       "text": "apostar, toma ficha, él, yo, ¿Tú y qué más?"
+      },
+      {
+       "start": 74.43,
+       "end": 77.67,
+       "text": "Los que van a lanzar la línea, lanzar las balas,"
+      },
+      {
+       "start": 77.75,
+       "end": 79.45,
+       "text": "la trampa, su dignidad."
+      },
+      {
+       "start": 79.81,
+       "end": 83.89,
+       "text": "Quieren encontrar un lugar."
+      },
+      {
+       "start": 123.8,
+       "end": 128.72,
+       "text": "No puedo parar, no quiero parar, decido salir, decido marchar,"
+      },
+      {
+       "start": 128.96,
+       "end": 132.34,
+       "text": "no puedo esperar, no quiero esperar, quiero algo mejor."
+      },
+      {
+       "start": 132.6,
+       "end": 135.48,
+       "text": "Me tiro a la mar, no puedo parar, no quiero"
+      },
+      {
+       "start": 135.48,
+       "end": 139.54,
+       "text": "parar, yo quiero empezar en otro lugar, decido partir,"
+      },
+      {
+       "start": 140.04,
+       "end": 140.98,
+       "text": "decido probar."
+      },
+      {
+       "start": 141.12,
+       "end": 143.36,
+       "text": "Decido salir y no tragar."
+      },
+      {
+       "start": 143.54,
+       "end": 144.62,
+       "text": "No puedo parar."
+      },
+      {
+       "start": 144.88,
+       "end": 145.86,
+       "text": "No quiero parar."
+      },
+      {
+       "start": 146.18,
+       "end": 148.32,
+       "text": "No quiero estar en otro lugar."
+      },
+      {
+       "start": 148.64,
+       "end": 149.4,
+       "text": "Decido partir."
+      },
+      {
+       "start": 149.86,
+       "end": 150.74,
+       "text": "Decido probar."
+      },
+      {
+       "start": 151.08,
+       "end": 153.16,
+       "text": "Decido salir y no tragar."
+      },
+      {
+       "start": 153.48,
+       "end": 154.44,
+       "text": "No puedo parar."
+      },
+      {
+       "start": 154.76,
+       "end": 155.54,
+       "text": "No puedo parar."
+      },
+      {
+       "start": 155.96,
+       "end": 156.78,
+       "text": "No puedo parar."
+      },
+      {
+       "start": 157.18,
+       "end": 157.96,
+       "text": "No puedo parar."
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 10.8,
+     "lines": [
+      {
+       "start": 17.24,
+       "end": 23.6,
+       "text": "Disparan la línea entre brutal, la línea que separa su"
+      },
+      {
+       "start": 23.6,
+       "end": 25.06,
+       "text": "mundo que es mento."
+      },
+      {
+       "start": 25.46,
+       "end": 29.5,
+       "text": "Brutal en dar la vida, buscarte bajo un sitio, un"
+      },
+      {
+       "start": 29.5,
+       "end": 30.08,
+       "text": "lugar."
+      },
+      {
+       "start": 30.3,
+       "end": 32.22,
+       "text": "Apostar toda una ficha,"
+      },
+      {
+       "start": 32.72,
+       "end": 35.02,
+       "text": "él, yo, tú y quién más."
+      },
+      {
+       "start": 35.12,
+       "end": 37.04,
+       "text": "Los que van a cruzar la línea,"
+      },
+      {
+       "start": 37.56,
+       "end": 39.94,
+       "text": "pinzar las balas, la cerca, su dignidad."
+      },
+      {
+       "start": 40.48,
+       "end": 44.58,
+       "text": "Quieren encontrar un lugar."
+      },
+      {
+       "start": 46.78,
+       "end": 49.98,
+       "text": "Disparan, la línea hay que cruzar."
+      },
+      {
+       "start": 51.74,
+       "end": 54.96,
+       "text": "Separan, la tierra hay que plantar."
+      },
+      {
+       "start": 56.22,
+       "end": 57.0,
+       "text": "Protegen,"
+      },
+      {
+       "start": 57.82,
+       "end": 59.8,
+       "text": "su mundo que es mejor."
+      },
+      {
+       "start": 60.3,
+       "end": 62.26,
+       "text": "Nos alejan,"
+      },
+      {
+       "start": 62.76,
+       "end": 63.48,
+       "text": "con la fuerza."
+      },
+      {
+       "start": 64.7,
+       "end": 66.62,
+       "text": "Entruzar, inventar la vida."
+      },
+      {
+       "start": 67.12,
+       "end": 69.32,
+       "text": "Buscar trabajo, un sitio, un lugar."
+      },
+      {
+       "start": 69.84,
+       "end": 71.68,
+       "text": "Apostar, con una ficha."
+      },
+      {
+       "start": 72.16,
+       "end": 72.52,
+       "text": "¡Él!"
+      },
+      {
+       "start": 72.62,
+       "end": 73.0,
+       "text": "¡Yo!"
+      },
+      {
+       "start": 73.29,
+       "end": 74.39,
+       "text": "¿Tú y qué más?"
+      },
+      {
+       "start": 74.45,
+       "end": 77.67,
+       "text": "Los que van a cruzar la línea, cruzar las balas,"
+      },
+      {
+       "start": 77.73,
+       "end": 83.97,
+       "text": "la taca, su dignidad, quieren encontrar un lugar."
+      },
+      {
+       "start": 123.8,
+       "end": 128.72,
+       "text": "No puedo parar, no quiero parar, decido salir, decido marchar,"
+      },
+      {
+       "start": 128.96,
+       "end": 132.32,
+       "text": "no puedo esperar, no quiero esperar, quiero algo mejor."
+      },
+      {
+       "start": 132.62,
+       "end": 135.48,
+       "text": "Me tiro a la mar, no puedo parar, no quiero"
+      },
+      {
+       "start": 135.48,
+       "end": 139.54,
+       "text": "parar, yo quiero empezar en otro lugar, decido partir,"
+      },
+      {
+       "start": 140.04,
+       "end": 140.96,
+       "text": "decido probar."
+      },
+      {
+       "start": 141.12,
+       "end": 145.32,
+       "text": "Decido salir y no tragar No puedo parar, no quiero"
+      },
+      {
+       "start": 145.32,
+       "end": 150.18,
+       "text": "parar No quiero estar en otro lugar Decido partir, decido"
+      },
+      {
+       "start": 150.18,
+       "end": 154.9,
+       "text": "probar Decido salir y no tragar No puedo parar, no"
+      },
+      {
+       "start": 154.9,
+       "end": 158.0,
+       "text": "puedo parar No puedo parar, no puedo parar"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "number": 5,
+  "title": "Intentando Destacar",
+  "artist": "SUNDAYERS",
+  "language": "es",
+  "genre": "Reggae",
+  "license_type": "CC BY-NC-SA",
+  "results": {
+   "tiny": {
+    "mix": {
+     "wer": 73.7,
+     "lines": [
+      {
+       "start": 28.3,
+       "end": 32.02,
+       "text": "Miren se van corre donde van, no pierdan y suundo"
+      },
+      {
+       "start": 32.02,
+       "end": 34.78,
+       "text": "que lo vas a cantar Y cuando llegues y es"
+      },
+      {
+       "start": 34.78,
+       "end": 36.92,
+       "text": "que llegues ya ha nacido y has venido para que"
+      },
+      {
+       "start": 36.92,
+       "end": 41.68,
+       "text": "ha descanzar Miren se van corre donde van, tu sueño"
+      },
+      {
+       "start": 41.68,
+       "end": 43.0,
+       "text": "suyeron"
+      },
+      {
+       "start": 43.6,
+       "end": 48.0,
+       "text": "Mientras torrías sin dudar a toda prisa intentando destacar"
+      },
+      {
+       "start": 57.7,
+       "end": 58.26,
+       "text": "Dispacar"
+      },
+      {
+       "start": 62.72,
+       "end": 65.06,
+       "text": "Dispacar Dispacar"
+      },
+      {
+       "start": 67.28,
+       "end": 71.4,
+       "text": "Dispacar Vieras el vainco de donde van vos Vieras el"
+      },
+      {
+       "start": 71.4,
+       "end": 73.82,
+       "text": "vainco de donde van vos Vieras el vainco de donde"
+      },
+      {
+       "start": 73.82,
+       "end": 78.8,
+       "text": "van llegan no te olviden para ti a descanzar No"
+      },
+      {
+       "start": 78.8,
+       "end": 82.14,
+       "text": "ya se van correr donde van Tú, sueño, sueño, sueño,"
+      },
+      {
+       "start": 82.22,
+       "end": 85.12,
+       "text": "sueño No lejas descapar Y entonces tu río se mudará"
+      },
+      {
+       "start": 85.12,
+       "end": 88.68,
+       "text": "Toda presa intentando destacar"
+      },
+      {
+       "start": 111.26,
+       "end": 118.64,
+       "text": "Y el ventalo de esta carna"
+      },
+      {
+       "start": 122.92,
+       "end": 123.28,
+       "text": "centro"
+      },
+      {
+       "start": 127.72,
+       "end": 128.96,
+       "text": "Y el centro"
+      },
+      {
+       "start": 130.0,
+       "end": 134.0,
+       "text": "Usemos una agenda y sonríe un bravo"
+      },
+      {
+       "start": 139.74,
+       "end": 144.32,
+       "text": "Que no te darrido que llevan"
+      },
+      {
+       "start": 172.84,
+       "end": 176.08,
+       "text": "Me dan se van, corre donde van, o te vas"
+      },
+      {
+       "start": 176.08,
+       "end": 179.36,
+       "text": "en segundo que lo vas a cantar Y cuando lleguesis"
+      },
+      {
+       "start": 179.36,
+       "end": 183.68,
+       "text": "que llegan un toalvides para arte a descansar Y eran"
+      },
+      {
+       "start": 183.68,
+       "end": 188.54,
+       "text": "se van, corre donde van, yo soy yo suyeron Y"
+      },
+      {
+       "start": 188.54,
+       "end": 192.76,
+       "text": "entonces por dia se dudara toda prisa intentando destacar"
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 59.8,
+     "lines": [
+      {
+       "start": 28.36,
+       "end": 30.58,
+       "text": "¡Mira, se van corre donde van!"
+      },
+      {
+       "start": 30.82,
+       "end": 33.96,
+       "text": "No pierdan un segundo que lo vas a alcanzar, y"
+      },
+      {
+       "start": 33.96,
+       "end": 36.34,
+       "text": "cuando llegues que llegas ya ha sido, ya has venido"
+      },
+      {
+       "start": 36.34,
+       "end": 38.28,
+       "text": "para que ha descanzar."
+      },
+      {
+       "start": 38.8,
+       "end": 40.54,
+       "text": "¡Mira, se van corre donde van!"
+      },
+      {
+       "start": 40.78,
+       "end": 42.48,
+       "text": "¡Tu sueño suguero!"
+      },
+      {
+       "start": 43.48,
+       "end": 48.68,
+       "text": "¡Mientras torría sin dudar a toda prisa intentando destacar!"
+      },
+      {
+       "start": 53.16,
+       "end": 53.66,
+       "text": "Intentarlo"
+      },
+      {
+       "start": 58.84,
+       "end": 59.34,
+       "text": "Vestacar"
+      },
+      {
+       "start": 66.48,
+       "end": 66.98,
+       "text": "Intentarlo"
+      },
+      {
+       "start": 68.02,
+       "end": 71.44,
+       "text": "Vestacar Mira, se va en todo el vulnerable No pierdan"
+      },
+      {
+       "start": 71.44,
+       "end": 73.05,
+       "text": "el segundo que lo vas a alcanzar"
+      },
+      {
+       "start": 73.66,
+       "end": 76.34,
+       "text": "Y cuando llegues a que llegan no te olvidés para"
+      },
+      {
+       "start": 76.34,
+       "end": 81.58,
+       "text": "ti a descansar, mira se van corre donde van pusoños,"
+      },
+      {
+       "start": 81.74,
+       "end": 83.46,
+       "text": "cuidaron los dejas de escapar."
+      },
+      {
+       "start": 83.86,
+       "end": 88.8,
+       "text": "Mientras no rias, no dará toda prisa, intentando destacar."
+      },
+      {
+       "start": 117.58,
+       "end": 120.38,
+       "text": "Intentano, destacaar,"
+      },
+      {
+       "start": 122.72,
+       "end": 123.84,
+       "text": "Intentaron!"
+      },
+      {
+       "start": 130.06,
+       "end": 133.08,
+       "text": "Busca como tu imagen de sonrío."
+      },
+      {
+       "start": 134.22,
+       "end": 134.78,
+       "text": "Trave."
+      },
+      {
+       "start": 140.8,
+       "end": 144.98,
+       "text": "Que no te invas, No que llevanse."
+      },
+      {
+       "start": 173.04,
+       "end": 175.32,
+       "text": "Mira, se van corretón de bando,"
+      },
+      {
+       "start": 175.84,
+       "end": 178.76,
+       "text": "pierdas un segundo que lo vas a cantar, y cuando"
+      },
+      {
+       "start": 178.76,
+       "end": 182.88,
+       "text": "llegues es que llegano tu olvides para arter a descansar,"
+      },
+      {
+       "start": 182.88,
+       "end": 186.32,
+       "text": "mira, se van corretón de bando, un sueño"
+      },
+      {
+       "start": 187.26,
+       "end": 187.98,
+       "text": "suyeron."
+      },
+      {
+       "start": 188.44,
+       "end": 192.7,
+       "text": "Vientas corriñas sin dudar a toda prisa de intentando destacar."
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 60.7,
+     "lines": [
+      {
+       "start": 28.4,
+       "end": 32.18,
+       "text": "Mirá se bancore donde van, no pierdan un segundo que"
+      },
+      {
+       "start": 32.18,
+       "end": 35.34,
+       "text": "lo vas a alcanzar, y cuando llegues que llegas ya"
+      },
+      {
+       "start": 35.34,
+       "end": 38.3,
+       "text": "haces y doyas venido para que ha descanzar,"
+      },
+      {
+       "start": 38.8,
+       "end": 42.76,
+       "text": "Mirá se bancore donde van, tu sueño suguero,"
+      },
+      {
+       "start": 43.4,
+       "end": 48.8,
+       "text": "mientras torría sin dudar a toda prisa intentando destacar."
+      },
+      {
+       "start": 52.38,
+       "end": 53.66,
+       "text": "Y intentarlo"
+      },
+      {
+       "start": 58.14,
+       "end": 58.78,
+       "text": "Vestacar"
+      },
+      {
+       "start": 63.8,
+       "end": 65.08,
+       "text": "Y intentarlo"
+      },
+      {
+       "start": 67.88,
+       "end": 71.48,
+       "text": "Vestacar Mira, se va en torre donde van no Piedan"
+      },
+      {
+       "start": 71.48,
+       "end": 73.12,
+       "text": "un segundo que lo vas a alcanzar"
+      },
+      {
+       "start": 73.62,
+       "end": 76.56,
+       "text": "Y cuando llegues que llegan no te olvides para ti"
+      },
+      {
+       "start": 76.56,
+       "end": 81.54,
+       "text": "a descansar mira se van corre donde van tus sueños"
+      },
+      {
+       "start": 81.54,
+       "end": 83.1,
+       "text": "cuidar a los dejas de escapar"
+      },
+      {
+       "start": 83.6,
+       "end": 89.38,
+       "text": "mientras tu riesgo un dudar a toda prisa intentando destacar"
+      },
+      {
+       "start": 111.3,
+       "end": 113.98,
+       "text": "Y intentaron"
+      },
+      {
+       "start": 116.6,
+       "end": 118.6,
+       "text": "Vestar car"
+      },
+      {
+       "start": 122.16,
+       "end": 123.56,
+       "text": "¡Lincentano!"
+      },
+      {
+       "start": 122.72,
+       "end": 123.9,
+       "text": "intentaron"
+      },
+      {
+       "start": 130.0,
+       "end": 134.84,
+       "text": "Pustamos con la gente y sonríeos, traven"
+      },
+      {
+       "start": 139.94,
+       "end": 146.12,
+       "text": "Que tú te darrino, que llevan seren"
+      },
+      {
+       "start": 172.94,
+       "end": 176.6,
+       "text": "Mira, se van corre donde van o pierdas un segundo"
+      },
+      {
+       "start": 176.6,
+       "end": 179.82,
+       "text": "que lo vas a cantar, y cuando lleguesis que llegan"
+      },
+      {
+       "start": 179.82,
+       "end": 184.16,
+       "text": "o te olvides mararte a descansar, Y iras se van"
+      },
+      {
+       "start": 184.16,
+       "end": 189.72,
+       "text": "correr donde van tus sueños suyeron Vientas por días sinudar"
+      },
+      {
+       "start": 189.72,
+       "end": 192.78,
+       "text": "a toda prisa intentando destacar"
+      }
+     ]
+    }
+   },
+   "large-v2": {
+    "mix": {
+     "wer": 24.1,
+     "lines": [
+      {
+       "start": 28.57,
+       "end": 30.37,
+       "text": "Mirá, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 30.65,
+       "end": 33.31,
+       "text": "No pierdas ni un segundo que lo vas a alcanzar"
+      },
+      {
+       "start": 33.31,
+       "end": 35.45,
+       "text": "Y cuando llegues, si es que llegas, ya te has"
+      },
+      {
+       "start": 35.45,
+       "end": 39.37,
+       "text": "ido y has venido párate a descansar Mirá, se van,"
+      },
+      {
+       "start": 39.57,
+       "end": 40.39,
+       "text": "corre, ¿dónde van?"
+      },
+      {
+       "start": 40.61,
+       "end": 45.73,
+       "text": "Tus sueños huyeron Mientras corrías sin dudar a toda prisa"
+      },
+      {
+       "start": 45.73,
+       "end": 53.49,
+       "text": "intentando destacar Intentando"
+      },
+      {
+       "start": 60.74,
+       "end": 63.54,
+       "text": "Despacar Intentarlo"
+      },
+      {
+       "start": 67.98,
+       "end": 70.36,
+       "text": "Destacar Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 70.48,
+       "end": 73.4,
+       "text": "No pierdas ni un segundo que lo vas a alcanzar"
+      },
+      {
+       "start": 73.4,
+       "end": 76.4,
+       "text": "Y cuando llegues el que llega no te olvides parate"
+      },
+      {
+       "start": 76.4,
+       "end": 80.32,
+       "text": "a descansar Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 80.48,
+       "end": 84.96,
+       "text": "Tus sueños huyeron, los dejaste escapar Mientras corrías sin dudar"
+      },
+      {
+       "start": 84.96,
+       "end": 88.3,
+       "text": "a toda prisa intentando destacar"
+      },
+      {
+       "start": 115.88,
+       "end": 123.54,
+       "text": "Inténtalo Destacar Inténtalo"
+      },
+      {
+       "start": 129.78,
+       "end": 133.52,
+       "text": "Busca un buen combo en la agenda y sonríe otra"
+      },
+      {
+       "start": 133.52,
+       "end": 144.6,
+       "text": "vez Que no te hunda el ritmo que lleva ese"
+      },
+      {
+       "start": 144.6,
+       "end": 156.78,
+       "text": "estrés ¿De qué sirve vivir ahogado y con estrés?"
+      },
+      {
+       "start": 163.48,
+       "end": 173.8,
+       "text": "Esclavo de tu tiempo has robado el reloj Mira, se"
+      },
+      {
+       "start": 173.8,
+       "end": 174.94,
+       "text": "van, corre, ¿dónde van?"
+      },
+      {
+       "start": 175.3,
+       "end": 178.1,
+       "text": "No pierdas ni un segundo que lo vas a alcanzar"
+      },
+      {
+       "start": 178.1,
+       "end": 181.06,
+       "text": "Y cuando llegues el que llega no te olvides pararte"
+      },
+      {
+       "start": 181.06,
+       "end": 185.02,
+       "text": "a descansar Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 185.28,
+       "end": 190.34,
+       "text": "Tus sueños huyeron mientras corrías sin dudar a toda prisa"
+      },
+      {
+       "start": 190.34,
+       "end": 192.64,
+       "text": "intentando destacar"
+      }
+     ]
+    },
+    "vocals": {
+     "wer": 23.7,
+     "lines": [
+      {
+       "start": 28.43,
+       "end": 30.39,
+       "text": "Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 30.65,
+       "end": 33.33,
+       "text": "No pierdas ni un segundo, que lo vas a alcanzar."
+      },
+      {
+       "start": 33.77,
+       "end": 35.45,
+       "text": "Y cuando llegues, si es que llegas, ya te has"
+      },
+      {
+       "start": 35.45,
+       "end": 38.17,
+       "text": "ido, ya has venido, párate a descansar."
+      },
+      {
+       "start": 38.57,
+       "end": 40.37,
+       "text": "Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 40.63,
+       "end": 43.25,
+       "text": "Tus sueños huyeron."
+      },
+      {
+       "start": 43.67,
+       "end": 48.63,
+       "text": "Mientras corrías sin dudar, a toda prisa, intentando destacar."
+      },
+      {
+       "start": 53.09,
+       "end": 53.51,
+       "text": "¡Intentando!"
+      },
+      {
+       "start": 60.64,
+       "end": 63.44,
+       "text": "destacar intentando"
+      },
+      {
+       "start": 67.86,
+       "end": 68.32,
+       "text": "¡Destacar!"
+      },
+      {
+       "start": 68.52,
+       "end": 70.3,
+       "text": "Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 70.46,
+       "end": 73.38,
+       "text": "No pierdas ni el segundo que lo vas a alcanzar."
+      },
+      {
+       "start": 73.7,
+       "end": 76.36,
+       "text": "Y cuando llegues es que llegas, no te olvides, párate"
+      },
+      {
+       "start": 76.36,
+       "end": 78.18,
+       "text": "a descansar."
+      },
+      {
+       "start": 78.52,
+       "end": 80.32,
+       "text": "Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 80.48,
+       "end": 83.34,
+       "text": "Tus sueños huyeron, los dejaste escapar."
+      },
+      {
+       "start": 83.72,
+       "end": 89.3,
+       "text": "Mientras corrías sin dudar a toda prisa intentando destacar."
+      },
+      {
+       "start": 116.52,
+       "end": 123.5,
+       "text": "Intentalo Destacar Intentalo"
+      },
+      {
+       "start": 129.78,
+       "end": 134.54,
+       "text": "Busca un boto en la agenda y sonríe otra vez."
+      },
+      {
+       "start": 139.72,
+       "end": 145.84,
+       "text": "Que no tenga el ritmo que lleva ese tren."
+      },
+      {
+       "start": 150.94,
+       "end": 157.1,
+       "text": "¿De qué sirve vivir ahogado y con estrés?"
+      },
+      {
+       "start": 172.98,
+       "end": 175.04,
+       "text": "Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 175.46,
+       "end": 178.08,
+       "text": "No pierdas ni un segundo que lo vas a alcanzar"
+      },
+      {
+       "start": 178.08,
+       "end": 181.06,
+       "text": "Y cuando llegues es que llega, no te olvides pararte"
+      },
+      {
+       "start": 181.06,
+       "end": 185.02,
+       "text": "a descansar Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 185.28,
+       "end": 190.36,
+       "text": "tus sueños huyeron mientras corrías sin dudar a toda prisa"
+      },
+      {
+       "start": 190.36,
+       "end": 192.64,
+       "text": "intentando destacar"
+      }
+     ]
+    },
+    "mixback20": {
+     "wer": 45.1,
+     "lines": [
+      {
+       "start": 28.43,
+       "end": 30.37,
+       "text": "Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 30.65,
+       "end": 33.33,
+       "text": "No pierdas ni un segundo que lo vas a alcanzar"
+      },
+      {
+       "start": 33.33,
+       "end": 35.45,
+       "text": "Y cuando llegues, si es que llegas, ya te has"
+      },
+      {
+       "start": 35.45,
+       "end": 39.17,
+       "text": "ido y has venido para te a descansar Mira, se"
+      },
+      {
+       "start": 39.17,
+       "end": 40.37,
+       "text": "van, corre, ¿dónde van?"
+      },
+      {
+       "start": 40.61,
+       "end": 45.73,
+       "text": "Tus sueños huyeron Mientras corrías sin dudar a toda prisa"
+      },
+      {
+       "start": 45.73,
+       "end": 53.53,
+       "text": "intentando destacar Intentando"
+      },
+      {
+       "start": 60.76,
+       "end": 63.56,
+       "text": "Destacar Intentando"
+      },
+      {
+       "start": 67.82,
+       "end": 68.3,
+       "text": "¡Destacar!"
+      },
+      {
+       "start": 68.52,
+       "end": 70.36,
+       "text": "Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 70.46,
+       "end": 73.38,
+       "text": "No pierdas ni un segundo que lo vas a alcanzar"
+      },
+      {
+       "start": 73.38,
+       "end": 76.36,
+       "text": "Y cuando llegues es que llegas, no te olvides, párate"
+      },
+      {
+       "start": 76.36,
+       "end": 80.34,
+       "text": "a descansar Mira, se van, corre, ¿dónde van?"
+      },
+      {
+       "start": 80.48,
+       "end": 84.96,
+       "text": "Tus sueños huyeron, los dejaste escapar Mientras corrías sin dudar"
+      },
+      {
+       "start": 84.96,
+       "end": 89.3,
+       "text": "a toda prisa intentando destacar"
+      },
+      {
+       "start": 115.88,
+       "end": 123.5,
+       "text": "Inténtalo Destacar Inténtalo"
+      },
+      {
+       "start": 129.78,
+       "end": 134.54,
+       "text": "Busca un hueco en la agenda y sonríe otra vez"
+      },
+      {
+       "start": 134.54,
+       "end": 152.4,
+       "text": "Que no tenga ritmo que lleva ese tren ¿De qué"
+      },
+      {
+       "start": 152.4,
+       "end": 157.1,
+       "text": "sirve vivir ahogado y con estrés?"
+      },
+      {
+       "start": 157.16,
+       "end": 157.74,
+       "text": "Uh,"
+      },
+      {
+       "start": 158.84,
+       "end": 162.94,
+       "text": "uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 164.34,
+       "end": 164.44,
+       "text": "uh, uh,"
+      },
+      {
+       "start": 165.62,
+       "end": 165.84,
+       "text": "uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 165.84,
+       "end": 165.86,
+       "text": "uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 167.06,
+       "end": 168.0,
+       "text": "uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 168.0,
+       "end": 172.72,
+       "text": "uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 172.9,
+       "end": 172.9,
+       "text": "uh, uh, uh,"
+      },
+      {
+       "start": 173.64,
+       "end": 173.64,
+       "text": "uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 173.64,
+       "end": 173.74,
+       "text": "uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 174.82,
+       "end": 175.54,
+       "text": "uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 176.16,
+       "end": 183.64,
+       "text": "uh, uh, uh,"
+      },
+      {
+       "start": 184.66,
+       "end": 185.82,
+       "text": "uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 185.82,
+       "end": 185.82,
+       "text": "uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 185.82,
+       "end": 186.14,
+       "text": "uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,"
+      },
+      {
+       "start": 185.28,
+       "end": 190.34,
+       "text": "Tus sueños huyeron Mientras corrías sin dudar a toda prisa"
+      },
+      {
+       "start": 190.34,
+       "end": 192.64,
+       "text": "intentando destacar"
+      }
+     ]
+    }
+   }
+  }
+ }
+]

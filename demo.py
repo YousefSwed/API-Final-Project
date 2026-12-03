@@ -94,7 +94,7 @@ def transcribe_file(path, language, size, input_name):
 
 
 def build_site():
-    """Timed lyrics and 16 kHz mono audio, which is what Whisper hears, for the page's demo."""
+    """Reference lyrics, timed transcripts and 16 kHz mono audio for the page's demo."""
     ctranslate2.set_random_seed(0)
     by_name = {song["name"]: song for song in load_songs()}
     held_out = tuning_split(list(by_name.values()))[1]
@@ -125,7 +125,10 @@ def build_site():
         del model
 
     keys = ("title", "artist", "language", "genre", "license_type")
-    site = [{"number": n, **{k: song[k] for k in keys}, "results": r} for n, (song, r) in enumerate(zip(songs, results), 1)]
+    site = [
+        {"number": n, **{k: song[k] for k in keys}, "reference": song["lines"], "results": r}
+        for n, (song, r) in enumerate(zip(songs, results), 1)
+    ]
     (SITE / "demo.json").write_text(json.dumps(site, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

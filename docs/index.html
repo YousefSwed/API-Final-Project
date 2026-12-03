@@ -194,7 +194,9 @@ table.results {
 }
 .player audio { width: 100%; }
 @media (max-width: 600px) { .player { padding: 12px; } }
-.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.columns { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 560px) { .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1080px) { .columns { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); } }
 .col { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); min-width: 0; display: grid; grid-template-rows: auto 1fr; }
 @supports (grid-template-rows: subgrid) {
   .col { grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
@@ -255,7 +257,7 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
       </button>
     </div>
     <h1>When does source separation help Whisper transcribe lyrics?</h1>
-    <p class="lede">On 79 Jam-ALT songs, we compared the full mix, vocals isolated with HTDemucs, and those vocals with 20% of the mix added back. We tested five Whisper models and three ways to segment the audio.</p>
+    <p class="lede">On 79 Jam-ALT songs, we compared the full mix, vocals isolated with HTDemucs, and those vocals with 20% of the mix added back. The main experiment tested five Whisper models and three ways to segment the audio. We also evaluated large-v3.</p>
     <div class="answer">
       <p><strong>Mix-back gave the lowest word error rate in all 15 combinations</strong> on the 59 held-out songs. Separated vocals alone helped tiny and base. For large-v2, the gains over the full mix fell short of statistical significance after correction for multiple comparisons.</p>
     </div>
@@ -307,7 +309,7 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
   <section class="block" id="demo" aria-labelledby="demo-heading">
     <div class="wrap stack">
       <h2 id="demo-heading">Timed lyrics demo</h2>
-      <p class="prose">Choose a song and press play to follow the three transcripts. Select a line to jump to its start.</p>
+      <p class="prose">Choose a song to compare the original lyrics with Whisper’s transcripts. Select any line to jump to its start.</p>
       <div class="songs" id="songs" role="group" aria-label="Demo songs"></div>
       <div class="player">
         <div class="controls">
@@ -334,7 +336,7 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
         <p class="small" id="credit"></p>
       </div>
       <div class="columns" id="columns"><p class="notice">Loading the demo</p></div>
-      <p class="prose small">In the demo, tiny through medium use overlapping windows. Large-v2 and large-v3 use batched vocal-activity clips. The player uses the same 16&nbsp;kHz mono audio as Whisper. Line starts come from Whisper's word timings. Across all 79 songs, large-v2 with mix-back had a median absolute error of 0.24&nbsp;s, and 88% of starts fell within 1&nbsp;s. Starts tended to be early. The analysis covers the 2,922 of 3,593 Jam-ALT lines whose first word could be matched.</p>
+      <p class="prose small">In the demo, tiny through medium use overlapping windows. Large-v2 and large-v3 use batched vocal-activity clips. The player uses the same 16&nbsp;kHz mono audio as Whisper. The reference line starts come from Jam-ALT, and the transcript line starts come from Whisper's word timings. Across all 79 songs, large-v2 with mix-back had a median absolute error of 0.24&nbsp;s, and 88% of starts fell within 1&nbsp;s. Starts tended to be early. The analysis covers the 2,922 of 3,593 Jam-ALT lines whose first word could be matched.</p>
     </div>
   </section>
 
@@ -495,16 +497,26 @@ function renderSongs() {
     `<li>“${esc(song.title)}” by ${esc(song.artist)}, <a href="${LICENCES}">${esc(song.license_type.replace(/\s+/g, " "))}</a>, via Jamendo.</li>`).join("");
 }
 
+function renderLines(lines, language) {
+  return lines.map((line) => `
+    <li><button type="button" class="line" data-start="${line.start}" data-end="${line.end}">
+      <time>${stamp(line.start)}</time><span lang="${esc(language)}">${esc(line.text.trimEnd())}</span>
+    </button></li>`).join("");
+}
+
 function renderColumns() {
   const song = demo[state.song];
   const runs = song.results[state.size];
   const hurt = runs.mixback20.wer > runs.mix.wer;
-  columns.innerHTML = INPUTS.map((input) => {
+  const reference = song.reference?.length ? `<section class="col" aria-labelledby="reference-heading">
+    <header>
+      <h3 id="reference-heading">Original lyrics</h3>
+      <a class="small" href="https://huggingface.co/datasets/jamendolyrics/jam-alt">Jam-ALT reference</a>
+    </header>
+    <ol class="lines">${renderLines(song.reference, song.language)}</ol>
+  </section>` : "";
+  columns.innerHTML = reference + INPUTS.map((input) => {
     const r = runs[input];
-    const lines = r.lines.map((line) => `
-      <li><button type="button" class="line" data-start="${line.start}" data-end="${line.end}">
-        <time>${stamp(line.start)}</time><span>${esc(line.text)}</span>
-      </button></li>`).join("");
     const note = input === "mixback20" && hurt ? '<span class="small wer-note">Higher WER than the full mix</span>' : "";
     return `<section class="col" aria-label="${NAMES[input]} transcript">
       <header>
@@ -512,7 +524,7 @@ function renderColumns() {
         <span class="wer">WER ${r.wer.toFixed(1)}%</span>
         ${note}
       </header>
-      <ol class="lines">${lines}</ol>
+      <ol class="lines">${renderLines(r.lines, song.language)}</ol>
     </section>`;
   }).join("");
   sync();

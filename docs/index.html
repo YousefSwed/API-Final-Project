@@ -145,6 +145,8 @@ header.top { padding-block: 32px 40px; }
 @media (max-width: 600px) {
   .toggle { flex-wrap: nowrap; max-width: 100%; }
   .toggle button { min-width: 0; min-height: 40px; padding-inline: 4px; overflow-wrap: anywhere; text-wrap: balance; }
+  #size-toggle { flex-wrap: wrap; }
+  #size-toggle button { white-space: nowrap; }
 }
 
 /* Results table */
@@ -312,7 +314,11 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
           <div><span class="label" id="size-label">Model</span>
             <span class="toggle" role="group" aria-labelledby="size-label" id="size-toggle">
               <button type="button" data-size="tiny" aria-pressed="false">tiny</button>
+              <button type="button" data-size="base" aria-pressed="false">base</button>
+              <button type="button" data-size="small" aria-pressed="false">small</button>
+              <button type="button" data-size="medium" aria-pressed="false">medium</button>
               <button type="button" data-size="large-v2" aria-pressed="true">large-v2</button>
+              <button type="button" data-size="large-v3" aria-pressed="false">large-v3</button>
             </span>
           </div>
           <div><span class="label" id="listen-label">Listen to</span>
@@ -328,7 +334,7 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
         <p class="small" id="credit"></p>
       </div>
       <div class="columns" id="columns"><p class="notice">Loading the demo</p></div>
-      <p class="prose small">The player uses the same 16&nbsp;kHz mono audio as Whisper. Line starts come from Whisper's word timings. Across all 79 songs, large-v2 with mix-back had a median absolute error of 0.24&nbsp;s, and 88% of starts fell within 1&nbsp;s. Starts tended to be early. The analysis covers the 2,922 of 3,593 Jam-ALT lines whose first word could be matched.</p>
+      <p class="prose small">In the demo, tiny through medium use overlapping windows. Large-v2 and large-v3 use batched vocal-activity clips. The player uses the same 16&nbsp;kHz mono audio as Whisper. Line starts come from Whisper's word timings. Across all 79 songs, large-v2 with mix-back had a median absolute error of 0.24&nbsp;s, and 88% of starts fell within 1&nbsp;s. Starts tended to be early. The analysis covers the 2,922 of 3,593 Jam-ALT lines whose first word could be matched.</p>
     </div>
   </section>
 

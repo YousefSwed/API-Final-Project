@@ -31,7 +31,7 @@ from pipeline import (
 OUT = Path("results/demo")
 SITE = Path("docs")
 INPUTS = ("mix", "vocals", "mixback20")
-SITE_SIZES = ("tiny", "large-v2")
+SITE_SIZES = ("tiny", "base", "small", "medium", "large-v2", "large-v3")  # tiny first keeps its seeded run as before
 # Held-out songs whose licences allow changed copies: one per language where mix-back helped
 # large-v2, then the song where it hurt most.
 SITE_SONGS = (
@@ -55,7 +55,7 @@ def inputs(path):
 
 def timed_words(model, size, audio, vocals, language):
     """Words from each size's decoder in the grid. Asking for word times leaves the text unchanged."""
-    if size == "large-v2":
+    if size.startswith("large"):  # large-v2 and large-v3 use batched vocal-activity clips, as in the grid
         segments = clip_segments_batched(model, audio, language, vocal_clips(vocals), word_timestamps=True)
         return [word for segment in segments for word in segment.words]
     return transcribe_windows(model, audio, language, fixed_windows(len(audio) / SAMPLE_RATE))

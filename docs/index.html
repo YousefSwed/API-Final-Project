@@ -296,7 +296,7 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
               <th scope="col">Whisper</th>
               <th scope="col"><span class="key key-mix"></span>Full mix</th>
               <th scope="col"><span class="key key-vocals"></span>Separated vocals</th>
-              <th scope="col"><span class="key key-mixback20"></span>20% mix-back</th>
+              <th scope="col"><span class="key key-mixback20"></span>Mix-back</th>
             </tr>
           </thead>
           <tbody id="results-body"><tr><td colspan="4" class="small">Loading results</td></tr></tbody>
@@ -327,7 +327,7 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
             <span class="toggle" role="group" aria-labelledby="listen-label" id="listen-toggle">
               <button type="button" data-listen="mix" aria-pressed="true">Full mix</button>
               <button type="button" data-listen="vocals" aria-pressed="false">Separated vocals</button>
-              <button type="button" data-listen="mixback20" aria-pressed="false">20% mix-back</button>
+              <button type="button" data-listen="mixback20" aria-pressed="false">Mix-back</button>
             </span>
           </div>
         </div>
@@ -345,8 +345,8 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
       <h2 id="findings-heading">Findings</h2>
       <div class="findings">
         <figure>
-          <img src="figures/differences.svg" alt="Three bar charts, one per segmentation (long-form, overlapping windows, vocal-activity clips), showing the change in WER against the full mix for separated vocals (left, orange) and 20% mix-back (right, green) at each Whisper size from tiny to large-v2, with 95% intervals. Both inputs are well below zero for tiny and base. From small upwards separated vocals sit around zero or above, while mix-back stays 0.6 to 2.4 points below zero. Solid bars, which survive Holm's correction, appear only for tiny, base and small with vocal-activity clips." width="1025" height="347">
-          <figcaption>Change in WER points against the full mix on the 59 held-out songs, with 95% bootstrap intervals. Below zero is better than the mix. In each pair the left (orange) bar is separated vocals and the right (green) bar 20% mix-back (“Separated + post” in the legend). Solid bars remain statistically significant after Holm’s correction for 30 comparisons; pale bars could be chance.</figcaption>
+          <img src="figures/differences.svg" alt="Three bar charts, one per segmentation (long-form, overlapping windows, vocal-activity clips), showing the change in WER against the full mix for separated vocals (left, orange) and mix-back (right, green) at each Whisper size from tiny to large-v2, with 95% intervals. Both inputs are well below zero for tiny and base. From small upwards separated vocals sit around zero or above, while mix-back stays 0.6 to 2.4 points below zero. Solid bars, which survive Holm's correction, appear only for tiny, base and small with vocal-activity clips." width="1025" height="347">
+          <figcaption>Change in WER points against the full mix on the 59 held-out songs, with 95% bootstrap intervals. Below zero is better than the mix. In each pair the left (orange) bar is separated vocals and the right (green) bar mix-back. Solid bars remain statistically significant after Holm’s correction for 30 comparisons; pale bars could be chance.</figcaption>
         </figure>
         <div class="finding">
           <h3>Separated vocals alone help tiny and base</h3>
@@ -418,7 +418,7 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); }
 
 <script>
 const INPUTS = ["mix", "vocals", "mixback20"];
-const NAMES = { mix: "Full mix", vocals: "Separated vocals", mixback20: "20% mix-back" };
+const NAMES = { mix: "Full mix", vocals: "Separated vocals", mixback20: "Mix-back" };
 const LANGUAGES = { de: "German", en: "English", es: "Spanish", fr: "French" };
 const LICENCES = "https://creativecommons.org/share-your-work/cclicenses/";
 const state = { seg: "native", set: "all", song: 0, size: "large-v2", listen: "mix" };

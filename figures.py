@@ -19,7 +19,8 @@ SITE = Path("docs")
 SIZES = ("tiny", "base", "small", "medium", "large-v2")
 INPUTS = ("mix", "vocals", CHOSEN)
 SEGMENTATIONS = ("native", "windows", "rms")
-INPUT_NAMES = {"mix": "Mix", "vocals": "Separated", CHOSEN: "Separated + post"}
+INPUT_NAMES = {"mix": "Mix", "vocals": "Separated", CHOSEN: "Mix-back"}  # figure legends: the method's name
+TABLE_NAMES = {"mix": "Mix", "vocals": "Sep.", CHOSEN: "Post"}  # the paper's tables abbreviate as in Tables I and II
 SEGMENTATION_NAMES = {"native": "Native long-form", "windows": "Overlapping windows", "rms": "Vocal-activity clips"}
 # Categorical slots 1-3, which pass the colour-blindness checks as a set. Aqua is below 3:1 on
 # white, so the cost figure's markers differ in shape too, the differences figure keeps each pair
@@ -159,7 +160,7 @@ def main():
             for g in ("windows", "rms"):
                 c = condition(size, input_name, g)
                 cells.append(interval(families["native"][c], c in survivors["native"]))
-            rows.append(f"{size if input_name == 'mix' else ''} & {INPUT_NAMES[input_name]} & " + " & ".join(cells) + " \\\\")
+            rows.append(f"{size if input_name == 'mix' else ''} & {TABLE_NAMES[input_name]} & " + " & ".join(cells) + " \\\\")
         if size != SIZES[-1]:
             rows.append("\\addlinespace")
     header = ["Whisper & Input & Windows $-$ Native & Clips $-$ Native \\\\"]

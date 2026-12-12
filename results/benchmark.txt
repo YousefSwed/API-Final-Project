@@ -1,0 +1,40 @@
+Median [min-max] over runs; seconds unless marked. Each run is a fresh process on all 79 songs.
+
+medium-post: 3 runs
+  imports                                    5.32 [5.26-5.88]
+  load HTDemucs                              0.86 [0.77-0.90]
+  read song for HTDemucs                     24.27 [24.08-25.39]
+  separate                                   333.67 [333.47-336.52]
+  write vocals                               59.66 [59.03-60.75]
+  unload HTDemucs                            0.00 [0.00-0.00]
+  find Whisper files (Hugging Face check)    0.20 [0.19-0.21]
+  load Whisper                               1.61 [1.58-1.61]
+  read song for Whisper                      21.86 [21.58-21.93]
+  read vocals                                25.52 [25.39-25.54]
+  mix back                                   0.43 [0.43-0.43]
+  decode                                     726.83 [724.15-730.69]
+  other work inside the process              0.26 [0.23-0.28]
+  Python start before the first line, and exit 0.94 [0.92-0.97]
+  whole process (min)                        20.02 [19.95-20.18]
+  peak GPU memory (GB)                       3.07 [3.02-3.07]
+  grid seed 0 decoding: 12.50 min
+  run 1: WER 22.07 all, 22.70 held out; text equal to grid seed 0 on 79 of 79 songs
+  run 2: WER 22.07 all, 22.70 held out; text equal to grid seed 0 on 79 of 79 songs
+  run 3: WER 22.07 all, 22.70 held out; text equal to grid seed 0 on 79 of 79 songs
+  grid seed 0: WER 22.07 all, 22.70 held out
+
+large-v2-mix: 3 runs
+  imports                                    5.33 [5.29-5.54]
+  find Whisper files (Hugging Face check)    0.24 [0.23-0.26]
+  load Whisper                               3.12 [3.01-3.22]
+  read song for Whisper                      21.94 [21.59-21.94]
+  decode                                     1022.55 [1019.18-1025.05]
+  other work inside the process              0.09 [0.08-0.11]
+  Python start before the first line, and exit 0.80 [0.60-0.82]
+  whole process (min)                        17.57 [17.50-17.61]
+  peak GPU memory (GB)                       5.52 [5.50-5.60]
+  grid seed 0 decoding: 18.19 min
+  run 1: WER 22.65 all, 21.81 held out; text equal to grid seed 0 on 79 of 79 songs
+  run 2: WER 22.65 all, 21.81 held out; text equal to grid seed 0 on 79 of 79 songs
+  run 3: WER 22.65 all, 21.81 held out; text equal to grid seed 0 on 79 of 79 songs
+  grid seed 0: WER 22.65 all, 21.81 held out

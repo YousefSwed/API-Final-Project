@@ -1,0 +1,110 @@
+
+large-v2_mdxmixback20_native: held-out WER 19.77, IR10 0.65, all songs 19.59, 1 seed(s)
+  vs mix                     -2.35  CI -3.65 to -1.20
+  vs mdx_extra vocals        -3.58  CI -5.60 to -1.63
+  vs HTDemucs mixback20      -0.94  CI -1.90 to +0.02
+
+large-v2_mdxmixback20_rms_batched: held-out WER 18.64, IR10 1.51, all songs 17.89, 1 seed(s)
+  vs mix                     -1.79  CI -3.06 to -0.37
+  vs mdx_extra vocals        -2.46  CI -4.80 to -0.47
+  vs HTDemucs mixback20      -0.29  CI -1.56 to +1.07
+
+large-v2_mdxmixback20_windows: held-out WER 21.35, IR10 2.16, all songs 21.04, 1 seed(s)
+  vs mix                     -1.31  CI -3.05 to +0.77
+  vs mdx_extra vocals        -1.02  CI -3.11 to +1.71
+  vs HTDemucs mixback20      -0.69  CI -2.06 to +0.92
+
+large-v2_mdxvocals_native: held-out WER 23.35, IR10 0.65, all songs 22.68, 1 seed(s)
+  vs mix                     +1.23  CI -0.85 to +3.28
+  vs HTDemucs vocals         -0.53  CI -2.41 to +1.16
+
+large-v2_mdxvocals_rms_batched: held-out WER 21.10, IR10 2.12, all songs 20.32, 1 seed(s)
+  vs mix                     +0.67  CI -1.29 to +2.97
+  vs HTDemucs vocals         -0.14  CI -1.57 to +1.31
+
+large-v2_mdxvocals_windows: held-out WER 22.37, IR10 0.71, all songs 22.21, 1 seed(s)
+  vs mix                     -0.29  CI -1.72 to +1.13
+  vs HTDemucs vocals         -0.28  CI -1.27 to +0.70
+
+large-v2_mixback30_native: held-out WER 20.47, IR10 0.87, all songs 19.92, 1 seed(s)
+  vs mix                     -1.65  CI -2.81 to -0.54
+  vs mixback20               -0.23  CI -1.16 to +0.77
+
+large-v2_mixback30_rms_batched: held-out WER 19.19, IR10 1.73, all songs 18.43, 1 seed(s)
+  vs mix                     -1.24  CI -2.87 to +0.58
+  vs mixback20               +0.26  CI -0.77 to +1.60
+
+large-v2_mixback30_windows: held-out WER 20.89, IR10 0.78, all songs 20.73, 1 seed(s)
+  vs mix                     -1.77  CI -3.29 to -0.26
+  vs mixback20               -1.14  CI -2.55 to -0.04
+
+large-v3_mix_native: held-out WER 21.37, IR10 0.60, all songs 20.70, 1 seed(s)
+
+large-v3_mix_rms_batched: held-out WER 19.23, IR10 0.77, all songs 18.66, 1 seed(s)
+
+large-v3_mix_windows: held-out WER 21.64, IR10 1.17, all songs 21.67, 1 seed(s)
+
+large-v3_mixback20_native: held-out WER 19.37, IR10 0.31, all songs 18.89, 1 seed(s)
+  vs mix                     -2.00  CI -3.46 to -0.49
+  vs vocals                  -2.86  CI -4.54 to -1.26
+
+large-v3_mixback20_rms_batched: held-out WER 18.74, IR10 0.14, all songs 17.77, 1 seed(s)
+  vs mix                     -0.49  CI -1.52 to +0.61
+  vs vocals                  -1.00  CI -1.85 to -0.08
+
+large-v3_mixback20_windows: held-out WER 19.39, IR10 0.47, all songs 18.96, 1 seed(s)
+  vs mix                     -2.25  CI -3.58 to -1.03
+  vs vocals                  -3.26  CI -4.89 to -1.78
+
+large-v3_vocals_native: held-out WER 22.23, IR10 0.78, all songs 21.42, 1 seed(s)
+  vs mix                     +0.86  CI -0.74 to +2.50
+
+large-v3_vocals_rms_batched: held-out WER 19.74, IR10 0.43, all songs 19.42, 1 seed(s)
+  vs mix                     +0.52  CI -0.75 to +1.91
+
+large-v3_vocals_windows: held-out WER 22.65, IR10 0.68, all songs 22.40, 1 seed(s)
+  vs mix                     +1.01  CI -0.65 to +2.76
+
+tiny_mdxmixback20_native: held-out WER 54.67, IR10 7.09, all songs 54.95, 1 seed(s)
+  vs mix                     -7.74  CI -10.41 to -5.19
+  vs mdx_extra vocals        -1.60  CI -3.84 to +0.71
+  vs HTDemucs mixback20      +0.16  CI -2.03 to +2.31
+
+tiny_mdxmixback20_rms: held-out WER 53.16, IR10 8.06, all songs 52.85, 1 seed(s)
+  vs mix                     -9.11  CI -11.62 to -6.77
+  vs mdx_extra vocals        -4.87  CI -8.48 to -2.18
+  vs HTDemucs mixback20      -1.41  CI -3.59 to +0.53
+
+tiny_mdxmixback20_windows: held-out WER 53.20, IR10 5.42, all songs 53.86, 1 seed(s)
+  vs mix                     -7.37  CI -9.82 to -5.04
+  vs mdx_extra vocals        -2.77  CI -4.51 to -1.24
+  vs HTDemucs mixback20      -0.17  CI -1.84 to +1.17
+
+tiny_mdxvocals_native: held-out WER 56.27, IR10 7.91, all songs 56.37, 1 seed(s)
+  vs mix                     -6.14  CI -8.57 to -3.80
+  vs HTDemucs vocals         +0.19  CI -1.27 to +1.68
+
+tiny_mdxvocals_rms: held-out WER 58.03, IR10 11.17, all songs 57.24, 1 seed(s)
+  vs mix                     -4.25  CI -7.52 to -0.76
+  vs HTDemucs vocals         +2.11  CI -0.81 to +6.10
+
+tiny_mdxvocals_windows: held-out WER 55.97, IR10 7.41, all songs 56.66, 1 seed(s)
+  vs mix                     -4.61  CI -7.59 to -1.75
+  vs HTDemucs vocals         +0.13  CI -1.33 to +1.65
+
+tiny_mixback30_native: held-out WER 54.08, IR10 6.68, all songs 54.89, 1 seed(s)
+  vs mix                     -8.34  CI -10.85 to -5.64
+  vs mixback20               -0.44  CI -2.35 to +1.31
+
+tiny_mixback30_rms: held-out WER 54.16, IR10 10.33, all songs 53.53, 1 seed(s)
+  vs mix                     -8.11  CI -11.17 to -4.91
+  vs mixback20               -0.40  CI -3.21 to +3.54
+
+tiny_mixback30_windows: held-out WER 53.30, IR10 6.85, all songs 54.21, 1 seed(s)
+  vs mix                     -7.28  CI -9.86 to -4.78
+  vs mixback20               -0.08  CI -1.20 to +1.23
+
+Differences that survive Holm's correction at 5 %, within each extension
+  mdx_extra: 9 of 30: large-v2_mdxmixback20_native vs mix, tiny_mdxmixback20_native vs mix, tiny_mdxmixback20_rms vs mdx_extra vocals, tiny_mdxmixback20_rms vs mix, tiny_mdxmixback20_windows vs mdx_extra vocals, tiny_mdxmixback20_windows vs mix, tiny_mdxvocals_native vs mix, large-v2_mdxmixback20_native vs mdx_extra vocals, tiny_mdxvocals_windows vs mix
+  mix-back levels: 4 of 12: tiny_mixback30_native vs mix, tiny_mixback30_rms vs mix, tiny_mixback30_windows vs mix, large-v2_mixback30_native vs mix
+  large-v3: 3 of 9: large-v3_mixback20_windows vs mix, large-v3_mixback20_windows vs vocals, large-v3_mixback20_native vs vocals

@@ -1,0 +1,1155 @@
+
+base_mix_native: 3 seed(s)
+  WER 49.48 %  sd 0.72  range 48.87-50.28
+  substitutions 7095  deletions 2656  insertions 1739  IR10 6.38 %
+  de: 50.58 %
+  en: 42.09 %
+  es: 46.41 %
+  fr: 59.36 %
+  8.2 min per run, peak GPU memory 0.50 GB
+
+base_mix_rms: 3 seed(s)
+  WER 47.89 %  sd 0.41  range 47.64-48.36
+  substitutions 7532  deletions 1859  insertions 1730  IR10 7.66 %
+  de: 45.73 %
+  en: 42.96 %
+  es: 44.68 %
+  fr: 58.00 %
+  7.1 min per run, peak GPU memory 0.50 GB
+
+base_mix_windows: 3 seed(s)
+  WER 49.12 %  sd 1.39  range 47.85-50.61
+  substitutions 7188  deletions 2662  insertions 1557  IR10 6.45 %
+  de: 50.39 %
+  en: 44.60 %
+  es: 45.08 %
+  fr: 56.61 %
+  12.8 min per run, peak GPU memory 0.48 GB
+
+base_mixback20_native: 3 seed(s)
+  WER 43.11 %  sd 0.56  range 42.47-43.51
+  substitutions 5958  deletions 2592  insertions 1462  IR10 4.80 %
+  de: 37.79 %
+  en: 41.24 %
+  es: 40.67 %
+  fr: 51.92 %
+  7.4 min per run, peak GPU memory 0.50 GB
+
+base_mixback20_rms: 3 seed(s)
+  WER 41.49 %  sd 0.28  range 41.25-41.79
+  substitutions 6246  deletions 1955  insertions 1434  IR10 5.77 %
+  de: 37.15 %
+  en: 39.91 %
+  es: 36.44 %
+  fr: 51.47 %
+  7.0 min per run, peak GPU memory 0.50 GB
+
+base_mixback20_windows: 3 seed(s)
+  WER 40.89 %  sd 0.10  range 40.77-40.96
+  substitutions 5825  deletions 2500  insertions 1170  IR10 3.06 %
+  de: 37.31 %
+  en: 39.37 %
+  es: 37.43 %
+  fr: 48.72 %
+  11.5 min per run, peak GPU memory 0.47 GB
+
+base_vocals_native: 3 seed(s)
+  WER 45.98 %  sd 0.29  range 45.79-46.32
+  substitutions 6202  deletions 3073  insertions 1404  IR10 5.33 %
+  de: 41.77 %
+  en: 45.00 %
+  es: 41.24 %
+  fr: 54.93 %
+  8.2 min per run, peak GPU memory 0.50 GB
+
+base_vocals_rms: 3 seed(s)
+  WER 43.36 %  sd 0.58  range 42.91-44.02
+  substitutions 6514  deletions 2106  insertions 1449  IR10 5.35 %
+  de: 39.66 %
+  en: 42.54 %
+  es: 37.71 %
+  fr: 52.51 %
+  7.4 min per run, peak GPU memory 0.47 GB
+
+base_vocals_windows: 3 seed(s)
+  WER 44.54 %  sd 0.39  range 44.09-44.81
+  substitutions 6119  deletions 2910  insertions 1316  IR10 4.52 %
+  de: 41.50 %
+  en: 43.20 %
+  es: 40.63 %
+  fr: 52.14 %
+  12.7 min per run, peak GPU memory 0.50 GB
+
+large-v2_mdxmixback20_native: 1 seed(s)
+  WER 19.59 %  sd 0.00  range 19.59-19.59
+  substitutions 2119  deletions 1789  insertions 642  IR10 0.90 %
+  de: 15.48 %
+  en: 23.04 %
+  es: 15.76 %
+  fr: 22.81 %
+  19.0 min per run, peak GPU memory 6.24 GB
+
+large-v2_mdxmixback20_rms_batched: 1 seed(s)
+  WER 17.89 %  sd 0.00  range 17.89-17.89
+  substitutions 2005  deletions 1740  insertions 410  IR10 1.15 %
+  de: 13.22 %
+  en: 21.31 %
+  es: 14.15 %
+  fr: 21.53 %
+  4.9 min per run, peak GPU memory 6.28 GB
+
+large-v2_mdxmixback20_windows: 1 seed(s)
+  WER 21.04 %  sd 0.00  range 21.04-21.04
+  substitutions 2185  deletions 1951  insertions 749  IR10 1.85 %
+  de: 15.98 %
+  en: 26.67 %
+  es: 16.70 %
+  fr: 23.12 %
+  33.2 min per run, peak GPU memory 6.76 GB
+
+large-v2_mdxvocals_native: 1 seed(s)
+  WER 22.68 %  sd 0.00  range 22.68-22.68
+  substitutions 2171  deletions 2556  insertions 539  IR10 0.52 %
+  de: 16.44 %
+  en: 26.74 %
+  es: 21.43 %
+  fr: 24.71 %
+  23.2 min per run, peak GPU memory 6.81 GB
+
+large-v2_mdxvocals_rms_batched: 1 seed(s)
+  WER 20.32 %  sd 0.00  range 20.32-20.32
+  substitutions 2298  deletions 2002  insertions 418  IR10 1.83 %
+  de: 14.21 %
+  en: 23.18 %
+  es: 17.38 %
+  fr: 25.08 %
+  4.3 min per run, peak GPU memory 6.56 GB
+
+large-v2_mdxvocals_windows: 1 seed(s)
+  WER 22.21 %  sd 0.00  range 22.21-22.21
+  substitutions 2278  deletions 2405  insertions 475  IR10 0.61 %
+  de: 15.94 %
+  en: 25.67 %
+  es: 20.07 %
+  fr: 25.74 %
+  29.9 min per run, peak GPU memory 6.18 GB
+
+large-v2_mix_native: 3 seed(s)
+  WER 22.63 %  sd 0.03  range 22.60-22.65
+  substitutions 2563  deletions 2054  insertions 639  IR10 1.33 %
+  de: 18.48 %
+  en: 27.26 %
+  es: 16.96 %
+  fr: 26.26 %
+  17.7 min per run, peak GPU memory 5.50 GB
+
+large-v2_mix_rms_batched: 1 seed(s)
+  WER 20.13 %  sd 0.00  range 20.13-20.13
+  substitutions 2288  deletions 1994  insertions 392  IR10 0.31 %
+  de: 14.65 %
+  en: 24.24 %
+  es: 14.67 %
+  fr: 25.24 %
+  4.1 min per run, peak GPU memory 6.90 GB
+
+large-v2_mix_rms: 1 seed(s)
+  WER 23.43 %  sd 0.00  range 23.43-23.43
+  substitutions 2502  deletions 2140  insertions 799  IR10 2.10 %
+  de: 15.94 %
+  en: 30.62 %
+  es: 18.72 %
+  fr: 26.24 %
+  17.1 min per run, peak GPU memory 5.50 GB
+
+large-v2_mix_windows: 3 seed(s)
+  WER 23.21 %  sd 0.40  range 22.89-23.66
+  substitutions 2516  deletions 2229  insertions 645  IR10 1.55 %
+  de: 17.70 %
+  en: 29.43 %
+  es: 17.51 %
+  fr: 26.29 %
+  25.6 min per run, peak GPU memory 5.50 GB
+
+large-v2_mixback20_native: 3 seed(s)
+  WER 20.99 %  sd 0.19  range 20.78-21.15
+  substitutions 2153  deletions 2013  insertions 709  IR10 1.57 %
+  de: 14.30 %
+  en: 27.40 %
+  es: 17.15 %
+  fr: 23.20 %
+  18.0 min per run, peak GPU memory 5.50 GB
+
+large-v2_mixback20_rms_batched: 1 seed(s)
+  WER 18.73 %  sd 0.00  range 18.73-18.73
+  substitutions 2083  deletions 1810  insertions 456  IR10 1.37 %
+  de: 12.57 %
+  en: 22.22 %
+  es: 14.21 %
+  fr: 24.27 %
+  4.1 min per run, peak GPU memory 6.90 GB
+
+large-v2_mixback20_windows: 3 seed(s)
+  WER 21.16 %  sd 0.65  range 20.69-21.90
+  substitutions 2167  deletions 2102  insertions 645  IR10 1.07 %
+  de: 15.76 %
+  en: 26.84 %
+  es: 17.10 %
+  fr: 23.26 %
+  28.5 min per run, peak GPU memory 5.50 GB
+
+large-v2_mixback30_native: 1 seed(s)
+  WER 19.92 %  sd 0.00  range 19.92-19.92
+  substitutions 2139  deletions 1918  insertions 569  IR10 0.83 %
+  de: 14.03 %
+  en: 23.86 %
+  es: 17.49 %
+  fr: 22.86 %
+  16.3 min per run, peak GPU memory 5.50 GB
+
+large-v2_mixback30_rms_batched: 1 seed(s)
+  WER 18.43 %  sd 0.00  range 18.43-18.43
+  substitutions 2020  deletions 1778  insertions 481  IR10 1.26 %
+  de: 12.53 %
+  en: 21.18 %
+  es: 15.44 %
+  fr: 23.17 %
+  3.9 min per run, peak GPU memory 7.01 GB
+
+large-v2_mixback30_windows: 1 seed(s)
+  WER 20.73 %  sd 0.00  range 20.73-20.73
+  substitutions 2103  deletions 2176  insertions 535  IR10 0.77 %
+  de: 16.31 %
+  en: 25.00 %
+  es: 16.64 %
+  fr: 23.54 %
+  25.8 min per run, peak GPU memory 5.50 GB
+
+large-v2_vocals_native: 3 seed(s)
+  WER 23.81 %  sd 0.24  range 23.57-24.05
+  substitutions 2253  deletions 2595  insertions 681  IR10 1.37 %
+  de: 16.96 %
+  en: 27.78 %
+  es: 22.99 %
+  fr: 26.10 %
+  20.6 min per run, peak GPU memory 5.55 GB
+
+large-v2_vocals_rms_batched: 1 seed(s)
+  WER 20.42 %  sd 0.00  range 20.42-20.42
+  substitutions 2108  deletions 2236  insertions 398  IR10 0.73 %
+  de: 14.28 %
+  en: 23.59 %
+  es: 17.66 %
+  fr: 24.71 %
+  4.1 min per run, peak GPU memory 6.94 GB
+
+large-v2_vocals_rms: 1 seed(s)
+  WER 21.71 %  sd 0.00  range 21.71-21.71
+  substitutions 2389  deletions 1925  insertions 728  IR10 1.93 %
+  de: 16.44 %
+  en: 25.92 %
+  es: 16.66 %
+  fr: 26.19 %
+  18.9 min per run, peak GPU memory 5.53 GB
+
+large-v2_vocals_windows: 3 seed(s)
+  WER 22.56 %  sd 0.28  range 22.36-22.88
+  substitutions 2382  deletions 2351  insertions 507  IR10 0.87 %
+  de: 16.88 %
+  en: 25.62 %
+  es: 20.15 %
+  fr: 26.28 %
+  27.4 min per run, peak GPU memory 5.54 GB
+
+large-v3_mix_native: 1 seed(s)
+  WER 20.70 %  sd 0.00  range 20.70-20.70
+  substitutions 2242  deletions 2031  insertions 535  IR10 0.49 %
+  de: 15.87 %
+  en: 24.03 %
+  es: 14.34 %
+  fr: 26.95 %
+  13.9 min per run, peak GPU memory 5.53 GB
+
+large-v3_mix_rms_batched: 1 seed(s)
+  WER 18.66 %  sd 0.00  range 18.66-18.66
+  substitutions 2103  deletions 1884  insertions 346  IR10 0.61 %
+  de: 13.24 %
+  en: 23.76 %
+  es: 13.07 %
+  fr: 22.77 %
+  3.9 min per run, peak GPU memory 5.90 GB
+
+large-v3_mix_windows: 1 seed(s)
+  WER 21.67 %  sd 0.00  range 21.67-21.67
+  substitutions 2226  deletions 2077  insertions 729  IR10 1.86 %
+  de: 19.32 %
+  en: 25.95 %
+  es: 14.25 %
+  fr: 25.69 %
+  18.9 min per run, peak GPU memory 5.54 GB
+
+large-v3_mixback20_native: 1 seed(s)
+  WER 18.89 %  sd 0.00  range 18.89-18.89
+  substitutions 1923  deletions 1980  insertions 483  IR10 0.34 %
+  de: 13.40 %
+  en: 23.04 %
+  es: 14.30 %
+  fr: 23.19 %
+  14.2 min per run, peak GPU memory 5.53 GB
+
+large-v3_mixback20_rms_batched: 1 seed(s)
+  WER 17.77 %  sd 0.00  range 17.77-17.77
+  substitutions 1706  deletions 2143  insertions 277  IR10 0.10 %
+  de: 11.48 %
+  en: 23.70 %
+  es: 12.64 %
+  fr: 21.30 %
+  3.9 min per run, peak GPU memory 6.91 GB
+
+large-v3_mixback20_windows: 1 seed(s)
+  WER 18.96 %  sd 0.00  range 18.96-18.96
+  substitutions 1964  deletions 1923  insertions 516  IR10 0.34 %
+  de: 15.29 %
+  en: 23.89 %
+  es: 12.24 %
+  fr: 22.77 %
+  19.7 min per run, peak GPU memory 5.57 GB
+
+large-v3_vocals_native: 1 seed(s)
+  WER 21.42 %  sd 0.00  range 21.42-21.42
+  substitutions 2129  deletions 2375  insertions 470  IR10 0.62 %
+  de: 15.17 %
+  en: 23.94 %
+  es: 17.91 %
+  fr: 27.18 %
+  14.3 min per run, peak GPU memory 5.53 GB
+
+large-v3_vocals_rms_batched: 1 seed(s)
+  WER 19.42 %  sd 0.00  range 19.42-19.42
+  substitutions 1945  deletions 2263  insertions 302  IR10 0.31 %
+  de: 13.72 %
+  en: 24.12 %
+  es: 13.99 %
+  fr: 24.07 %
+  3.9 min per run, peak GPU memory 6.89 GB
+
+large-v3_vocals_windows: 1 seed(s)
+  WER 22.40 %  sd 0.00  range 22.40-22.40
+  substitutions 2219  deletions 2495  insertions 489  IR10 0.50 %
+  de: 16.87 %
+  en: 26.83 %
+  es: 16.51 %
+  fr: 27.63 %
+  19.2 min per run, peak GPU memory 5.54 GB
+
+medium_mix_native: 3 seed(s)
+  WER 25.16 %  sd 0.52  range 24.56-25.51
+  substitutions 2721  deletions 2309  insertions 814  IR10 1.70 %
+  de: 22.55 %
+  en: 29.51 %
+  es: 19.99 %
+  fr: 27.32 %
+  13.3 min per run, peak GPU memory 2.98 GB
+
+medium_mix_rms: 3 seed(s)
+  WER 22.70 %  sd 0.08  range 22.62-22.78
+  substitutions 2770  deletions 1885  insertions 617  IR10 1.21 %
+  de: 16.33 %
+  en: 27.35 %
+  es: 16.72 %
+  fr: 28.48 %
+  11.6 min per run, peak GPU memory 2.98 GB
+
+medium_mix_windows: 3 seed(s)
+  WER 23.83 %  sd 0.54  range 23.39-24.43
+  substitutions 2819  deletions 2024  insertions 691  IR10 0.82 %
+  de: 19.14 %
+  en: 27.25 %
+  es: 19.01 %
+  fr: 28.46 %
+  18.4 min per run, peak GPU memory 2.99 GB
+
+medium_mixback20_native: 3 seed(s)
+  WER 22.01 %  sd 0.52  range 21.46-22.50
+  substitutions 2518  deletions 1860  insertions 733  IR10 1.33 %
+  de: 17.91 %
+  en: 26.65 %
+  es: 16.73 %
+  fr: 25.21 %
+  12.9 min per run, peak GPU memory 2.99 GB
+
+medium_mixback20_rms: 3 seed(s)
+  WER 21.01 %  sd 0.32  range 20.66-21.27
+  substitutions 2497  deletions 1789  insertions 593  IR10 1.17 %
+  de: 14.58 %
+  en: 26.77 %
+  es: 15.55 %
+  fr: 25.16 %
+  13.0 min per run, peak GPU memory 2.98 GB
+
+medium_mixback20_windows: 3 seed(s)
+  WER 21.64 %  sd 0.09  range 21.54-21.72
+  substitutions 2521  deletions 1900  insertions 604  IR10 1.11 %
+  de: 18.09 %
+  en: 24.18 %
+  es: 16.48 %
+  fr: 26.56 %
+  18.6 min per run, peak GPU memory 3.05 GB
+
+medium_vocals_native: 3 seed(s)
+  WER 25.21 %  sd 0.79  range 24.73-26.12
+  substitutions 2676  deletions 2221  insertions 957  IR10 2.36 %
+  de: 21.47 %
+  en: 28.62 %
+  es: 20.70 %
+  fr: 28.75 %
+  13.8 min per run, peak GPU memory 2.98 GB
+
+medium_vocals_rms: 3 seed(s)
+  WER 22.67 %  sd 0.42  range 22.25-23.10
+  substitutions 2781  deletions 1954  insertions 529  IR10 1.03 %
+  de: 17.18 %
+  en: 25.86 %
+  es: 18.95 %
+  fr: 27.24 %
+  13.3 min per run, peak GPU memory 3.02 GB
+
+medium_vocals_windows: 3 seed(s)
+  WER 24.00 %  sd 0.42  range 23.57-24.42
+  substitutions 2712  deletions 2183  insertions 678  IR10 1.23 %
+  de: 18.50 %
+  en: 26.83 %
+  es: 19.78 %
+  fr: 29.43 %
+  19.2 min per run, peak GPU memory 2.99 GB
+
+small_mix_native: 3 seed(s)
+  WER 31.92 %  sd 0.29  range 31.59-32.14
+  substitutions 4072  deletions 2269  insertions 1072  IR10 2.24 %
+  de: 28.78 %
+  en: 32.05 %
+  es: 26.43 %
+  fr: 39.41 %
+  8.3 min per run, peak GPU memory 1.14 GB
+
+small_mix_rms: 3 seed(s)
+  WER 31.09 %  sd 0.16  range 30.93-31.24
+  substitutions 4246  deletions 1939  insertions 1035  IR10 2.76 %
+  de: 25.85 %
+  en: 33.17 %
+  es: 26.13 %
+  fr: 37.79 %
+  8.4 min per run, peak GPU memory 1.14 GB
+
+small_mix_windows: 3 seed(s)
+  WER 30.65 %  sd 0.19  range 30.51-30.87
+  substitutions 4084  deletions 2230  insertions 805  IR10 1.36 %
+  de: 27.41 %
+  en: 30.37 %
+  es: 25.67 %
+  fr: 38.23 %
+  12.5 min per run, peak GPU memory 1.14 GB
+
+small_mixback20_native: 3 seed(s)
+  WER 29.48 %  sd 0.06  range 29.42-29.54
+  substitutions 3593  deletions 2310  insertions 943  IR10 1.39 %
+  de: 26.80 %
+  en: 29.72 %
+  es: 25.27 %
+  fr: 35.30 %
+  7.7 min per run, peak GPU memory 1.14 GB
+
+small_mixback20_rms: 3 seed(s)
+  WER 28.47 %  sd 0.53  range 28.16-29.08
+  substitutions 3731  deletions 1941  insertions 940  IR10 2.25 %
+  de: 22.36 %
+  en: 32.74 %
+  es: 23.55 %
+  fr: 33.50 %
+  8.1 min per run, peak GPU memory 1.14 GB
+
+small_mixback20_windows: 3 seed(s)
+  WER 29.01 %  sd 0.31  range 28.67-29.26
+  substitutions 3582  deletions 2280  insertions 875  IR10 1.54 %
+  de: 26.88 %
+  en: 28.90 %
+  es: 25.38 %
+  fr: 34.21 %
+  12.5 min per run, peak GPU memory 1.14 GB
+
+small_vocals_native: 3 seed(s)
+  WER 33.62 %  sd 0.71  range 33.08-34.42
+  substitutions 3856  deletions 2968  insertions 982  IR10 2.46 %
+  de: 29.15 %
+  en: 33.85 %
+  es: 30.08 %
+  fr: 40.38 %
+  9.4 min per run, peak GPU memory 1.14 GB
+
+small_vocals_rms: 3 seed(s)
+  WER 30.56 %  sd 0.07  range 30.50-30.64
+  substitutions 4026  deletions 2211  insertions 862  IR10 2.29 %
+  de: 25.54 %
+  en: 31.97 %
+  es: 27.56 %
+  fr: 36.05 %
+  7.6 min per run, peak GPU memory 1.14 GB
+
+small_vocals_windows: 3 seed(s)
+  WER 31.52 %  sd 0.41  range 31.17-31.98
+  substitutions 3912  deletions 2621  insertions 787  IR10 1.37 %
+  de: 27.63 %
+  en: 32.42 %
+  es: 26.88 %
+  fr: 38.05 %
+  13.6 min per run, peak GPU memory 1.14 GB
+
+tiny_mdxmixback20_native: 1 seed(s)
+  WER 54.95 %  sd 0.00  range 54.95-54.95
+  substitutions 7377  deletions 3662  insertions 1721  IR10 7.70 %
+  de: 47.50 %
+  en: 53.12 %
+  es: 53.45 %
+  fr: 64.68 %
+  6.4 min per run, peak GPU memory 0.33 GB
+
+tiny_mdxmixback20_rms: 1 seed(s)
+  WER 52.85 %  sd 0.00  range 52.85-52.85
+  substitutions 8175  deletions 2189  insertions 1910  IR10 7.93 %
+  de: 47.08 %
+  en: 47.03 %
+  es: 54.48 %
+  fr: 62.71 %
+  6.2 min per run, peak GPU memory 1.19 GB
+
+tiny_mdxmixback20_windows: 1 seed(s)
+  WER 53.86 %  sd 0.00  range 53.86-53.86
+  substitutions 7584  deletions 3551  insertions 1374  IR10 5.93 %
+  de: 49.91 %
+  en: 50.10 %
+  es: 51.60 %
+  fr: 63.40 %
+  10.7 min per run, peak GPU memory 1.50 GB
+
+tiny_mdxvocals_native: 1 seed(s)
+  WER 56.37 %  sd 0.00  range 56.37-56.37
+  substitutions 7922  deletions 3619  insertions 1549  IR10 7.70 %
+  de: 51.24 %
+  en: 51.56 %
+  es: 56.56 %
+  fr: 65.84 %
+  6.4 min per run, peak GPU memory 0.37 GB
+
+tiny_mdxvocals_rms: 1 seed(s)
+  WER 57.24 %  sd 0.00  range 57.24-57.24
+  substitutions 8445  deletions 2394  insertions 2454  IR10 10.97 %
+  de: 48.45 %
+  en: 50.34 %
+  es: 64.58 %
+  fr: 65.72 %
+  6.2 min per run, peak GPU memory 0.33 GB
+
+tiny_mdxvocals_windows: 1 seed(s)
+  WER 56.66 %  sd 0.00  range 56.66-56.66
+  substitutions 7789  deletions 4028  insertions 1342  IR10 7.67 %
+  de: 52.04 %
+  en: 54.94 %
+  es: 53.98 %
+  fr: 64.93 %
+  10.2 min per run, peak GPU memory 0.33 GB
+
+tiny_mix_native: 3 seed(s)
+  WER 63.83 %  sd 0.68  range 63.06-64.36
+  substitutions 8822  deletions 4102  insertions 1900  IR10 11.73 %
+  de: 66.09 %
+  en: 56.10 %
+  es: 62.73 %
+  fr: 71.34 %
+  6.8 min per run, peak GPU memory 0.58 GB
+
+tiny_mix_rms: 3 seed(s)
+  WER 63.18 %  sd 0.75  range 62.36-63.82
+  substitutions 9671  deletions 2568  insertions 2433  IR10 14.08 %
+  de: 60.87 %
+  en: 55.52 %
+  es: 65.28 %
+  fr: 71.63 %
+  7.0 min per run, peak GPU memory 0.33 GB
+
+tiny_mix_windows: 3 seed(s)
+  WER 62.43 %  sd 0.02  range 62.42-62.45
+  substitutions 8609  deletions 4422  insertions 1467  IR10 9.63 %
+  de: 64.96 %
+  en: 53.56 %
+  es: 60.06 %
+  fr: 72.06 %
+  10.5 min per run, peak GPU memory 0.33 GB
+
+tiny_mixback20_native: 3 seed(s)
+  WER 54.73 %  sd 0.82  range 53.80-55.32
+  substitutions 7372  deletions 3641  insertions 1696  IR10 7.63 %
+  de: 50.29 %
+  en: 51.80 %
+  es: 52.41 %
+  fr: 63.82 %
+  5.5 min per run, peak GPU memory 0.33 GB
+
+tiny_mixback20_rms: 3 seed(s)
+  WER 54.26 %  sd 0.76  range 53.76-55.13
+  substitutions 7997  deletions 2502  insertions 2101  IR10 8.72 %
+  de: 49.89 %
+  en: 49.90 %
+  es: 53.88 %
+  fr: 63.10 %
+  5.6 min per run, peak GPU memory 0.33 GB
+
+tiny_mixback20_windows: 3 seed(s)
+  WER 54.07 %  sd 0.45  range 53.65-54.55
+  substitutions 7446  deletions 3601  insertions 1511  IR10 6.17 %
+  de: 50.55 %
+  en: 50.89 %
+  es: 50.76 %
+  fr: 63.56 %
+  9.5 min per run, peak GPU memory 0.33 GB
+
+tiny_mixback30_native: 1 seed(s)
+  WER 54.89 %  sd 0.00  range 54.89-54.89
+  substitutions 7495  deletions 3449  insertions 1803  IR10 7.45 %
+  de: 51.32 %
+  en: 52.70 %
+  es: 51.57 %
+  fr: 63.33 %
+  6.3 min per run, peak GPU memory 0.33 GB
+
+tiny_mixback30_rms: 1 seed(s)
+  WER 53.53 %  sd 0.00  range 53.53-53.53
+  substitutions 8043  deletions 2257  insertions 2132  IR10 9.06 %
+  de: 46.69 %
+  en: 47.46 %
+  es: 57.57 %
+  fr: 62.41 %
+  5.2 min per run, peak GPU memory 0.33 GB
+
+tiny_mixback30_windows: 1 seed(s)
+  WER 54.21 %  sd 0.00  range 54.21-54.21
+  substitutions 7579  deletions 3504  insertions 1506  IR10 6.91 %
+  de: 52.33 %
+  en: 50.19 %
+  es: 50.02 %
+  fr: 63.98 %
+  9.5 min per run, peak GPU memory 0.35 GB
+
+tiny_vocals_native: 3 seed(s)
+  WER 57.07 %  sd 0.33  range 56.69-57.31
+  substitutions 7748  deletions 3826  insertions 1679  IR10 8.68 %
+  de: 53.21 %
+  en: 53.19 %
+  es: 56.11 %
+  fr: 65.48 %
+  6.8 min per run, peak GPU memory 0.52 GB
+
+tiny_vocals_rms: 3 seed(s)
+  WER 56.47 %  sd 0.94  range 55.57-57.44
+  substitutions 8501  deletions 2312  insertions 2300  IR10 10.94 %
+  de: 51.73 %
+  en: 51.45 %
+  es: 56.92 %
+  fr: 65.62 %
+  6.6 min per run, peak GPU memory 0.33 GB
+
+tiny_vocals_windows: 3 seed(s)
+  WER 57.46 %  sd 0.45  range 56.99-57.88
+  substitutions 7809  deletions 4070  insertions 1465  IR10 7.29 %
+  de: 54.02 %
+  en: 55.34 %
+  es: 54.77 %
+  fr: 65.15 %
+  11.3 min per run, peak GPU memory 0.34 GB
+
+HTDemucs: 7.4 min for all songs, peak GPU memory 1.39 GB
+
+Paired differences on the 59 held-out songs
+  base_mix_native              WER  47.65  IR10  5.88
+  base_mix_rms                 WER  46.58  IR10  6.97
+    vs native:  -1.07  CI -2.83 to +0.65
+  base_mix_windows             WER  47.47  IR10  5.51
+    vs native:  -0.18  CI -2.12 to +1.75
+  base_mixback20_native        WER  42.48  IR10  4.82
+    vs mix:     -5.17  CI -7.64 to -2.72
+    vs vocals:  -2.55  CI -4.04 to -0.99
+  base_mixback20_rms           WER  40.76  IR10  6.00
+    vs native:  -1.72  CI -3.45 to +0.35
+    vs mix:     -5.83  CI -8.13 to -3.54
+    vs vocals:  -1.57  CI -3.00 to +0.10
+  base_mixback20_windows       WER  39.91  IR10  2.85
+    vs native:  -2.57  CI -4.36 to -0.93
+    vs mix:     -7.56  CI -9.83 to -5.32
+    vs vocals:  -3.24  CI -5.44 to -1.57
+  base_vocals_native           WER  45.03  IR10  4.90
+    vs mix:     -2.62  CI -5.21 to -0.09
+  base_vocals_rms              WER  42.33  IR10  4.89
+    vs native:  -2.70  CI -4.00 to -1.29
+    vs mix:     -4.26  CI -6.32 to -2.25
+  base_vocals_windows          WER  43.16  IR10  3.65
+    vs native:  -1.87  CI -3.86 to +0.35
+    vs mix:     -4.32  CI -7.03 to -1.62
+  large-v2_mix_native          WER  22.12  IR10  1.45
+  large-v2_mix_rms_batched     WER  20.43  IR10  0.43
+    vs native:  -1.69  CI -2.94 to -0.48
+  large-v2_mix_windows         WER  22.66  IR10  1.87
+    vs native:  +0.53  CI -0.66 to +1.77
+  large-v2_mixback20_native    WER  20.71  IR10  0.72
+    vs mix:     -1.42  CI -2.67 to -0.22
+    vs vocals:  -3.17  CI -5.59 to -1.20
+  large-v2_mixback20_rms_batched WER  18.93  IR10  1.21
+    vs native:  -1.78  CI -3.45 to +0.07
+    vs mix:     -1.50  CI -2.65 to -0.29
+    vs vocals:  -2.32  CI -4.26 to -0.72
+  large-v2_mixback20_windows   WER  22.03  IR10  1.40
+    vs native:  +1.33  CI -0.17 to +3.04
+    vs mix:     -0.62  CI -1.83 to +0.56
+    vs vocals:  -0.61  CI -1.92 to +0.84
+  large-v2_vocals_native       WER  23.88  IR10  1.24
+    vs mix:     +1.75  CI -0.25 to +4.22
+  large-v2_vocals_rms_batched  WER  21.24  IR10  0.91
+    vs native:  -2.63  CI -4.20 to -1.03
+    vs mix:     +0.82  CI -1.14 to +3.44
+  large-v2_vocals_windows      WER  22.65  IR10  0.93
+    vs native:  -1.23  CI -3.05 to +0.16
+    vs mix:     -0.01  CI -1.29 to +1.28
+  medium_mix_native            WER  23.85  IR10  1.04
+  medium_mix_rms               WER  22.64  IR10  1.05
+    vs native:  -1.21  CI -2.52 to +0.05
+  medium_mix_windows           WER  23.60  IR10  0.74
+    vs native:  -0.25  CI -1.54 to +1.04
+  medium_mixback20_native      WER  22.61  IR10  1.72
+    vs mix:     -1.24  CI -2.76 to +0.69
+    vs vocals:  -2.30  CI -4.42 to -0.01
+  medium_mixback20_rms         WER  21.36  IR10  1.18
+    vs native:  -1.25  CI -2.59 to -0.02
+    vs mix:     -1.28  CI -2.57 to +0.02
+    vs vocals:  -1.75  CI -2.96 to -0.51
+  medium_mixback20_windows     WER  21.67  IR10  0.79
+    vs native:  -0.94  CI -2.90 to +0.70
+    vs mix:     -1.93  CI -3.09 to -0.66
+    vs vocals:  -2.41  CI -3.62 to -1.15
+  medium_vocals_native         WER  24.91  IR10  1.67
+    vs mix:     +1.06  CI -0.41 to +2.72
+  medium_vocals_rms            WER  23.11  IR10  1.12
+    vs native:  -1.80  CI -3.79 to -0.15
+    vs mix:     +0.47  CI -0.91 to +1.92
+  medium_vocals_windows        WER  24.08  IR10  1.46
+    vs native:  -0.83  CI -3.26 to +1.08
+    vs mix:     +0.48  CI -0.62 to +1.63
+  small_mix_native             WER  30.34  IR10  1.77
+  small_mix_rms                WER  30.80  IR10  3.16
+    vs native:  +0.46  CI -1.22 to +2.59
+  small_mix_windows            WER  29.78  IR10  0.98
+    vs native:  -0.55  CI -1.65 to +0.54
+  small_mixback20_native       WER  28.67  IR10  1.72
+    vs mix:     -1.67  CI -3.04 to -0.20
+    vs vocals:  -4.82  CI -7.12 to -2.49
+  small_mixback20_rms          WER  28.41  IR10  2.57
+    vs native:  -0.26  CI -1.85 to +1.90
+    vs mix:     -2.39  CI -3.89 to -0.89
+    vs vocals:  -1.74  CI -2.95 to -0.47
+  small_mixback20_windows      WER  27.93  IR10  1.03
+    vs native:  -0.74  CI -1.97 to +0.29
+    vs mix:     -1.86  CI -3.20 to -0.46
+    vs vocals:  -2.85  CI -3.89 to -1.84
+  small_vocals_native          WER  33.49  IR10  2.24
+    vs mix:     +3.15  CI +0.85 to +5.54
+  small_vocals_rms             WER  30.15  IR10  2.49
+    vs native:  -3.34  CI -5.79 to -1.02
+    vs mix:     -0.65  CI -2.14 to +0.93
+  small_vocals_windows         WER  30.78  IR10  1.53
+    vs native:  -2.71  CI -4.46 to -1.02
+    vs mix:     +1.00  CI -0.64 to +2.70
+  tiny_mix_native              WER  62.41  IR10 11.35
+  tiny_mix_rms                 WER  62.27  IR10 13.57
+    vs native:  -0.14  CI -3.04 to +4.05
+  tiny_mix_windows             WER  60.57  IR10  8.12
+    vs native:  -1.84  CI -4.65 to +0.39
+  tiny_mixback20_native        WER  54.51  IR10  8.11
+    vs mix:     -7.90  CI -10.72 to -5.16
+    vs vocals:  -1.57  CI -3.69 to +0.58
+  tiny_mixback20_rms           WER  54.56  IR10  9.13
+    vs native:  +0.05  CI -2.30 to +2.77
+    vs mix:     -7.71  CI -10.99 to -4.65
+    vs vocals:  -1.35  CI -2.90 to +0.25
+  tiny_mixback20_windows       WER  53.37  IR10  5.61
+    vs native:  -1.14  CI -4.43 to +1.66
+    vs mix:     -7.20  CI -9.72 to -4.86
+    vs vocals:  -2.46  CI -3.84 to -1.04
+  tiny_vocals_native           WER  56.09  IR10  8.49
+    vs mix:     -6.33  CI -8.31 to -4.45
+  tiny_vocals_rms              WER  55.92  IR10 10.30
+    vs native:  -0.17  CI -2.64 to +3.05
+    vs mix:     -6.36  CI -9.40 to -3.51
+  tiny_vocals_windows          WER  55.83  IR10  5.68
+    vs native:  -0.25  CI -3.07 to +2.20
+    vs mix:     -4.74  CI -7.42 to -2.21
+
+Differences that survive Holm's correction at 5 %, within each kind of comparison
+  vs native: 4 of 30: base_vocals_rms, small_vocals_windows, base_mixback20_windows, large-v2_vocals_rms_batched
+  vs mix: 12 of 30: base_mixback20_native, base_mixback20_rms, base_mixback20_windows, base_vocals_rms, tiny_mixback20_native, tiny_mixback20_rms, tiny_mixback20_windows, tiny_vocals_native, tiny_vocals_rms, tiny_vocals_windows, small_mixback20_rms, base_vocals_windows
+  vs vocals: 8 of 15: base_mixback20_windows, large-v2_mixback20_native, small_mixback20_native, small_mixback20_windows, medium_mixback20_windows, tiny_mixback20_windows, base_mixback20_native, large-v2_mixback20_rms_batched
+
+base native on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   50.58  41.77  37.79  vocals  -8.81  CI -12.86 to -4.84  mixback20 -12.79  CI -16.44 to -8.68
+  en        20 songs   42.09  45.00  41.24  vocals  +2.92  CI -1.29 to +6.60  mixback20  -0.85  CI -4.65 to +2.69
+  es        20 songs   46.41  41.24  40.67  vocals  -5.17  CI -8.42 to -2.24  mixback20  -5.74  CI -10.31 to -1.22
+  fr        19 songs   59.36  54.93  51.92  vocals  -4.43  CI -7.59 to -1.66  mixback20  -7.44  CI -10.30 to -5.03
+  Pop       22 songs   44.29  43.17  40.19  vocals  -1.12  CI -4.49 to +2.18  mixback20  -4.10  CI -7.83 to -0.55
+  Rock      16 songs   60.26  52.77  47.10  vocals  -7.48  CI -11.98 to -3.33  mixback20 -13.15  CI -18.03 to -8.79
+  Hip-Hop    9 songs   44.75  45.67  42.50  vocals  +0.93  CI -4.37 to +6.21  mixback20  -2.25  CI -7.03 to +3.06
+  Indie      8 songs   52.46  43.13  42.39  vocals  -9.32  CI -14.86 to -2.64  mixback20 -10.06  CI -14.49 to -5.17
+  Reggae     7 songs   61.10  54.01  50.60  vocals  -7.10  CI -14.89 to -0.18  mixback20 -10.50  CI -18.24 to -3.54
+  Other     17 songs   45.30  41.55  40.88  vocals  -3.75  CI -8.01 to +0.70  mixback20  -4.41  CI -8.91 to +0.27
+
+base rms on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   45.73  39.66  37.15  vocals  -6.07  CI -9.68 to -2.46  mixback20  -8.58  CI -11.92 to -5.24
+  en        20 songs   42.96  42.54  39.91  vocals  -0.42  CI -3.88 to +2.83  mixback20  -3.05  CI -6.79 to +0.75
+  es        20 songs   44.68  37.71  36.44  vocals  -6.97  CI -10.38 to -4.13  mixback20  -8.24  CI -12.28 to -4.83
+  fr        19 songs   58.00  52.51  51.47  vocals  -5.50  CI -9.40 to -1.88  mixback20  -6.54  CI -10.61 to -2.71
+  Pop       22 songs   45.50  40.57  40.66  vocals  -4.92  CI -7.64 to -2.14  mixback20  -4.83  CI -8.26 to -0.89
+  Rock      16 songs   58.38  48.38  46.42  vocals -10.00  CI -13.84 to -5.43  mixback20 -11.96  CI -16.00 to -7.97
+  Hip-Hop    9 songs   41.75  41.99  38.59  vocals  +0.25  CI -2.37 to +3.14  mixback20  -3.16  CI -5.94 to +0.10
+  Indie      8 songs   50.03  41.39  38.28  vocals  -8.64  CI -14.04 to -3.39  mixback20 -11.75  CI -15.95 to -7.52
+  Reggae     7 songs   55.23  56.78  51.18  vocals  +1.54  CI -2.51 to +4.89  mixback20  -4.05  CI -8.03 to -0.81
+  Other     17 songs   43.89  38.20  37.49  vocals  -5.69  CI -10.59 to -0.93  mixback20  -6.40  CI -12.19 to -1.24
+
+base windows on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   50.39  41.50  37.31  vocals  -8.89  CI -13.42 to -5.21  mixback20 -13.08  CI -16.56 to -9.95
+  en        20 songs   44.60  43.20  39.37  vocals  -1.40  CI -6.39 to +3.93  mixback20  -5.23  CI -9.09 to -1.32
+  es        20 songs   45.08  40.63  37.43  vocals  -4.45  CI -8.04 to -1.19  mixback20  -7.65  CI -11.93 to -4.50
+  fr        19 songs   56.61  52.14  48.72  vocals  -4.46  CI -7.71 to -1.48  mixback20  -7.88  CI -10.98 to -5.29
+  Pop       22 songs   44.43  41.17  36.67  vocals  -3.26  CI -7.21 to +1.88  mixback20  -7.76  CI -9.84 to -5.74
+  Rock      16 songs   58.88  49.74  45.69  vocals  -9.14  CI -14.03 to -4.69  mixback20 -13.19  CI -17.19 to -9.28
+  Hip-Hop    9 songs   43.41  43.66  40.21  vocals  +0.25  CI -3.11 to +3.56  mixback20  -3.21  CI -6.33 to -0.36
+  Indie      8 songs   57.43  42.69  39.85  vocals -14.73  CI -22.42 to -6.60  mixback20 -17.58  CI -24.24 to -10.58
+  Reggae     7 songs   58.83  54.63  49.97  vocals  -4.20  CI -7.79 to -1.16  mixback20  -8.86  CI -12.19 to -5.70
+  Other     17 songs   45.06  41.28  39.14  vocals  -3.78  CI -7.75 to +0.25  mixback20  -5.92  CI -11.37 to -0.55
+
+large-v2 native on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   18.48  16.96  14.30  vocals  -1.52  CI -3.34 to +0.28  mixback20  -4.18  CI -6.02 to -2.26
+  en        20 songs   27.26  27.78  27.40  vocals  +0.53  CI -5.07 to +4.31  mixback20  +0.14  CI -2.33 to +2.46
+  es        20 songs   16.96  22.99  17.15  vocals  +6.03  CI +1.42 to +12.75  mixback20  +0.20  CI -1.18 to +1.75
+  fr        19 songs   26.26  26.10  23.20  vocals  -0.16  CI -2.48 to +1.94  mixback20  -3.06  CI -5.05 to -1.29
+  Pop       22 songs   22.98  23.04  21.38  vocals  +0.06  CI -6.40 to +6.82  mixback20  -1.60  CI -3.82 to +0.88
+  Rock      16 songs   25.40  24.67  20.18  vocals  -0.73  CI -3.46 to +2.54  mixback20  -5.21  CI -7.28 to -3.28
+  Hip-Hop    9 songs   17.69  19.87  18.05  vocals  +2.17  CI +0.47 to +3.90  mixback20  +0.36  CI -1.65 to +2.26
+  Indie      8 songs   22.89  23.43  21.27  vocals  +0.54  CI -1.95 to +3.04  mixback20  -1.62  CI -5.47 to +2.78
+  Reggae     7 songs   29.13  33.50  26.49  vocals  +4.37  CI +1.62 to +7.61  mixback20  -2.64  CI -6.04 to +0.61
+  Other     17 songs   21.09  23.01  20.93  vocals  +1.92  CI -1.20 to +4.99  mixback20  -0.16  CI -2.05 to +1.66
+
+large-v2 rms_batched on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   14.65  14.28  12.57  vocals  -0.37  CI -2.63 to +2.76  mixback20  -2.08  CI -3.10 to -1.09
+  en        20 songs   24.24  23.59  22.22  vocals  -0.65  CI -3.30 to +1.69  mixback20  -2.02  CI -4.05 to -0.49
+  es        20 songs   14.67  17.66  14.21  vocals  +2.99  CI -1.51 to +10.37  mixback20  -0.46  CI -2.92 to +2.69
+  fr        19 songs   25.24  24.71  24.27  vocals  -0.53  CI -2.52 to +1.48  mixback20  -0.98  CI -3.93 to +2.52
+  Pop       22 songs   19.52  21.59  18.84  vocals  +2.06  CI -2.04 to +8.17  mixback20  -0.69  CI -2.50 to +1.41
+  Rock      16 songs   21.63  21.26  18.06  vocals  -0.37  CI -2.71 to +2.37  mixback20  -3.56  CI -4.77 to -2.14
+  Hip-Hop    9 songs   16.45  17.14  15.46  vocals  +0.69  CI -0.74 to +2.58  mixback20  -0.99  CI -1.85 to -0.18
+  Indie      8 songs   20.99  19.72  18.58  vocals  -1.26  CI -4.35 to +1.50  mixback20  -2.41  CI -4.41 to -0.72
+  Reggae     7 songs   25.92  25.63  29.26  vocals  -0.29  CI -6.29 to +5.94  mixback20  +3.34  CI -4.54 to +10.47
+  Other     17 songs   19.88  18.77  16.80  vocals  -1.12  CI -3.98 to +1.39  mixback20  -3.09  CI -5.74 to -1.18
+
+large-v2 windows on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   17.70  16.88  15.76  vocals  -0.82  CI -3.52 to +1.86  mixback20  -1.94  CI -3.61 to -0.25
+  en        20 songs   29.43  25.62  26.84  vocals  -3.81  CI -8.33 to -0.46  mixback20  -2.59  CI -7.22 to +0.67
+  es        20 songs   17.51  20.15  17.10  vocals  +2.64  CI +0.19 to +5.52  mixback20  -0.41  CI -2.92 to +2.26
+  fr        19 songs   26.29  26.28  23.26  vocals  -0.01  CI -1.84 to +1.75  mixback20  -3.03  CI -4.90 to -1.48
+  Pop       22 songs   23.19  20.53  21.01  vocals  -2.66  CI -7.08 to +1.13  mixback20  -2.18  CI -6.58 to +1.35
+  Rock      16 songs   25.26  23.61  21.42  vocals  -1.65  CI -4.36 to +1.28  mixback20  -3.85  CI -6.45 to -0.82
+  Hip-Hop    9 songs   17.66  18.79  17.11  vocals  +1.13  CI -0.43 to +2.57  mixback20  -0.55  CI -1.83 to +0.63
+  Indie      8 songs   25.02  24.71  21.53  vocals  -0.30  CI -6.06 to +4.35  mixback20  -3.49  CI -7.90 to -0.09
+  Reggae     7 songs   30.15  34.36  27.05  vocals  +4.22  CI -1.55 to +7.77  mixback20  -3.10  CI -7.64 to -0.33
+  Other     17 songs   22.55  21.19  21.78  vocals  -1.36  CI -2.64 to -0.23  mixback20  -0.77  CI -2.48 to +1.06
+
+medium native on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   22.55  21.47  17.91  vocals  -1.08  CI -3.78 to +1.60  mixback20  -4.65  CI -7.51 to -1.91
+  en        20 songs   29.51  28.62  26.65  vocals  -0.89  CI -4.80 to +3.23  mixback20  -2.86  CI -9.26 to +2.91
+  es        20 songs   19.99  20.70  16.73  vocals  +0.71  CI -1.55 to +2.75  mixback20  -3.26  CI -5.27 to -1.39
+  fr        19 songs   27.32  28.75  25.21  vocals  +1.43  CI -0.28 to +3.29  mixback20  -2.11  CI -4.05 to -0.08
+  Pop       22 songs   22.52  21.32  21.46  vocals  -1.20  CI -3.74 to +1.16  mixback20  -1.06  CI -7.58 to +4.57
+  Rock      16 songs   29.26  28.15  23.75  vocals  -1.12  CI -4.26 to +1.70  mixback20  -5.52  CI -7.89 to -3.32
+  Hip-Hop    9 songs   20.66  25.26  19.67  vocals  +4.59  CI +0.87 to +8.93  mixback20  -1.00  CI -2.21 to +0.33
+  Indie      8 songs   24.75  25.36  21.33  vocals  +0.60  CI -1.85 to +3.46  mixback20  -3.43  CI -6.02 to -0.82
+  Reggae     7 songs   35.60  32.37  26.42  vocals  -3.23  CI -8.19 to +0.81  mixback20  -9.18  CI -12.46 to -5.71
+  Other     17 songs   24.47  24.40  21.52  vocals  -0.07  CI -2.40 to +2.25  mixback20  -2.95  CI -4.79 to -1.04
+
+medium rms on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   16.33  17.18  14.58  vocals  +0.86  CI -1.28 to +3.19  mixback20  -1.75  CI -2.96 to -0.73
+  en        20 songs   27.35  25.86  26.77  vocals  -1.49  CI -5.23 to +1.53  mixback20  -0.58  CI -3.19 to +2.19
+  es        20 songs   16.72  18.95  15.55  vocals  +2.22  CI -0.33 to +5.56  mixback20  -1.17  CI -3.59 to +0.82
+  fr        19 songs   28.48  27.24  25.16  vocals  -1.23  CI -3.54 to +0.85  mixback20  -3.32  CI -4.87 to -1.85
+  Pop       22 songs   20.54  20.41  21.12  vocals  -0.13  CI -2.51 to +2.38  mixback20  +0.58  CI -1.60 to +3.04
+  Rock      16 songs   24.82  24.26  21.28  vocals  -0.56  CI -2.49 to +1.53  mixback20  -3.54  CI -5.12 to -2.10
+  Hip-Hop    9 songs   18.62  21.21  18.42  vocals  +2.58  CI +0.91 to +4.26  mixback20  -0.21  CI -1.26 to +0.86
+  Indie      8 songs   24.73  22.51  21.29  vocals  -2.22  CI -6.62 to +1.27  mixback20  -3.45  CI -6.34 to -1.55
+  Reggae     7 songs   29.69  27.06  24.49  vocals  -2.63  CI -11.45 to +4.21  mixback20  -5.20  CI -9.64 to -1.92
+  Other     17 songs   23.44  23.65  21.18  vocals  +0.21  CI -3.02 to +4.10  mixback20  -2.26  CI -4.53 to +0.14
+
+medium windows on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   19.14  18.50  18.09  vocals  -0.64  CI -3.49 to +2.51  mixback20  -1.06  CI -4.79 to +3.82
+  en        20 songs   27.25  26.83  24.18  vocals  -0.43  CI -2.51 to +1.34  mixback20  -3.07  CI -5.68 to -0.90
+  es        20 songs   19.01  19.78  16.48  vocals  +0.77  CI -1.42 to +3.15  mixback20  -2.53  CI -4.65 to -0.79
+  fr        19 songs   28.46  29.43  26.56  vocals  +0.97  CI -1.07 to +3.13  mixback20  -1.90  CI -4.52 to +1.07
+  Pop       22 songs   21.72  22.03  20.11  vocals  +0.31  CI -1.19 to +1.90  mixback20  -1.61  CI -3.59 to +0.12
+  Rock      16 songs   27.81  25.66  22.35  vocals  -2.15  CI -4.49 to +0.17  mixback20  -5.46  CI -7.32 to -3.18
+  Hip-Hop    9 songs   19.61  20.99  19.70  vocals  +1.38  CI -0.97 to +4.34  mixback20  +0.09  CI -2.45 to +3.77
+  Indie      8 songs   25.62  25.54  22.47  vocals  -0.08  CI -2.58 to +2.54  mixback20  -3.15  CI -5.21 to -1.08
+  Reggae     7 songs   29.58  31.23  28.84  vocals  +1.66  CI -5.80 to +7.91  mixback20  -0.74  CI -10.55 to +8.68
+  Other     17 songs   23.85  23.90  20.97  vocals  +0.04  CI -1.97 to +2.10  mixback20  -2.88  CI -5.16 to -0.77
+
+small native on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   28.78  29.15  26.80  vocals  +0.37  CI -2.94 to +3.80  mixback20  -1.99  CI -5.21 to +1.85
+  en        20 songs   32.05  33.85  29.72  vocals  +1.80  CI -3.07 to +6.87  mixback20  -2.33  CI -6.08 to +1.35
+  es        20 songs   26.43  30.08  25.27  vocals  +3.64  CI +0.50 to +6.76  mixback20  -1.17  CI -3.77 to +1.34
+  fr        19 songs   39.41  40.38  35.30  vocals  +0.97  CI -2.22 to +4.57  mixback20  -4.11  CI -5.26 to -3.04
+  Pop       22 songs   29.22  29.47  27.02  vocals  +0.24  CI -3.10 to +3.98  mixback20  -2.20  CI -5.74 to +1.57
+  Rock      16 songs   38.36  38.75  33.14  vocals  +0.39  CI -3.84 to +4.82  mixback20  -5.22  CI -7.70 to -3.03
+  Hip-Hop    9 songs   26.28  34.69  26.28  vocals  +8.41  CI +3.59 to +13.62  mixback20  +0.01  CI -1.23 to +1.01
+  Indie      8 songs   31.37  30.89  31.67  vocals  -0.48  CI -4.04 to +3.79  mixback20  +0.30  CI -3.24 to +4.76
+  Reggae     7 songs   41.49  41.86  39.54  vocals  +0.38  CI -4.96 to +5.15  mixback20  -1.95  CI -8.91 to +5.12
+  Other     17 songs   30.97  30.90  26.92  vocals  -0.06  CI -2.84 to +3.46  mixback20  -4.05  CI -5.80 to -2.59
+
+small rms on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   25.85  25.54  22.36  vocals  -0.32  CI -2.53 to +1.88  mixback20  -3.49  CI -5.74 to -0.93
+  en        20 songs   33.17  31.97  32.74  vocals  -1.20  CI -4.17 to +1.91  mixback20  -0.44  CI -3.90 to +3.10
+  es        20 songs   26.13  27.56  23.55  vocals  +1.44  CI -0.61 to +3.71  mixback20  -2.58  CI -4.60 to -0.82
+  fr        19 songs   37.79  36.05  33.50  vocals  -1.74  CI -3.70 to +0.11  mixback20  -4.28  CI -6.55 to -2.22
+  Pop       22 songs   29.58  28.84  28.14  vocals  -0.74  CI -2.64 to +1.59  mixback20  -1.44  CI -4.06 to +1.52
+  Rock      16 songs   35.86  34.66  30.40  vocals  -1.20  CI -3.58 to +1.27  mixback20  -5.46  CI -8.06 to -2.99
+  Hip-Hop    9 songs   25.36  27.48  24.94  vocals  +2.12  CI -1.12 to +5.57  mixback20  -0.42  CI -2.71 to +2.07
+  Indie      8 songs   31.99  28.74  26.98  vocals  -3.25  CI -6.26 to -0.46  mixback20  -5.01  CI -10.23 to +0.80
+  Reggae     7 songs   37.62  38.27  37.47  vocals  +0.65  CI -4.70 to +4.09  mixback20  -0.15  CI -5.28 to +4.98
+  Other     17 songs   30.98  29.19  26.58  vocals  -1.79  CI -4.12 to +0.76  mixback20  -4.40  CI -6.58 to -2.01
+
+small windows on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   27.41  27.63  26.88  vocals  +0.21  CI -2.95 to +3.31  mixback20  -0.53  CI -4.42 to +3.63
+  en        20 songs   30.37  32.42  28.90  vocals  +2.05  CI -1.05 to +5.23  mixback20  -1.47  CI -4.24 to +1.37
+  es        20 songs   25.67  26.88  25.38  vocals  +1.22  CI -0.44 to +3.02  mixback20  -0.28  CI -2.42 to +2.35
+  fr        19 songs   38.23  38.05  34.21  vocals  -0.18  CI -2.76 to +2.08  mixback20  -4.02  CI -5.81 to -2.31
+  Pop       22 songs   28.22  27.93  25.61  vocals  -0.28  CI -2.52 to +1.92  mixback20  -2.61  CI -4.63 to -0.77
+  Rock      16 songs   37.88  37.54  33.20  vocals  -0.35  CI -3.31 to +2.80  mixback20  -4.68  CI -7.11 to -1.93
+  Hip-Hop    9 songs   24.67  29.69  25.69  vocals  +5.02  CI +2.03 to +8.63  mixback20  +1.03  CI -1.50 to +4.25
+  Indie      8 songs   33.09  28.96  28.76  vocals  -4.13  CI -7.52 to -0.79  mixback20  -4.33  CI -6.70 to -2.14
+  Reggae     7 songs   38.38  39.66  38.97  vocals  +1.28  CI -4.96 to +5.53  mixback20  +0.58  CI -6.81 to +7.67
+  Other     17 songs   28.91  30.02  28.35  vocals  +1.11  CI -0.54 to +2.86  mixback20  -0.56  CI -3.12 to +2.71
+
+tiny native on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   66.09  53.21  50.29  vocals -12.87  CI -17.08 to -8.42  mixback20 -15.79  CI -21.29 to -9.98
+  en        20 songs   56.10  53.19  51.80  vocals  -2.91  CI -5.67 to -0.48  mixback20  -4.30  CI -8.90 to +0.17
+  es        20 songs   62.73  56.11  52.41  vocals  -6.62  CI -9.23 to -4.17  mixback20 -10.32  CI -14.36 to -6.52
+  fr        19 songs   71.34  65.48  63.82  vocals  -5.86  CI -9.31 to -3.00  mixback20  -7.52  CI -11.84 to -4.06
+  Pop       22 songs   55.70  49.48  51.07  vocals  -6.22  CI -9.73 to -2.90  mixback20  -4.63  CI -9.07 to -0.10
+  Rock      16 songs   76.73  64.53  58.34  vocals -12.20  CI -17.76 to -7.11  mixback20 -18.39  CI -24.54 to -12.45
+  Hip-Hop    9 songs   59.24  56.50  57.89  vocals  -2.74  CI -4.50 to -0.91  mixback20  -1.35  CI -4.73 to +2.63
+  Indie      8 songs   65.80  56.02  51.67  vocals  -9.78  CI -12.80 to -6.20  mixback20 -14.13  CI -18.44 to -8.93
+  Reggae     7 songs   75.67  69.67  61.85  vocals  -6.00  CI -13.08 to +0.08  mixback20 -13.81  CI -20.26 to -8.21
+  Other     17 songs   62.09  55.88  51.31  vocals  -6.21  CI -10.38 to -2.53  mixback20 -10.78  CI -14.66 to -6.86
+
+tiny rms on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   60.87  51.73  49.89  vocals  -9.14  CI -13.49 to -4.66  mixback20 -10.98  CI -17.35 to -4.55
+  en        20 songs   55.52  51.45  49.90  vocals  -4.07  CI -9.31 to +0.35  mixback20  -5.62  CI -11.25 to -0.75
+  es        20 songs   65.28  56.92  53.88  vocals  -8.36  CI -14.00 to -3.79  mixback20 -11.41  CI -16.99 to -7.35
+  fr        19 songs   71.63  65.62  63.10  vocals  -6.02  CI -9.96 to -2.31  mixback20  -8.53  CI -12.72 to -4.81
+  Pop       22 songs   55.87  49.84  50.03  vocals  -6.03  CI -9.94 to -1.95  mixback20  -5.84  CI -9.80 to -1.59
+  Rock      16 songs   72.13  60.65  56.66  vocals -11.48  CI -16.56 to -6.52  mixback20 -15.47  CI -20.38 to -11.18
+  Hip-Hop    9 songs   55.42  56.67  55.09  vocals  +1.24  CI -2.25 to +4.36  mixback20  -0.33  CI -5.15 to +4.38
+  Indie      8 songs   66.85  51.05  54.30  vocals -15.79  CI -20.18 to -10.55  mixback20 -12.55  CI -16.85 to -8.22
+  Reggae     7 songs   73.89  68.42  57.85  vocals  -5.47  CI -11.09 to +2.20  mixback20 -16.04  CI -24.03 to -8.65
+  Other     17 songs   66.42  57.81  55.48  vocals  -8.60  CI -14.98 to -3.40  mixback20 -10.94  CI -18.06 to -5.78
+
+tiny windows on all songs: WER for mix, vocals and mixback20, then each against the mix
+  de        20 songs   64.96  54.02  50.55  vocals -10.93  CI -14.73 to -7.05  mixback20 -14.41  CI -19.63 to -8.68
+  en        20 songs   53.56  55.34  50.89  vocals  +1.78  CI -2.49 to +5.95  mixback20  -2.67  CI -6.21 to +0.78
+  es        20 songs   60.06  54.77  50.76  vocals  -5.30  CI -9.57 to -1.57  mixback20  -9.31  CI -13.10 to -5.98
+  fr        19 songs   72.06  65.15  63.56  vocals  -6.91  CI -10.03 to -4.15  mixback20  -8.50  CI -11.69 to -5.74
+  Pop       22 songs   55.57  52.17  48.73  vocals  -3.40  CI -7.40 to +0.83  mixback20  -6.84  CI -10.30 to -2.99
+  Rock      16 songs   75.94  63.41  59.36  vocals -12.53  CI -16.85 to -8.23  mixback20 -16.58  CI -21.59 to -11.56
+  Hip-Hop    9 songs   57.08  58.09  55.69  vocals  +1.01  CI -3.36 to +5.55  mixback20  -1.39  CI -4.22 to +1.56
+  Indie      8 songs   68.91  57.39  57.15  vocals -11.53  CI -17.64 to -4.93  mixback20 -11.77  CI -18.02 to -4.98
+  Reggae     7 songs   74.08  68.77  61.83  vocals  -5.31  CI -9.83 to -0.02  mixback20 -12.26  CI -19.48 to -5.99
+  Other     17 songs   57.63  53.55  50.56  vocals  -4.08  CI -9.04 to +0.63  mixback20  -7.06  CI -11.57 to -2.72
+
+base native on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   44.00  37.21  35.32  vocals  -6.79  CI -11.91 to -2.29  mixback20  -8.68  CI -12.03 to -5.26
+  en        15 songs   40.98  45.66  41.31  vocals  +4.69  CI +0.22 to +8.58  mixback20  +0.33  CI -4.07 to +4.34
+  es        15 songs   46.79  42.21  41.32  vocals  -4.57  CI -8.66 to -1.05  mixback20  -5.47  CI -10.72 to -0.67
+  fr        14 songs   59.99  53.25  50.81  vocals  -6.75  CI -10.09 to -3.57  mixback20  -9.19  CI -12.60 to -6.05
+  Pop       17 songs   45.91  44.59  43.14  vocals  -1.32  CI -5.58 to +2.78  mixback20  -2.77  CI -7.33 to +1.34
+  Rock      12 songs   55.78  48.28  43.27  vocals  -7.51  CI -13.34 to -1.99  mixback20 -12.51  CI -17.17 to -8.29
+  Hip-Hop    8 songs   41.71  44.10  40.79  vocals  +2.40  CI -2.43 to +7.38  mixback20  -0.92  CI -5.05 to +4.24
+  Indie      8 songs   52.46  43.13  42.39  vocals  -9.32  CI -14.86 to -2.64  mixback20 -10.06  CI -14.49 to -5.17
+  Reggae     2 songs   53.05  49.05  43.56  vocals  -4.00  CI -5.97 to -1.64  mixback20  -9.49  CI -9.58 to -9.37
+  Other     12 songs   47.23  44.43  42.75  vocals  -2.79  CI -8.42 to +2.73  mixback20  -4.48  CI -9.54 to +0.47
+
+base rms on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   42.81  36.47  34.02  vocals  -6.34  CI -9.94 to -2.72  mixback20  -8.79  CI -11.56 to -5.75
+  en        15 songs   42.79  41.91  39.93  vocals  -0.87  CI -5.02 to +2.89  mixback20  -2.86  CI -7.54 to +1.80
+  es        15 songs   43.97  39.08  37.99  vocals  -4.89  CI -7.69 to -2.71  mixback20  -5.98  CI -9.39 to -2.99
+  fr        14 songs   57.10  50.78  49.95  vocals  -6.32  CI -10.99 to -1.72  mixback20  -7.15  CI -13.05 to -1.72
+  Pop       17 songs   48.19  43.24  43.79  vocals  -4.95  CI -8.22 to -1.78  mixback20  -4.40  CI -8.73 to +0.35
+  Rock      12 songs   54.54  45.52  42.24  vocals  -9.01  CI -13.79 to -3.65  mixback20 -12.30  CI -16.67 to -8.03
+  Hip-Hop    8 songs   39.44  39.53  36.42  vocals  +0.09  CI -2.81 to +3.35  mixback20  -3.01  CI -6.12 to +0.61
+  Indie      8 songs   50.03  41.39  38.28  vocals  -8.64  CI -14.04 to -3.39  mixback20 -11.75  CI -15.95 to -7.52
+  Reggae     2 songs   49.46  48.71  44.99  vocals  -0.75  CI -1.37 to +0.00  mixback20  -4.47  CI -5.35 to -3.42
+  Other     12 songs   44.06  41.23  40.92  vocals  -2.83  CI -7.23 to +1.86  mixback20  -3.14  CI -8.95 to +1.91
+
+base windows on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   47.09  36.68  33.78  vocals -10.41  CI -15.68 to -6.16  mixback20 -13.32  CI -17.87 to -9.29
+  en        15 songs   43.98  43.32  39.28  vocals  -0.67  CI -6.61 to +5.82  mixback20  -4.71  CI -9.45 to +0.01
+  es        15 songs   44.02  40.73  38.47  vocals  -3.29  CI -7.69 to +0.24  mixback20  -5.55  CI -8.76 to -3.44
+  fr        14 songs   55.79  50.52  47.04  vocals  -5.28  CI -9.68 to -1.01  mixback20  -8.76  CI -13.16 to -4.97
+  Pop       17 songs   46.03  43.17  38.42  vocals  -2.87  CI -8.08 to +3.91  mixback20  -7.61  CI -10.36 to -5.01
+  Rock      12 songs   55.75  45.77  41.86  vocals  -9.98  CI -15.30 to -5.37  mixback20 -13.89  CI -18.17 to -9.73
+  Hip-Hop    8 songs   41.17  41.01  38.02  vocals  -0.15  CI -3.68 to +3.56  mixback20  -3.15  CI -6.65 to +0.11
+  Indie      8 songs   57.43  42.69  39.85  vocals -14.73  CI -22.42 to -6.60  mixback20 -17.58  CI -24.24 to -10.58
+  Reggae     2 songs   48.71  49.80  44.58  vocals  +1.08  CI +0.00 to +2.38  mixback20  -4.13  CI -6.70 to -1.99
+  Other     12 songs   45.01  42.77  41.95  vocals  -2.25  CI -7.23 to +2.24  mixback20  -3.06  CI -7.34 to +2.34
+
+large-v2 native on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   18.23  16.18  15.27  vocals  -2.04  CI -4.24 to +0.26  mixback20  -2.96  CI -5.20 to -0.78
+  en        15 songs   24.75  28.32  24.85  vocals  +3.57  CI +1.18 to +5.92  mixback20  +0.09  CI -2.31 to +2.11
+  es        15 songs   18.38  23.59  19.23  vocals  +5.21  CI -0.47 to +13.46  mixback20  +0.85  CI -0.69 to +2.73
+  fr        14 songs   25.63  24.51  21.17  vocals  -1.11  CI -3.66 to +1.11  mixback20  -4.45  CI -6.73 to -2.33
+  Pop       17 songs   21.66  25.50  19.29  vocals  +3.85  CI -1.74 to +11.40  mixback20  -2.37  CI -4.38 to -0.21
+  Rock      12 songs   24.24  24.16  18.81  vocals  -0.07  CI -3.55 to +4.28  mixback20  -5.43  CI -7.67 to -3.45
+  Hip-Hop    8 songs   17.72  19.84  18.43  vocals  +2.11  CI +0.19 to +4.10  mixback20  +0.71  CI -1.38 to +2.69
+  Indie      8 songs   22.89  23.43  21.27  vocals  +0.54  CI -1.95 to +3.04  mixback20  -1.62  CI -5.47 to +2.78
+  Reggae     2 songs   26.02  29.54  26.02  vocals  +3.52  CI +2.23 to +4.60  mixback20  +0.00  CI -1.79 to +1.49
+  Other     12 songs   25.16  25.41  25.75  vocals  +0.25  CI -3.65 to +3.77  mixback20  +0.59  CI -1.84 to +2.72
+
+large-v2 rms_batched on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   15.81  14.33  14.00  vocals  -1.48  CI -2.81 to -0.40  mixback20  -1.82  CI -3.11 to -0.61
+  en        15 songs   24.17  24.55  22.10  vocals  +0.38  CI -2.54 to +2.88  mixback20  -2.08  CI -4.20 to -0.73
+  es        15 songs   15.78  20.38  16.59  vocals  +4.60  CI -0.90 to +13.58  mixback20  +0.81  CI -2.02 to +4.52
+  fr        14 songs   23.99  23.32  21.13  vocals  -0.68  CI -3.43 to +1.99  mixback20  -2.86  CI -5.31 to -1.00
+  Pop       17 songs   20.97  24.45  20.14  vocals  +3.48  CI -1.89 to +11.53  mixback20  -0.83  CI -3.05 to +1.88
+  Rock      12 songs   20.95  20.65  17.72  vocals  -0.29  CI -2.98 to +3.19  mixback20  -3.23  CI -4.91 to -1.43
+  Hip-Hop    8 songs   16.26  17.06  15.46  vocals  +0.80  CI -0.81 to +2.88  mixback20  -0.80  CI -1.64 to +0.00
+  Indie      8 songs   20.99  19.72  18.58  vocals  -1.26  CI -4.35 to +1.50  mixback20  -2.41  CI -4.41 to -0.72
+  Reggae     2 songs   22.36  19.51  29.47  vocals  -2.85  CI -4.85 to -0.45  mixback20  +7.11  CI -4.48 to +20.98
+  Other     12 songs   23.48  23.07  20.83  vocals  -0.41  CI -4.28 to +2.61  mixback20  -2.65  CI -6.19 to -0.44
+
+large-v2 windows on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   16.99  15.54  16.20  vocals  -1.45  CI -2.55 to -0.19  mixback20  -0.78  CI -2.39 to +1.20
+  en        15 songs   27.57  26.24  27.60  vocals  -1.33  CI -4.28 to +1.01  mixback20  +0.03  CI -2.59 to +2.29
+  es        15 songs   18.05  21.70  19.26  vocals  +3.65  CI +0.91 to +7.02  mixback20  +1.21  CI -1.21 to +4.04
+  fr        14 songs   25.51  24.58  22.30  vocals  -0.93  CI -2.86 to +0.69  mixback20  -3.22  CI -5.22 to -1.59
+  Pop       17 songs   22.55  22.12  23.01  vocals  -0.43  CI -3.66 to +3.11  mixback20  +0.45  CI -2.45 to +3.29
+  Rock      12 songs   23.33  23.47  21.66  vocals  +0.13  CI -2.09 to +3.32  mixback20  -1.68  CI -4.33 to +1.44
+  Hip-Hop    8 songs   17.69  18.49  17.07  vocals  +0.80  CI -0.82 to +2.30  mixback20  -0.62  CI -2.04 to +0.72
+  Indie      8 songs   25.02  24.71  21.53  vocals  -0.30  CI -6.06 to +4.35  mixback20  -3.49  CI -7.90 to -0.09
+  Reggae     2 songs   25.14  31.64  24.39  vocals  +6.50  CI +3.73 to +9.82  mixback20  -0.75  CI -3.57 to +1.62
+  Other     12 songs   26.43  25.16  26.57  vocals  -1.27  CI -2.80 to -0.10  mixback20  +0.14  CI -1.87 to +2.34
+
+medium native on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   20.53  21.28  18.41  vocals  +0.75  CI -2.59 to +4.04  mixback20  -2.12  CI -4.45 to +0.06
+  en        15 songs   27.21  28.77  27.40  vocals  +1.56  CI -1.76 to +5.58  mixback20  +0.20  CI -3.39 to +5.75
+  es        15 songs   20.93  21.35  18.53  vocals  +0.42  CI -1.46 to +2.23  mixback20  -2.40  CI -4.62 to -0.22
+  fr        14 songs   25.13  26.47  23.94  vocals  +1.33  CI -0.87 to +3.77  mixback20  -1.20  CI -3.29 to +0.96
+  Pop       17 songs   20.62  20.77  23.08  vocals  +0.15  CI -1.75 to +2.23  mixback20  +2.45  CI -1.49 to +7.76
+  Rock      12 songs   26.78  26.25  22.36  vocals  -0.53  CI -3.17 to +2.43  mixback20  -4.41  CI -6.87 to -2.10
+  Hip-Hop    8 songs   20.06  25.34  19.23  vocals  +5.28  CI +1.37 to +9.74  mixback20  -0.83  CI -2.17 to +0.60
+  Indie      8 songs   24.75  25.36  21.33  vocals  +0.60  CI -1.85 to +3.46  mixback20  -3.43  CI -6.02 to -0.82
+  Reggae     2 songs   36.45  32.25  28.05  vocals  -4.20  CI -8.46 to +0.89  mixback20  -8.40  CI -10.32 to -6.10
+  Other     12 songs   28.05  27.81  25.88  vocals  -0.24  CI -2.15 to +1.99  mixback20  -2.17  CI -3.98 to +0.12
+
+medium rms on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   17.02  16.79  15.43  vocals  -0.23  CI -2.12 to +1.45  mixback20  -1.58  CI -2.93 to -0.28
+  en        15 songs   26.15  27.02  26.46  vocals  +0.87  CI -1.48 to +3.05  mixback20  +0.31  CI -2.58 to +3.41
+  es        15 songs   17.73  21.19  17.35  vocals  +3.46  CI +0.56 to +7.56  mixback20  -0.39  CI -3.25 to +2.02
+  fr        14 songs   27.59  25.01  23.57  vocals  -2.58  CI -5.30 to -0.11  mixback20  -4.02  CI -5.95 to -2.49
+  Pop       17 songs   20.98  21.51  22.02  vocals  +0.53  CI -1.75 to +3.24  mixback20  +1.05  CI -1.62 to +4.04
+  Rock      12 songs   23.88  22.19  20.20  vocals  -1.69  CI -3.37 to +0.10  mixback20  -3.68  CI -5.44 to -2.01
+  Hip-Hop    8 songs   18.07  20.62  17.76  vocals  +2.55  CI +0.64 to +4.46  mixback20  -0.31  CI -1.50 to +0.88
+  Indie      8 songs   24.73  22.51  21.29  vocals  -2.22  CI -6.62 to +1.27  mixback20  -3.45  CI -6.34 to -1.55
+  Reggae     2 songs   27.17  28.86  21.00  vocals  +1.69  CI -1.64 to +4.48  mixback20  -6.17  CI -17.71 to +3.48
+  Other     12 songs   27.53  28.38  25.58  vocals  +0.85  CI -3.42 to +6.12  mixback20  -1.95  CI -4.93 to +1.17
+
+medium windows on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   20.42  17.82  16.69  vocals  -2.60  CI -4.85 to -0.45  mixback20  -3.73  CI -5.75 to -1.42
+  en        15 songs   25.79  27.01  24.71  vocals  +1.22  CI +0.33 to +2.32  mixback20  -1.08  CI -2.45 to +0.23
+  es        15 songs   19.85  21.16  18.03  vocals  +1.31  CI -0.85 to +3.91  mixback20  -1.82  CI -4.07 to -0.05
+  fr        14 songs   27.14  28.22  25.42  vocals  +1.08  CI -1.81 to +4.06  mixback20  -1.71  CI -4.69 to +2.27
+  Pop       17 songs   22.08  22.91  20.82  vocals  +0.83  CI -0.80 to +2.56  mixback20  -1.27  CI -2.62 to -0.01
+  Rock      12 songs   25.34  23.32  20.71  vocals  -2.02  CI -4.91 to +0.99  mixback20  -4.62  CI -6.87 to -2.14
+  Hip-Hop    8 songs   19.33  20.43  19.35  vocals  +1.10  CI -1.35 to +4.32  mixback20  +0.03  CI -2.74 to +4.10
+  Indie      8 songs   25.62  25.54  22.47  vocals  -0.08  CI -2.58 to +2.54  mixback20  -3.15  CI -5.21 to -1.08
+  Reggae     2 songs   29.00  38.41  28.59  vocals  +9.42  CI +6.70 to +11.69  mixback20  -0.41  CI -1.79 to +0.75
+  Other     12 songs   27.46  27.70  24.90  vocals  +0.25  CI -1.42 to +1.98  mixback20  -2.56  CI -5.13 to +0.11
+
+small native on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   26.23  27.89  23.79  vocals  +1.65  CI -1.83 to +5.47  mixback20  -2.45  CI -3.98 to -1.01
+  en        15 songs   30.49  34.59  30.16  vocals  +4.10  CI -0.84 to +9.66  mixback20  -0.33  CI -3.31 to +3.33
+  es        15 songs   26.41  30.52  26.33  vocals  +4.12  CI +0.86 to +7.15  mixback20  -0.08  CI -2.99 to +2.70
+  fr        14 songs   37.40  39.53  33.01  vocals  +2.13  CI -2.36 to +6.80  mixback20  -4.39  CI -5.92 to -2.98
+  Pop       17 songs   29.16  31.07  28.58  vocals  +1.92  CI -1.66 to +6.15  mixback20  -0.58  CI -4.09 to +3.50
+  Rock      12 songs   33.90  37.54  30.07  vocals  +3.64  CI -0.88 to +7.89  mixback20  -3.83  CI -6.24 to -1.79
+  Hip-Hop    8 songs   25.05  34.57  25.21  vocals  +9.51  CI +4.73 to +14.83  mixback20  +0.15  CI -1.17 to +1.19
+  Indie      8 songs   31.37  30.89  31.67  vocals  -0.48  CI -4.04 to +3.79  mixback20  +0.30  CI -3.24 to +4.76
+  Reggae     2 songs   38.28  38.55  31.78  vocals  +0.27  CI -9.82 to +8.71  mixback20  -6.50  CI -11.16 to -2.61
+  Other     12 songs   33.53  32.91  29.74  vocals  -0.62  CI -3.10 to +2.70  mixback20  -3.79  CI -5.56 to -2.18
+
+small rms on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   24.04  23.61  22.45  vocals  -0.43  CI -3.14 to +2.35  mixback20  -1.59  CI -4.22 to +1.21
+  en        15 songs   33.72  32.36  32.62  vocals  -1.35  CI -4.49 to +2.19  mixback20  -1.09  CI -4.57 to +2.54
+  es        15 songs   26.59  28.98  24.76  vocals  +2.39  CI +0.27 to +4.93  mixback20  -1.82  CI -4.18 to +0.09
+  fr        14 songs   36.68  33.65  31.42  vocals  -3.03  CI -5.31 to -0.76  mixback20  -5.26  CI -7.91 to -2.94
+  Pop       17 songs   31.84  30.77  30.44  vocals  -1.07  CI -3.53 to +1.80  mixback20  -1.40  CI -4.16 to +1.71
+  Rock      12 songs   33.05  32.36  28.49  vocals  -0.70  CI -3.90 to +2.44  mixback20  -4.56  CI -7.64 to -2.06
+  Hip-Hop    8 songs   24.08  26.26  24.09  vocals  +2.18  CI -1.50 to +6.06  mixback20  +0.02  CI -2.42 to +2.64
+  Indie      8 songs   31.99  28.74  26.98  vocals  -3.25  CI -6.26 to -0.46  mixback20  -5.01  CI -10.23 to +0.80
+  Reggae     2 songs   31.78  33.74  33.94  vocals  +1.96  CI +1.49 to +2.53  mixback20  +2.17  CI +1.04 to +3.11
+  Other     12 songs   34.53  32.16  30.37  vocals  -2.37  CI -4.98 to +0.64  mixback20  -4.16  CI -6.93 to -0.96
+
+small windows on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   26.02  25.87  23.37  vocals  -0.14  CI -3.79 to +3.17  mixback20  -2.65  CI -5.85 to -0.02
+  en        15 songs   29.59  32.53  29.02  vocals  +2.94  CI -0.12 to +6.38  mixback20  -0.57  CI -3.43 to +2.46
+  es        15 songs   26.40  27.73  25.39  vocals  +1.33  CI -0.74 to +3.46  mixback20  -1.00  CI -2.78 to +0.41
+  fr        14 songs   36.46  35.51  32.71  vocals  -0.95  CI -4.23 to +2.08  mixback20  -3.75  CI -6.07 to -1.64
+  Pop       17 songs   29.16  29.04  26.29  vocals  -0.12  CI -2.96 to +2.70  mixback20  -2.87  CI -5.25 to -0.82
+  Rock      12 songs   34.54  34.49  30.51  vocals  -0.05  CI -3.37 to +3.46  mixback20  -4.04  CI -6.92 to -1.35
+  Hip-Hop    8 songs   23.16  28.83  24.70  vocals  +5.67  CI +2.59 to +9.48  mixback20  +1.54  CI -1.00 to +4.89
+  Indie      8 songs   33.09  28.96  28.76  vocals  -4.13  CI -7.52 to -0.79  mixback20  -4.33  CI -6.70 to -2.14
+  Reggae     2 songs   33.47  33.67  31.50  vocals  +0.20  CI -1.24 to +1.93  mixback20  -1.96  CI -2.23 to -1.74
+  Other     12 songs   32.26  32.93  30.90  vocals  +0.67  CI -1.38 to +2.67  mixback20  -1.36  CI -3.79 to +0.79
+
+tiny native on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   61.18  49.53  45.96  vocals -11.65  CI -15.94 to -7.95  mixback20 -15.22  CI -20.63 to -10.53
+  en        15 songs   55.70  52.97  53.09  vocals  -2.73  CI -6.04 to +0.01  mixback20  -2.61  CI -7.75 to +2.66
+  es        15 songs   63.54  57.72  55.28  vocals  -5.82  CI -8.88 to -3.15  mixback20  -8.26  CI -12.98 to -4.13
+  fr        14 songs   70.86  63.58  62.29  vocals  -7.28  CI -11.56 to -3.41  mixback20  -8.57  CI -14.27 to -3.75
+  Pop       17 songs   56.82  50.76  53.74  vocals  -6.06  CI -9.79 to -2.57  mixback20  -3.08  CI -8.33 to +2.13
+  Rock      12 songs   73.66  61.82  54.77  vocals -11.84  CI -17.71 to -6.49  mixback20 -18.89  CI -24.83 to -13.23
+  Hip-Hop    8 songs   56.71  53.34  54.48  vocals  -3.37  CI -4.99 to -2.00  mixback20  -2.23  CI -5.17 to +1.97
+  Indie      8 songs   65.80  56.02  51.67  vocals  -9.78  CI -12.80 to -6.20  mixback20 -14.13  CI -18.44 to -8.93
+  Reggae     2 songs   73.17  69.17  60.16  vocals  -4.00  CI -7.59 to -1.00  mixback20 -13.01  CI -13.84 to -12.31
+  Other     12 songs   64.47  60.15  55.99  vocals  -4.32  CI -9.74 to -0.44  mixback20  -8.48  CI -13.15 to -4.11
+
+tiny rms on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   56.76  49.45  49.10  vocals  -7.32  CI -12.79 to -2.25  mixback20  -7.67  CI -12.98 to -1.47
+  en        15 songs   55.43  50.35  50.80  vocals  -5.08  CI -11.62 to +0.15  mixback20  -4.63  CI -11.37 to +0.84
+  es        15 songs   67.02  60.00  56.85  vocals  -7.02  CI -14.10 to -1.81  mixback20 -10.17  CI -17.32 to -5.53
+  fr        14 songs   70.54  63.98  61.37  vocals  -6.57  CI -12.12 to -1.51  mixback20  -9.18  CI -15.20 to -3.91
+  Pop       17 songs   57.98  52.16  52.56  vocals  -5.82  CI -10.51 to -1.19  mixback20  -5.42  CI -10.61 to +0.04
+  Rock      12 songs   69.36  56.43  53.01  vocals -12.92  CI -18.50 to -7.11  mixback20 -16.35  CI -22.00 to -11.78
+  Hip-Hop    8 songs   52.48  53.78  51.98  vocals  +1.30  CI -2.69 to +4.82  mixback20  -0.50  CI -5.91 to +4.76
+  Indie      8 songs   66.85  51.05  54.30  vocals -15.79  CI -20.18 to -10.55  mixback20 -12.55  CI -16.85 to -8.22
+  Reggae     2 songs   66.73  68.50  58.13  vocals  +1.76  CI -4.91 to +7.34  mixback20  -8.60  CI -10.20 to -6.70
+  Other     12 songs   70.88  63.72  61.17  vocals  -7.16  CI -15.97 to -0.98  mixback20  -9.72  CI -19.77 to -3.43
+
+tiny windows on held-out songs: WER for mix, vocals and mixback20, then each against the mix
+  de        15 songs   60.84  50.13  47.39  vocals -10.71  CI -15.09 to -6.98  mixback20 -13.45  CI -18.51 to -9.26
+  en        15 songs   52.39  53.46  51.03  vocals  +1.08  CI -3.47 to +5.22  mixback20  -1.36  CI -5.48 to +2.55
+  es        15 songs   59.96  55.80  52.12  vocals  -4.16  CI -9.43 to -0.26  mixback20  -7.84  CI -12.25 to -4.39
+  fr        14 songs   71.51  63.39  62.38  vocals  -8.11  CI -11.98 to -4.70  mixback20  -9.13  CI -13.51 to -5.30
+  Pop       17 songs   56.17  51.96  50.23  vocals  -4.21  CI -7.21 to -1.46  mixback20  -5.94  CI -9.64 to -1.66
+  Rock      12 songs   72.67  59.18  55.97  vocals -13.49  CI -18.31 to -8.49  mixback20 -16.70  CI -22.21 to -11.04
+  Hip-Hop    8 songs   54.70  55.50  52.49  vocals  +0.80  CI -4.07 to +5.77  mixback20  -2.21  CI -4.79 to +0.61
+  Indie      8 songs   68.91  57.39  57.15  vocals -11.53  CI -17.64 to -4.93  mixback20 -11.77  CI -18.02 to -4.98
+  Reggae     2 songs   73.58  69.92  65.79  vocals  -3.66  CI -13.54 to +4.60  mixback20  -7.79  CI -13.24 to -3.23
+  Other     12 songs   57.75  56.09  53.04  vocals  -1.66  CI -7.35 to +3.11  mixback20  -4.72  CI -9.88 to -0.38

@@ -1,0 +1,28 @@
+[project]
+name = "lyrics-whisper"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alt-eval",
+    "av<17", # faster-whisper 1.2.1 passes an argument that newer PyAV removed
+    "demucs",
+    "faster-whisper",
+    "huggingface-hub",
+    "matplotlib>=3.11.2",
+    "noisereduce>=3.0.3",
+    "numpy",
+    "nvidia-ml-py",
+    "soundfile",
+    "torch",
+]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch" }

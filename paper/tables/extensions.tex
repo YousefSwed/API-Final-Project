@@ -1,0 +1,30 @@
+\begin{tabular}{llccccc}
+\toprule
+\multicolumn{7}{l}{\emph{(a) Whisper large-v3 with HTDemucs}} \\
+Whisper & Segmentation & Sep. $-$ Mix & Post $-$ Mix & Post $-$ Sep. & \multicolumn{2}{c}{WER, all songs: Mix / Sep. / Post} \\
+\midrule
+large-v3 & Native long-form & $+0.86$ [$-0.74$, $+2.50$] & $-2.00$ [$-3.46$, $-0.49$] & $-2.86$$^*$ [$-4.54$, $-1.26$] & \multicolumn{2}{c}{20.70 / 21.42 / \textbf{18.89}} \\
+ & Overlapping windows & $+1.01$ [$-0.65$, $+2.76$] & $-2.25$$^*$ [$-3.58$, $-1.03$] & $-3.26$$^*$ [$-4.89$, $-1.78$] & \multicolumn{2}{c}{21.67 / 22.40 / \textbf{18.96}} \\
+ & Vocal-activity clips & $+0.52$ [$-0.75$, $+1.91$] & $-0.49$ [$-1.52$, $+0.61$] & $-1.00$ [$-1.85$, $-0.08$] & \multicolumn{2}{c}{18.66 / 19.42 / \textbf{17.77}} \\
+\midrule
+\multicolumn{7}{l}{\emph{(b) mdx\_extra (MDX) as the separator, against HTDemucs (HT)}} \\
+Whisper & Segmentation & MDX Sep. $-$ Mix & MDX Post $-$ Mix & MDX Post $-$ MDX Sep. & MDX Sep. $-$ HT Sep. & MDX Post $-$ HT Post \\
+\midrule
+tiny & Native long-form & $-6.14$$^*$ [$-8.57$, $-3.80$] & $-7.74$$^*$ [$-10.41$, $-5.19$] & $-1.60$ [$-3.84$, $+0.71$] & $+0.19$ [$-1.27$, $+1.68$] & $+0.16$ [$-2.03$, $+2.31$] \\
+ & Overlapping windows & $-4.61$$^*$ [$-7.59$, $-1.75$] & $-7.37$$^*$ [$-9.82$, $-5.04$] & $-2.77$$^*$ [$-4.51$, $-1.24$] & $+0.13$ [$-1.33$, $+1.65$] & $-0.17$ [$-1.84$, $+1.17$] \\
+ & Vocal-activity clips & $-4.25$ [$-7.52$, $-0.76$] & $-9.11$$^*$ [$-11.62$, $-6.77$] & $-4.87$$^*$ [$-8.48$, $-2.18$] & $+2.11$ [$-0.81$, $+6.10$] & $-1.41$ [$-3.59$, $+0.53$] \\
+large-v2 & Native long-form & $+1.23$ [$-0.85$, $+3.28$] & $-2.35$$^*$ [$-3.65$, $-1.20$] & $-3.58$$^*$ [$-5.60$, $-1.63$] & $-0.53$ [$-2.41$, $+1.16$] & $-0.94$ [$-1.90$, $+0.02$] \\
+ & Overlapping windows & $-0.29$ [$-1.72$, $+1.13$] & $-1.31$ [$-3.05$, $+0.77$] & $-1.02$ [$-3.11$, $+1.71$] & $-0.28$ [$-1.27$, $+0.70$] & $-0.69$ [$-2.06$, $+0.92$] \\
+ & Vocal-activity clips & $+0.67$ [$-1.29$, $+2.97$] & $-1.79$ [$-3.06$, $-0.37$] & $-2.46$ [$-4.80$, $-0.47$] & $-0.14$ [$-1.57$, $+1.31$] & $-0.29$ [$-1.56$, $+1.07$] \\
+\midrule
+\multicolumn{7}{l}{\emph{(c) Mix-back at 30\,\% instead of 20\,\%, with HTDemucs}} \\
+Whisper & Segmentation & 30\,\% $-$ Mix & 30\,\% $-$ 20\,\% & & \multicolumn{2}{c}{WER, all songs: Mix / 20\,\% / 30\,\%} \\
+\midrule
+tiny & Native long-form & $-8.34$$^*$ [$-10.85$, $-5.64$] & $-0.44$ [$-2.35$, $+1.31$] &  & \multicolumn{2}{c}{63.83 / \textbf{54.73} / 54.89} \\
+ & Overlapping windows & $-7.28$$^*$ [$-9.86$, $-4.78$] & $-0.08$ [$-1.20$, $+1.23$] &  & \multicolumn{2}{c}{62.43 / \textbf{54.07} / 54.21} \\
+ & Vocal-activity clips & $-8.11$$^*$ [$-11.17$, $-4.91$] & $-0.40$ [$-3.21$, $+3.54$] &  & \multicolumn{2}{c}{63.18 / 54.26 / \textbf{53.53}} \\
+large-v2 & Native long-form & $-1.65$$^*$ [$-2.81$, $-0.54$] & $-0.23$ [$-1.16$, $+0.77$] &  & \multicolumn{2}{c}{22.63 / 20.99 / \textbf{19.92}} \\
+ & Overlapping windows & $-1.77$ [$-3.29$, $-0.26$] & $-1.14$ [$-2.55$, $-0.04$] &  & \multicolumn{2}{c}{23.21 / 21.16 / \textbf{20.73}} \\
+ & Vocal-activity clips & $-1.24$ [$-2.87$, $+0.58$] & $+0.26$ [$-0.77$, $+1.60$] &  & \multicolumn{2}{c}{20.13 / 18.73 / \textbf{18.43}} \\
+\bottomrule
+\end{tabular}
